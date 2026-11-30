@@ -9462,10 +9462,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2502.17132": {
-    "citation_count": 0,
+    "citation_count": 16,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This review examines four pivotal studies that highlight the integration of large language models (LLMs) and multimodal systems in medical diagnostics, demonstrating the importance of domain adaptation, structured knowledge integration, and multimodal data fusion in developing robust and interpretable AI-driven diagnostic tools.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2503.01722": {
     "citation_count": 1,
@@ -11385,7 +11385,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2404.12353": {
     "citation_count": 0,
@@ -13290,10 +13290,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2510.08109": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 13,
+    "influential_citation_count": 1,
+    "tldr": "This work presents VersionRAG, a version-aware RAG framework that explicitly models document evolution through a hierarchical graph structure capturing version sequences, content boundaries, and changes between document states, making it practical for large-scale deployment.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2510.08113": {
     "citation_count": 0,
@@ -14514,10 +14514,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2510.07314": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
+    "citation_count": 12,
+    "influential_citation_count": 1,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2510.07414": {
     "citation_count": 1,
@@ -33288,10 +33288,10 @@
     "fetched_at": "2026-03-16T05:10:44.710667+00:00"
   },
   "2502.17500": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "The fundamental properties of the two-parameter generalized Euler logarithm and its inverse, the associated deformed $(a,b)$-exponential function, are investigated in depth and an Euler-based Generalized Cross-Entropy loss for deep neural networks is proposed.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2503.23502": {
     "citation_count": 0,
@@ -54846,10 +54846,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2009.05794": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 211,
+    "influential_citation_count": 25,
+    "tldr": "This work aims to perform open benchmarking for CTR prediction and present a rigorous comparison of different models in a reproducible manner, and shows that with sufficient hyper-parameter search and model tuning, many deep models have smaller differences than expected.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2107.01181": {
     "citation_count": 5,
@@ -58742,8 +58742,8 @@
   "2511.16961": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "Using verbal and visual modalities together is better than using either modality alone for some of these question types, and using verbal and visual modalities together is better than using either modality alone for some of these question types.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2511.16964": {
     "citation_count": 3,
@@ -59420,8 +59420,8 @@
   "2511.17622": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "NH-GCAT (Neurocircuitry-Inspired Hierarchical Graph Causal Attention Networks) is presented, a novel framework that bridges neuroscience domain knowledge with deep learning by explicitly and hierarchically modeling depression-specific mechanisms at different spatial scales and develops a variational latent causal attention mechanism.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2511.17623": {
     "citation_count": 0,
@@ -79893,7 +79893,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2510.21720": {
     "citation_count": 0,
@@ -83784,10 +83784,10 @@
     "fetched_at": "2026-09-08T07:29:37.544942+00:00"
   },
   "2510.05684": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 8,
+    "influential_citation_count": 3,
+    "tldr": "D2E (Desktop to Embodied AI), a framework that demonstrates desktop interactions can serve as an effective pretraining substrate for robotics embodied AI tasks, is presented, establishing desktop pretraining as a practical paradigm for embodied AI.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2510.10446": {
     "citation_count": 0,
@@ -89010,10 +89010,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2512.20636": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "Gate-Norm is proposed, a one-shot, weight-only criterion that ranks attention sublayers by query-key coupling and removes the least coupled ones, requiring no calibration data, no forward passes, no fine-tuning, and no specialized kernels.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2512.20638": {
     "citation_count": 0,
@@ -112758,10 +112758,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2601.13798": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 5,
+    "influential_citation_count": 1,
+    "tldr": "CFM is proposed, a language-aligned concept foundation model for vision that provides fine-grained concepts, which are human-interpretable and spatially grounded in the input image, and when paired with a foundation model with strong semantic representations, gets explanations for any of its downstream tasks.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2601.13846": {
     "citation_count": 0,
@@ -117846,10 +117846,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2601.17431": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "A mechanism where AI tools act as \"lazy research assistants,\" retrieving correct titles but hallucinating metadata, thereby severing the digital chain of custody required for reproducible science is suggested.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2601.17435": {
     "citation_count": 0,
@@ -119432,8 +119432,8 @@
   "2601.18751": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "TriTrust-PBRL (TTP) is introduced, a unified framework that jointly learns a shared reward model and expert-specific trust parameters from multi-expert preference feedback, enabling the model to automatically invert adversarial preferences and recover useful signal rather than merely discarding corrupted feedback.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2601.18753": {
     "citation_count": 1,
@@ -134694,10 +134694,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2602.04297": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 10,
+    "influential_citation_count": 1,
+    "tldr": "This work systematically study and compare the sensitivity of underspecified prompts and prompts that provide specific instructions, and finds that underspecified prompts exhibit higher performance variance and lower logit values for relevant tokens, while instruction-prompts suffer less from such problems.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2602.04304": {
     "citation_count": 0,
@@ -137250,10 +137250,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2602.05183": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work analyzes large-scale reinforcement learning training runs from the sophisticated environment of Full-Press Diplomacy by applying pretrained SAEs, alongside LLM-summarizer methods, and introduces Meta-Autointerp, a method for grouping SAE features into interpretable hypotheses about training dynamics.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2602.05424": {
     "citation_count": 0,
@@ -164492,8 +164492,8 @@
   "2602.22678": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "The results indicate that integrating SIGROT provides an effective and scalable strategy for cross-modal retrieval in low-resource languages, offering practical implications for intelligent multimedia retrieval systems in Vietnamese and other underrepresented linguistic contexts.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2602.22680": {
     "citation_count": 1,
@@ -168354,10 +168354,10 @@
     "fetched_at": "2026-03-23T07:24:13.251453+00:00"
   },
   "2603.02029": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "A novel statistical model based on tensor factorization that merges cheap autorater data with a limited set of human gold-standard labels is proposed that is robust to autorater quality, more accurately predicts human preferences on a per-prompt basis than standard baselines, and provides tight confidence intervals for key statistical parameters of interest.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.02214": {
     "citation_count": 0,
@@ -169932,10 +169932,10 @@
     "fetched_at": "2026-03-23T07:24:13.251453+00:00"
   },
   "2603.04528": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "A new multi-agent model for computational mathematical discovery based on Euler's conjecture for polyhedra, which shows that the optimisation of the right combination of local processes can lead to surprisingly well-aligned notions of mathematical interestingness.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.04532": {
     "citation_count": 0,
@@ -170402,8 +170402,8 @@
   "2603.05004": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "BA-Logic is proposed to solve the problem of effective clean-label graph backdoor attacks by poisoning the inner prediction logic of GNN models by coordinating a poisoned node selector and a logic-poisoning trigger generator.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.05016": {
     "citation_count": 0,
@@ -177153,7 +177153,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.18614": {
     "citation_count": 1,
@@ -180273,7 +180273,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.18719": {
     "citation_count": 0,
@@ -186345,7 +186345,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.28429": {
     "citation_count": 0,
@@ -187992,10 +187992,10 @@
     "fetched_at": "2026-04-20T06:14:04.043759+00:00"
   },
   "2604.00223": {
-    "citation_count": 0,
+    "citation_count": 5,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "Diversity-aware RKL (DRKL), which removes this gradient effect and strengthens non-target supervision while preserving the optimization benefits of RKL, is proposed, achieving better performance and a superior fidelity-diversity trade-off.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2604.00235": {
     "citation_count": 0,
@@ -188772,10 +188772,10 @@
     "fetched_at": "2026-10-12T11:36:48.796415+00:00"
   },
   "2406.09031": {
-    "citation_count": 0,
+    "citation_count": 9,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "A comprehensive benchmark that includes 17 graph pooling methods and 28 different graph datasets is constructed that systematically assesses the performance of graph pooling methods in three dimensions, i.e., effectiveness, robustness, and generalizability.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2408.11918": {
     "citation_count": 0,
@@ -194970,10 +194970,10 @@
     "fetched_at": "2026-11-04T10:03:50.453253+00:00"
   },
   "2604.21896": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "Nemobot demonstrates how AI agents can achieve a form of self-programming by integrating crowdsourced learning and human creativity to iteratively refine their own logic, a step toward the long-term goal of self-programming AI.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2604.21879": {
     "citation_count": 0,
@@ -195440,8 +195440,8 @@
   "2604.22018": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "Hub-LoRA (Low-Rank Adaptation) is proposed as a fine-tuning technique that enables FMs to not only outperform customised DL models but also produce neurobiologically faithful biomarkers supported by meta-analyses.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2604.22328": {
     "citation_count": 0,
@@ -195912,10 +195912,10 @@
     "fetched_at": "2026-04-27T06:27:13.964785+00:00"
   },
   "2603.24324": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "An autonomous reward design framework that uses large language models (LLMs) to synthesize executable reward programs from environment instrumentation that mitigates the need for manual engineering while producing shaping signals compatible with cooperative learning under finite budgets is introduced.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2603.24936": {
     "citation_count": 0,
@@ -197540,8 +197540,8 @@
   "2604.05856": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work proposes a Hybrid Quadratic Unconstrained Binary Optimization (QUBO) framework for structured filter pruning that combines task-aware sensitivity information with interactions between candidate filters and investigates a two-stage QUBO\u2013Tensor-Train refinement strategy.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2604.05859": {
     "citation_count": 0,
@@ -199946,8 +199946,8 @@
   "2604.07895": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This paper introduces dialogue-conditioned BGM recommendation, where a model should select non-intrusive, fitting music for a multi-turn conversation that often contains no music descriptors.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2604.07897": {
     "citation_count": 0,
@@ -207914,8 +207914,8 @@
   "2604.11947": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This paper introduces a residual encoder-decoder bottleneck module across pipeline boundaries that can be trained end-to-end as part of the model's parameters while preserving an explicit low-rank identity path and shows that ResBMs achieve state-of-the-art 128x activation compression without significant loss in convergence rates and without significant memory or compute overhead.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2604.11950": {
     "citation_count": 0,
@@ -211242,10 +211242,10 @@
     "fetched_at": "2026-05-25T08:17:25.345899+00:00"
   },
   "2605.04039": {
-    "citation_count": 0,
+    "citation_count": 4,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work introduces Safety-Focused Evaluation of Scaling (SaFE-Scale) and instantiate it on RadSaFE-200, a 200-question text-based radiology multiple-choice benchmark with clinician-defined clean evidence, conflict evidence, and option-level labels for high-risk error, unsafe answer, and evidence contradiction.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.04019": {
     "citation_count": 0,
@@ -213477,7 +213477,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.05415": {
     "citation_count": 0,
@@ -214755,7 +214755,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2602.13298": {
     "citation_count": 0,
@@ -217446,10 +217446,10 @@
     "fetched_at": "2026-08-17T04:39:10.713185+00:00"
   },
   "2509.15336": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work provides a methodology for assessing knowledge-driven hallucination, and raises awareness of the need for rigorous validation of AI-generated artifacts in any evidence-based domain.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2509.23724": {
     "citation_count": 3,
@@ -222063,7 +222063,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "NeurPRISE, a neural surrogate model built on a GNN-Transformer backbone that encodes the per-scenario structure via graph convolution and captures cross-scenario interactions through attention, is proposed, a problem-driven sequential lookahead heuristic that constructs reduced scenario sets by evaluating the marginal impact of each scenario.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.14487": {
     "citation_count": 0,
@@ -230253,7 +230253,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.22905": {
     "citation_count": 0,
@@ -230703,7 +230703,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.23887": {
     "citation_count": 0,
@@ -232362,10 +232362,10 @@
     "fetched_at": "2026-05-25T08:17:25.345899+00:00"
   },
   "2605.06294": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work demonstrates that the token-level signal distinguishing human and machine text is non-uniform across the hidden space of the detector model, and introduces a learned local calibration step grounded in Bayesian decision theory that dramatically and consistently improves detection performance.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.06295": {
     "citation_count": 0,
@@ -240396,10 +240396,10 @@
     "fetched_at": "2026-06-01T09:23:08.061714+00:00"
   },
   "2605.10044": {
-    "citation_count": 0,
+    "citation_count": 9,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work proposes Adaptive Action CHunking (ACH), a novel offline-to-online RL algorithm that dynamically modulates chunk length during both training and inference, and demonstrates superior generalization and learning efficiency in complex environments.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.10047": {
     "citation_count": 0,
@@ -260582,8 +260582,8 @@
   "2605.26937": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This paper introduces open knowledge evaluation, a new paradigm for benchmarking the stated knowledge of LLMs that evaluates models on the knowledge they choose to surface in response to open-ended elicitation prompts, and instantiates BeQu (Beyond Questions), a benchmark of 10,000 entities paired with reference corpora for statement verification.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2605.26955": {
     "citation_count": 1,
@@ -299733,7 +299733,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2607.11967": {
     "citation_count": 0,
@@ -307143,7 +307143,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2607.18704": {
     "citation_count": 0,
@@ -321195,7 +321195,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2608.02996": {
     "citation_count": 0,
@@ -344775,7 +344775,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2608.25050": {
     "citation_count": 0,
@@ -346851,7 +346851,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2608.27268": {
     "citation_count": 0,
@@ -349359,7 +349359,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2608.09315": {
     "citation_count": 0,
@@ -352173,7 +352173,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2609.00450": {
     "citation_count": 0,
@@ -364461,7 +364461,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2608.30884": {
     "citation_count": 0,
@@ -381522,10 +381522,10 @@
     "fetched_at": "2026-10-27T08:27:52.168825+00:00"
   },
   "2609.23457": {
-    "citation_count": 1,
+    "citation_count": 2,
     "influential_citation_count": 0,
     "tldr": "Analysis shows Reinforcement Learning with Verifiable Rubric-based Ranking (RLVR$^2), a verifiable ranking paradigm for rubric-based RLVR, controls systematic effects tied to reasoning efficiency and response formatting while preserving the quality objective.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.12182": {
     "citation_count": 1,
@@ -408315,7 +408315,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.29010": {
     "citation_count": 0,
@@ -411165,7 +411165,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.05140": {
     "citation_count": 0,
@@ -411489,7 +411489,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.00094": {
     "citation_count": 0,
@@ -412773,7 +412773,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.06765": {
     "citation_count": 0,
@@ -413199,7 +413199,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.08595": {
     "citation_count": 0,
@@ -416754,10 +416754,10 @@
     "fetched_at": "2026-11-30T14:49:57.221142+00:00"
   },
   "2411.19193": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 2,
+    "influential_citation_count": 1,
+    "tldr": "This work clips the combined one-step reward from below at a level m to keep the returns of exploratory policies finite, and proves exponential convergence of the population policy-gradient flow for every parameter regularizer that is convex along generalized geodesics and sufficiently strong relative to the price.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2602.17700": {
     "citation_count": 0,
@@ -417537,7 +417537,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.36668": {
     "citation_count": 0,
@@ -417663,7 +417663,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.36623": {
     "citation_count": 0,
@@ -418041,7 +418041,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.36948": {
     "citation_count": 0,
@@ -420417,7 +420417,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.41030": {
     "citation_count": 0,
@@ -420861,7 +420861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.41677": {
     "citation_count": 0,
@@ -425631,7 +425631,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.02636": {
     "citation_count": 0,
@@ -425703,7 +425703,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.03684": {
     "citation_count": 0,
@@ -427179,7 +427179,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "EFXPLORER is proposed, a constrained exploration framework that maximizes exploration objectives subject to a constraint that preserves established task performance and incorporates a successor distance-based intrinsic reward that captures long-horizon dependencies.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.07063": {
     "citation_count": 0,
@@ -427563,7 +427563,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "SEVERUS, a context-aware technique to generate Verus benchmarks that organizes verification tasks into quests, each divided into levels in a gamified manner, provides a foundation for constructing verification benchmarks that can continue to challenge increasingly capable coding agents.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.07508": {
     "citation_count": 0,
@@ -427929,7 +427929,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.07646": {
     "citation_count": 0,
@@ -428139,7 +428139,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "GuidedWAM is presented, a model-agnostic framework for injecting driving objectives into frozen WAMs at sampling time, which constructs each objective as differentiable energies on the sampler's intermediate clean-action estimate, and is stabilized by sampling-time guidance scheduling, per-energy normalization, and velocity-bounded correction.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.07900": {
     "citation_count": 0,
@@ -428270,8 +428270,8 @@
   "2611.08469": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "This work asks when a quantity is identifiable from an experiment's access, continuous in the mechanism and certifiable from finite data, and answers exactly for a deliberately demanding case - the integrated information $\\varphi$ of integrated information theory - in stochastic networks of four and five units with known ground truth.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "tldr": "In language models of up to 7.6 billion parameters, 220 of 223 audited claims about circuits, and a refusal mechanism, were certified on live interventions, 89% within the cost range registered beforehand.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.08465": {
     "citation_count": 1,
@@ -428511,7 +428511,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2610.25359": {
     "citation_count": 0,
@@ -430881,7 +430881,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.09140": {
     "citation_count": 0,
@@ -432387,7 +432387,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.13199": {
     "citation_count": 0,
@@ -433563,7 +433563,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.12305": {
     "citation_count": 0,
@@ -434889,7 +434889,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17527": {
     "citation_count": 0,
@@ -434985,7 +434985,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17495": {
     "citation_count": 0,
@@ -435237,7 +435237,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17846": {
     "citation_count": 0,
@@ -435267,7 +435267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17814": {
     "citation_count": 0,
@@ -435357,7 +435357,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17766": {
     "citation_count": 0,
@@ -435549,7 +435549,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.18097": {
     "citation_count": 0,
@@ -435567,7 +435567,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17991": {
     "citation_count": 0,
@@ -435585,7 +435585,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.17862": {
     "citation_count": 0,
@@ -438435,7 +438435,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.18626": {
     "citation_count": 0,
@@ -438465,7 +438465,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.18693": {
     "citation_count": 0,
@@ -438549,7 +438549,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.18611": {
     "citation_count": 0,
@@ -438585,7 +438585,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19016": {
     "citation_count": 0,
@@ -438615,7 +438615,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.18866": {
     "citation_count": 0,
@@ -438693,7 +438693,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19043": {
     "citation_count": 0,
@@ -438807,7 +438807,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.18747": {
     "citation_count": 0,
@@ -438921,7 +438921,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19319": {
     "citation_count": 0,
@@ -438987,7 +438987,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19109": {
     "citation_count": 0,
@@ -439203,7 +439203,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19656": {
     "citation_count": 0,
@@ -439425,7 +439425,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19636": {
     "citation_count": 0,
@@ -439437,7 +439437,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19575": {
     "citation_count": 0,
@@ -439575,7 +439575,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2508.16569": {
     "citation_count": 2,
@@ -439593,7 +439593,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19925": {
     "citation_count": 0,
@@ -439641,7 +439641,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.19872": {
     "citation_count": 0,
@@ -439905,7 +439905,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.00515": {
     "citation_count": 0,
@@ -439947,7 +439947,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.20242": {
     "citation_count": 0,
@@ -439971,13 +439971,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.23283": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.23282": {
     "citation_count": 0,
@@ -439989,13 +439989,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.22639": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.21885": {
     "citation_count": 4,
@@ -440121,7 +440121,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.23611": {
     "citation_count": 0,
@@ -440601,7 +440601,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.23673": {
     "citation_count": 0,
@@ -440685,7 +440685,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.24294": {
     "citation_count": 0,
@@ -440835,7 +440835,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.24039": {
     "citation_count": 0,
@@ -440931,7 +440931,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.24633": {
     "citation_count": 0,
@@ -440961,7 +440961,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.24453": {
     "citation_count": 0,
@@ -441117,7 +441117,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.24568": {
     "citation_count": 0,
@@ -441243,7 +441243,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.24778": {
     "citation_count": 0,
@@ -441555,7 +441555,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.12386": {
     "citation_count": 1,
@@ -441729,7 +441729,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25111": {
     "citation_count": 0,
@@ -441783,7 +441783,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25135": {
     "citation_count": 0,
@@ -441843,7 +441843,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25071": {
     "citation_count": 0,
@@ -441981,7 +441981,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25239": {
     "citation_count": 0,
@@ -442101,7 +442101,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25228": {
     "citation_count": 1,
@@ -442215,7 +442215,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25543": {
     "citation_count": 0,
@@ -442269,7 +442269,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25754": {
     "citation_count": 0,
@@ -442347,7 +442347,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25594": {
     "citation_count": 0,
@@ -442461,7 +442461,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25989": {
     "citation_count": 0,
@@ -442479,7 +442479,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25955": {
     "citation_count": 0,
@@ -442575,7 +442575,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26050": {
     "citation_count": 0,
@@ -442641,7 +442641,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26007": {
     "citation_count": 0,
@@ -442731,7 +442731,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.25841": {
     "citation_count": 0,
@@ -442821,7 +442821,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26282": {
     "citation_count": 0,
@@ -442905,7 +442905,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26407": {
     "citation_count": 0,
@@ -442917,7 +442917,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26319": {
     "citation_count": 0,
@@ -442953,7 +442953,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2404.15681": {
     "citation_count": 1,
@@ -443019,13 +443019,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.22537": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.10684": {
     "citation_count": 1,
@@ -443115,13 +443115,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26940": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26935": {
     "citation_count": 0,
@@ -443157,7 +443157,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26734": {
     "citation_count": 0,
@@ -443175,13 +443175,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26938": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26912": {
     "citation_count": 0,
@@ -443199,7 +443199,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.26849": {
     "citation_count": 0,
@@ -443421,7 +443421,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27106": {
     "citation_count": 0,
@@ -443529,7 +443529,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27032": {
     "citation_count": 0,
@@ -443589,7 +443589,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27149": {
     "citation_count": 0,
@@ -443613,7 +443613,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27064": {
     "citation_count": 0,
@@ -443649,7 +443649,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27214": {
     "citation_count": 0,
@@ -443733,7 +443733,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27390": {
     "citation_count": 0,
@@ -443931,7 +443931,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27368": {
     "citation_count": 0,
@@ -444183,7 +444183,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27673": {
     "citation_count": 0,
@@ -444285,7 +444285,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27504": {
     "citation_count": 0,
@@ -444345,7 +444345,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.27963": {
     "citation_count": 0,
@@ -444861,7 +444861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Observation-coordinated on-policy distillation (OC-OPD) uses observations to set preferences, closed-form bargaining to coordinate gradients, and distributional discrepancy to scale the update and achieves strong gains in mathematical reasoning and transfers effectively to out-of-distribution scientific question answering and code generation.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.01966": {
     "citation_count": 0,
@@ -447074,8 +447074,8 @@
   "2611.06049": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "Reglos is presented, a training-free personal memory agent that tests whether harness changes help beyond the failures they were written to fix, and outperforms state-of-the-art memory systems such as Mem0, MemOS and EverOS.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "tldr": "Reglos is a personal memory agent that tests whether harness changes help beyond the failures they were written to fix, and outperforms state-of-the-art memory systems such as Mem0, MemOS and EverOS.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.06061": {
     "citation_count": 0,
@@ -447519,7 +447519,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces ConceptARC at Scale, a generator for creating thousands of ARC-style tasks targeting a specific concept, and evaluates a range of recent LRMs and models trained from scratch on ConceptARC-100 to characterize which concepts they solve reliably and where they struggle.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.06734": {
     "citation_count": 0,
@@ -447819,7 +447819,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28263": {
     "citation_count": 0,
@@ -447861,7 +447861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28193": {
     "citation_count": 0,
@@ -448191,7 +448191,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28418": {
     "citation_count": 0,
@@ -448287,7 +448287,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28465": {
     "citation_count": 0,
@@ -448353,7 +448353,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28529": {
     "citation_count": 0,
@@ -448491,7 +448491,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28660": {
     "citation_count": 0,
@@ -448521,7 +448521,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28618": {
     "citation_count": 0,
@@ -448701,7 +448701,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.29099": {
     "citation_count": 0,
@@ -448821,7 +448821,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.29006": {
     "citation_count": 0,
@@ -448845,7 +448845,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.28968": {
     "citation_count": 0,
@@ -448983,7 +448983,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.29340": {
     "citation_count": 0,
@@ -449229,7 +449229,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.29375": {
     "citation_count": 0,
@@ -449373,13 +449373,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31246": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.29120": {
     "citation_count": 0,
@@ -449595,7 +449595,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31570": {
     "citation_count": 0,
@@ -449709,7 +449709,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31475": {
     "citation_count": 0,
@@ -449751,7 +449751,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31345": {
     "citation_count": 0,
@@ -449853,7 +449853,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31690": {
     "citation_count": 0,
@@ -449889,7 +449889,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31787": {
     "citation_count": 0,
@@ -449919,13 +449919,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31686": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31682": {
     "citation_count": 0,
@@ -450057,7 +450057,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31801": {
     "citation_count": 0,
@@ -450075,7 +450075,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31767": {
     "citation_count": 0,
@@ -450201,13 +450201,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31892": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.32031": {
     "citation_count": 0,
@@ -450267,7 +450267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31868": {
     "citation_count": 0,
@@ -450309,7 +450309,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31977": {
     "citation_count": 0,
@@ -450705,7 +450705,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.32199": {
     "citation_count": 0,
@@ -450897,7 +450897,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.32431": {
     "citation_count": 0,
@@ -450945,7 +450945,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2606.08340": {
     "citation_count": 5,
@@ -451239,7 +451239,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33390": {
     "citation_count": 0,
@@ -451377,7 +451377,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33399": {
     "citation_count": 0,
@@ -451419,7 +451419,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33162": {
     "citation_count": 0,
@@ -451635,7 +451635,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33605": {
     "citation_count": 0,
@@ -451647,7 +451647,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33563": {
     "citation_count": 0,
@@ -451809,7 +451809,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34075": {
     "citation_count": 0,
@@ -451881,7 +451881,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33893": {
     "citation_count": 0,
@@ -451899,7 +451899,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.33957": {
     "citation_count": 0,
@@ -452019,7 +452019,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34130": {
     "citation_count": 0,
@@ -452151,7 +452151,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34366": {
     "citation_count": 0,
@@ -452355,7 +452355,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34440": {
     "citation_count": 0,
@@ -452469,7 +452469,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34703": {
     "citation_count": 0,
@@ -452571,7 +452571,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34656": {
     "citation_count": 0,
@@ -452691,37 +452691,37 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34986": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34961": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35005": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34981": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34959": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31051": {
     "citation_count": 0,
@@ -452739,13 +452739,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34078": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.31065": {
     "citation_count": 0,
@@ -452781,19 +452781,19 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34988": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.34970": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.30517": {
     "citation_count": 0,
@@ -452811,7 +452811,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.30533": {
     "citation_count": 0,
@@ -452829,1291 +452829,1291 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35236": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35203": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35187": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35156": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35082": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35071": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35065": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35363": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35317": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35308": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35280": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35258": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35253": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35225": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35212": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35165": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35150": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35069": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35047": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35016": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35264": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35250": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35201": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35190": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35160": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35088": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35062": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35059": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35031": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35407": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35388": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35375": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35332": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35302": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35273": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35226": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35183": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35163": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35158": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35380": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35373": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35311": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35282": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35233": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35228": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35176": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35092": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35058": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35048": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35454": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35566": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35707": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35696": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35688": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35660": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35645": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35644": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35636": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35465": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35437": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35556": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35551": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35547": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35494": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35702": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35691": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35667": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35662": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35555": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35529": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35512": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35492": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35490": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35595": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35712": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35684": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35655": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35646": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35640": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35635": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35634": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35600": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35539": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35508": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35442": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35509": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35485": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35470": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35460": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35455": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35443": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35434": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35415": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35584": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35561": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35723": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35673": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35642": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35608": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35818": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35805": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35803": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35795": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35792": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35727": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36061": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35995": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35964": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35882": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36076": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36016": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35996": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35977": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35892": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35853": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35802": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35741": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36079": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36077": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36056": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36044": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35948": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35822": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35808": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35800": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35777": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35768": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35738": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36019": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35987": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35886": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35868": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36124": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35730": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35819": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35760": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35747": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36007": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35981": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35912": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35896": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35799": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35783": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35773": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35765": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35758": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35755": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.35740": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36126": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36430": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36411": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36405": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36264": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36237": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36219": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36194": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36154": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36150": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36223": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36182": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36170": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36454": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36453": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36353": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36322": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36290": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36475": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36464": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36445": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36404": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36401": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36371": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36351": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36334": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36311": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36310": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36253": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36245": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36220": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36153": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36206": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36174": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36164": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36134": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36459": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36378": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36377": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36355": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36337": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36306": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36216": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36339": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36327": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36217": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36186": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36169": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36163": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36162": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36142": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36485": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36514": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36500": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2508.16636": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 2,
+    "influential_citation_count": 1,
+    "tldr": "This work proposes a novel Cognitive Decision Routing (CDR) framework that dynamically determines the appropriate reasoning strategy based on query characteristics, and introduces a meta-cognitive layer that analyzes query complexity through multiple dimensions.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2508.11441": {
-    "citation_count": 0,
+    "citation_count": 4,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "A general, learning-theory-based framework for what it means for an explanation to provide information about a decision function is introduced, and it is argued that it holds strong implications for the practical applicability of these algorithms, particularly for auditing, regulation, and high-risk applications of AI.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "1803.09196": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 274,
+    "influential_citation_count": 78,
+    "tldr": "This paper presents an approach to learning an image embedding that respects item type, and jointly learns notions of item similarity and compatibility in an end-to-end model.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36517": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36508": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "1905.10797": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 22,
+    "influential_citation_count": 1,
+    "tldr": "Salient Attributes for Network Explanation is introduced to explain image similarity models, where a model's output is a score measuring the similarity of two inputs rather than a classification score, and can also improve performance on the classic task of attribute recognition.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2507.21105": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "citation_count": 20,
+    "influential_citation_count": 1,
+    "tldr": "This work presents a pilot study of AgentMaster, a novel modular multi-protocol MAS framework with self-implemented A2A and MCP, enabling dynamic coordination, flexible communication, and rapid development with faster iteration, contributing to the potential capabilities of domain-specific, cooperative, and scalable conversational AI powered by MAS.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2508.21564": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2503.16021": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "A large-scale simulation framework is developed to examine the system-level effects of AI-based imitation, using the full population of Danish digital news articles published in 2022, showing that AI-driven imitation produces ambivalent transformations of information environments that may shape collective intelligence in democratic societies.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2611.36487": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2507.10182": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This paper shows that a small, fine-tuned language model can achieve high-quality postcondition generation with much lower computational costs, and highlights that targeted fine-tuning on a modest dataset can enable small models to achieve results formerly seen only in massive, resource-heavy LLMs.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2508.11374": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-30T12:31:02.295012+00:00"
+    "tldr": "This work critically evaluates the limitations of topology-based loss functions, offering valuable insights for researchers aiming to develop more effective segmentation models for complex tubular structures.",
+    "fetched_at": "2026-11-30T14:51:35.261107+00:00"
   },
   "2406.13216": {
     "citation_count": 4,
