@@ -14,6 +14,7 @@
   "12": "Human-AI Interaction",
   "13": "Planning & Search",
   "256": "Decision Model Harness & Self-Improvement",
+  "14": "Group 14",
   "22": "Compressed & Efficient Sequence Architectures",
   "23": "Tabular & Classical Supervised Learning",
   "24": "Scientific & Medical Signal Analysis",
@@ -44,6 +45,5 @@
   "247": "Reinforcement Learning for Agents & Policies",
   "248": "Multimodal Perception & Reasoning",
   "249": "Neural Systems Modeling & Miscellaneous ML",
-  "250": "Verifiable Agent Governance & Provenance",
-  "251": "Neural Network Weight-Space Analysis"
+  "250": "Verifiable Agent Governance & Provenance"
 }
