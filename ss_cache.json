@@ -14622,10 +14622,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2510.09038": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 22,
+    "influential_citation_count": 3,
+    "tldr": "This work systematically study the design space of continuous memory along four dimensions: the number of in-context samples, memory bank size, backbone model size, and the number of continuous embeddings, and observes positive empirical scaling trends as the number of in-context samples, the memory bank size, and the backbone model size increases.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.09049": {
     "citation_count": 0,
@@ -15692,8 +15692,8 @@
   "2510.07974": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "An adaptive world model-enhanced reasoning mechanism that constructs a dynamic textual world model to track entity states and temporal sequences is proposed, which mimics how humans use implicit world models to distinguish between external events and internal beliefs.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.08075": {
     "citation_count": 0,
@@ -36234,10 +36234,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2510.25951": {
-    "citation_count": 1,
+    "citation_count": 4,
     "influential_citation_count": 0,
     "tldr": "This work formally articulate the attention-aware inverse planning problem, and presents an approach to attention-aware inverse planning that combines deep reinforcement learning with computational cognitive modeling, demonstrating the scalability of estimating cognitive biases with attention-aware inverse planning.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.25954": {
     "citation_count": 0,
@@ -36684,10 +36684,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2510.26585": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 20,
+    "influential_citation_count": 2,
+    "tldr": "SupervisorAgent is introduced, a lightweight and modular framework for runtime, adaptive supervision that operates without altering the base agent's architecture that intervenes at critical junctures to proactively correct errors, guide inefficient behaviors, and purify observations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.26603": {
     "citation_count": 2,
@@ -41646,10 +41646,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2505.02184": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 12,
+    "influential_citation_count": 2,
+    "tldr": "This paper proposes LASSI-EE, an automated refactoring framework integrating runtime power profiling, energy-aware prompting, self-correcting feedback loops, and an LLM-as-a-Judge for screening generated code, and introduces energy-reduction@k, a metric that accounts for all generation attempts, including failures.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2505.05588": {
     "citation_count": 9,
@@ -42660,10 +42660,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2406.12264": {
-    "citation_count": 2,
+    "citation_count": 4,
     "influential_citation_count": 0,
     "tldr": "A universal approximation theorem is obtained for continuous (possibly nonlinear) operators on arbitrary Banach spaces using the Leray-Schauder mapping and a method for operator learning in Banach spaces based on orthogonal projections on polynomial bases is introduced.",
-    "fetched_at": "2026-07-20T05:58:52.695900+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2406.17737": {
     "citation_count": 10,
@@ -58404,10 +58404,10 @@
     "fetched_at": "2026-05-06T05:50:17.322609+00:00"
   },
   "2508.18694": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "An integrated framework for robotic acquisition, dataset construction, NVS evaluation, and agricultural scene reconstruction, which proposes AgriSplat, which relaxes visibility filtering during initialization and reallocates model capacity through contribution-based pruning and budgeted reinvestment in sub-threshold candidates ranked by existing gradient statistics.",
-    "fetched_at": "2026-11-25T11:52:30.136958+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2509.06938": {
     "citation_count": 1,
@@ -60120,10 +60120,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2506.09782": {
-    "citation_count": 1,
+    "citation_count": 4,
     "influential_citation_count": 0,
     "tldr": "Q-SAM2 is presented, an accurate low-bit quantization method that achieves high compression and high fidelity and introduces two novel contributions: Variance-Reduced Calibration (VRC), an initialization method that reduces weight statistical variance by minimizing the Frobenius norm over a small calibration batch.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2506.10016": {
     "citation_count": 1,
@@ -76887,7 +76887,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A Genetic Algorithm-based approach called GENESIS is proposed, which evolves three sine-function-activated Neural Networks, and funnels their output to a Gaussian distribution and an A* algorithm to optimise all three sub-problems simultaneously.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2512.09319": {
     "citation_count": 0,
@@ -85956,10 +85956,10 @@
     "fetched_at": "2026-08-31T10:24:13.922168+00:00"
   },
   "2512.17901": {
-    "citation_count": 0,
+    "citation_count": 4,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "The Laws of Reasoning (LoRe), a unified framework that characterizes intrinsic reasoning patterns in LRMs, is presented, and an effective finetuning approach that enforces compute-law compositionality is developed.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2512.17902": {
     "citation_count": 0,
@@ -88083,7 +88083,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2509.23129": {
     "citation_count": 0,
@@ -89658,10 +89658,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2512.21336": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 8,
+    "influential_citation_count": 1,
+    "tldr": "This work establishes Denoising Entropy as a principled tool for understanding and controlling generation, effectively turning the uncertainty in DLMs from a liability into a key advantage for discovering high-quality solutions.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2206.09132": {
     "citation_count": 0,
@@ -98042,8 +98042,8 @@
   "2510.14211": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "LiteStage is proposed, a latency-aware layer skipping framework for multi-stage reasoning that combines a stage-wise offline search that allocates optimal layer budgets with an online confidence-based generation early exit to suppress redundant decoding.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.17898": {
     "citation_count": 2,
@@ -103206,10 +103206,10 @@
     "fetched_at": "2026-05-11T07:39:28.505514+00:00"
   },
   "2511.06148": {
-    "citation_count": 0,
+    "citation_count": 10,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "It is demonstrated that LLMs can spontaneously develop novel social biases about artificial demographic groups even when no inherent differences exist, revealing that these biases result in highly stratified task allocations, which are less fair than assignments by human participants and are exacerbated in newer and larger models.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2511.06361": {
     "citation_count": 0,
@@ -110610,10 +110610,10 @@
     "fetched_at": "2026-03-11T22:06:01.742801+00:00"
   },
   "2502.11450": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "The findings suggest that scalable second-order approximations strike an effective balance between computational efficiency and accuracy, making them a valuable addition to the pruning toolkit.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2502.12109": {
     "citation_count": 4,
@@ -112766,8 +112766,8 @@
   "2601.13846": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "Simulation analysis revealed culturally embedded typologies as core identity-forming elements, positioning VU as a viable framework for AI-augmented urban analysis, outlining a path toward automated, multi-parameter identity metrics.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "tldr": "Virtual Urbanism is introduced, an AI-driven framework for quantifying urban identity at neighbourhood scale that is positioned as a proof-of-concept for AI-augmented urban analysis, outlining a path toward automated, multi-parameter identity metrics to guide adaptive urban transformation.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2601.13864": {
     "citation_count": 0,
@@ -123186,10 +123186,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2601.21278": {
-    "citation_count": 0,
+    "citation_count": 6,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "GeoRC is introduced, the first benchmark for geolocation reasoning chains sourced directly from Champion-tier GeoGuessr experts, including the reigning world champion, and reveals that while large, closed-source VLMs such as Gemini and GPT 5 rival human experts at predicting locations, they still lag behind human experts when it comes to producing auditable reasoning chains.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2601.21283": {
     "citation_count": 0,
@@ -123456,10 +123456,10 @@
     "fetched_at": "2026-06-15T10:00:12.105218+00:00"
   },
   "2505.19616": {
-    "citation_count": 7,
-    "influential_citation_count": 0,
+    "citation_count": 23,
+    "influential_citation_count": 1,
     "tldr": "A unified finetuning framework is proposed that combines heuristic and adversarial perturbation-based data augmentation with output-level consistency regularization between original and perturbed inputs.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2505.21627": {
     "citation_count": 0,
@@ -124482,10 +124482,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2601.22040": {
-    "citation_count": 1,
+    "citation_count": 3,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-05-25T08:17:25.345899+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2601.22041": {
     "citation_count": 0,
@@ -126924,10 +126924,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2506.17587": {
-    "citation_count": 2,
-    "influential_citation_count": 0,
+    "citation_count": 7,
+    "influential_citation_count": 1,
     "tldr": "This work proposes a novel Dual-Gated Depth Propagation Unit (DG-DPU) module, which allows for the adaptive propagation of information throughout the model, enforces consistency across layers, and mitigates hallucinations caused by representational drift.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2507.04531": {
     "citation_count": 1,
@@ -129672,10 +129672,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2510.19687": {
-    "citation_count": 0,
+    "citation_count": 12,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This paper employs controlled experiments from cognitive science to verify that LLMs'behavior is consistent with rational models of learning from motivated testimony, and finds they successfully discount information from biased sources in a human-like manner.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.19875": {
     "citation_count": 0,
@@ -131100,10 +131100,10 @@
     "fetched_at": "2026-06-22T09:54:15.508337+00:00"
   },
   "2602.02416": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 7,
+    "influential_citation_count": 3,
+    "tldr": "This work introduces a prompting method that structures reasoning as discrete, semantically coherent thought steps, and shows that models can localize errors more reliably within this structure than in conventional, unstructured chain-of-thought reasoning.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.02422": {
     "citation_count": 0,
@@ -131904,10 +131904,10 @@
     "fetched_at": "2026-11-23T13:59:39.524031+00:00"
   },
   "2602.02707": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A fine-grained theoretical tradeoff between expressivity and precision is demonstrated, and it is proved that a one-layer softmax Transformer can compute {\\Gamma}, with p bits of precision, but not with p-1 bits of precision.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.02708": {
     "citation_count": 0,
@@ -133908,10 +133908,10 @@
     "fetched_at": "2026-11-30T14:49:57.221142+00:00"
   },
   "2508.03365": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 7,
+    "influential_citation_count": 1,
+    "tldr": "WhisperInject is introduced, a two-stage white-box attack that constructs such benign-carrier adversarial audio that can be adversarially perturbed so that human listeners still recognize the original message while the model generates harmful content.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2508.04428": {
     "citation_count": 2,
@@ -134883,7 +134883,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "SLUM-i, a semi-supervised semantic segmentation framework together with a geographically diverse seven-city Earth observation benchmark spanning three continents, is presented and cross-city heterogeneity in urban morphology and image--mask correspondence is measured.",
-    "fetched_at": "2026-09-07T08:52:02.115285+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.04541": {
     "citation_count": 0,
@@ -138264,10 +138264,10 @@
     "fetched_at": "2026-02-27T19:46:49.657522+00:00"
   },
   "2602.06843": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 4,
+    "influential_citation_count": 1,
+    "tldr": "This work suggests that understanding arises when task-specific transformations are applied to a shared underlying relational structure of conceptual representations, and provides a mechanistic lens on how language models balance the shared structure of number representation with functional flexibility.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.06850": {
     "citation_count": 0,
@@ -138858,10 +138858,10 @@
     "fetched_at": "2026-10-26T09:37:38.922848+00:00"
   },
   "2510.22063": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 3,
+    "influential_citation_count": 1,
+    "tldr": "This work connects deep ensembles to the bootstrap estimator by decomposing it into data variability and training stochasticity; specifically, it shows that deep ensembles capture the training stochasticity component.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2511.04919": {
     "citation_count": 0,
@@ -141408,10 +141408,10 @@
     "fetched_at": "2026-07-06T08:17:29.118802+00:00"
   },
   "2602.08229": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work introduces a process-level evaluation method Process-Aware Likelihood Support (PALS), which extracts stepwise predictive-support evidence in a single scoring round, and develops CoEvalChain (A Collaborative Evaluation Blockchain), a framework for collaborative LLM evaluation that supports outcome reliability and procedural integrity through repeated assessment, robust aggregation, blockchain-backed commitments, and auditable reporting.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.08230": {
     "citation_count": 0,
@@ -143022,10 +143022,10 @@
     "fetched_at": "2026-03-30T07:56:25.158495+00:00"
   },
   "2602.09489": {
-    "citation_count": 0,
+    "citation_count": 4,
     "influential_citation_count": 0,
     "tldr": "Compute Shapley values with multiple variants of TabPFN and compare their performance with state-of-the-art methods on both simulated and real datasets; in most cases, TabPFN yields the best performance; where it does not, it is only marginally worse than the best method, at a fraction of the runtime.",
-    "fetched_at": "2026-02-27T19:46:49.657522+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.09492": {
     "citation_count": 0,
@@ -144756,10 +144756,10 @@
     "fetched_at": "2026-06-11T14:53:05.766073+00:00"
   },
   "2602.10329": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "A Variable Attribution Task is introduced in which models infer which variables determine outcomes given candidate variables, input-output trials, and predefined logical functions and provides compelling evidence that resource rationality is an emergent property of inference-time scaling itself.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.10352": {
     "citation_count": 0,
@@ -151536,10 +151536,10 @@
     "fetched_at": "2026-03-09T21:30:34.492741+00:00"
   },
   "2510.03352": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work proposes a novel framework that incorporates side information into existing diffusion-based inverse problem solvers via inference-time search, in a plug-and-play, training-free manner, and shows that augmenting each solver with this framework consistently improves the quality of the reconstructions over the corresponding original method.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2510.09201": {
     "citation_count": 0,
@@ -153618,10 +153618,10 @@
     "fetched_at": "2026-03-11T04:35:22.366879+00:00"
   },
   "2603.06278": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A novel decision-support framework using reinforcement learning (RL) for long-term flood adaptation planning that outperforms traditional optimization approaches by discovering coordinated spatial and temporal adaptation pathways and learning trade-offs between impact reduction and adaptation investment, yielding more resilient strategies.",
-    "fetched_at": "2026-03-11T04:35:22.366879+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.06256": {
     "citation_count": 0,
@@ -154862,8 +154862,8 @@
   "2603.09209": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work calibrates occupation employment estimates against a benchmark in which all reported time savings translate into lower employment, and assumes a common log employment response, a specified exposure-hours relation and population comparability.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.09184": {
     "citation_count": 0,
@@ -160173,7 +160173,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.19109": {
     "citation_count": 0,
@@ -160314,10 +160314,10 @@
     "fetched_at": "2026-04-20T06:14:04.043759+00:00"
   },
   "2602.19268": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A runtime-adaptive, performance-enhanced vector engine featuring a low-resource, iterative CORDIC-based MAC unit for edge AI acceleration that enables dynamic reconfiguration between approximate and accurate modes, exploiting the latency-accuracy trade-off for a wide range of workloads.",
-    "fetched_at": "2026-03-16T07:05:45.615214+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.19271": {
     "citation_count": 1,
@@ -164127,7 +164127,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-03-16T07:05:45.615214+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.22352": {
     "citation_count": 0,
@@ -164256,10 +164256,10 @@
     "fetched_at": "2026-12-03T01:12:06.450734+00:00"
   },
   "2602.22480": {
-    "citation_count": 0,
+    "citation_count": 17,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work introduces VeRO (Versioning, Rewards, and Observations), an outer harness that provides versioned snapshots, budget-controlled evaluation, and structured execution traces of target harnesses, and VeRO-Bench, a benchmark suite of target agents and tasks with reference evaluation procedures.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.22481": {
     "citation_count": 0,
@@ -171848,8 +171848,8 @@
   "2603.08317": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "A large-scale human-AI comparative study of egocentric action recognition using Minimal Identifiable Recognition Crops (MIRCs), defined as the smallest spatial or spatiotemporal regions sufficient for reliable human recognition, shows that human performance exhibits sharp declines when transitioning from MIRCs to subMIRCs.",
-    "fetched_at": "2026-03-30T07:56:25.158495+00:00"
+    "tldr": "The findings demonstrate that strong benchmark performance can obscure fundamental human AI misalignment and highlight limitations in current spatial and spatiotemporal representations, suggesting concrete directions for more efficient and human-aligned action recognition systems.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.08321": {
     "citation_count": 0,
@@ -175767,7 +175767,7 @@
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A comprehensive theoretical framework forelta-delta {\\delta {\\delta}-margin majority voting is established by formulating it as an absorbing Markov chain and leveraging Gambler's Ruin theory, replacing ad-hoc experimentation with model-based design where quality control and cost transparency are essential.",
-    "fetched_at": "2026-04-06T05:59:23.463186+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2411.00230": {
     "citation_count": 10,
@@ -179658,10 +179658,10 @@
     "fetched_at": "2026-04-13T06:13:27.385563+00:00"
   },
   "2603.20210": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work proposes CRoCoDiL (Continuous and Robust Conditioned Diffusion for Language), a unified fine-tuning approach that jointly trains an encoder-demasker architecture, grounding the MDM demasking in continuous latent representations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.20301": {
     "citation_count": 0,
@@ -180273,7 +180273,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.18719": {
     "citation_count": 0,
@@ -181106,8 +181106,8 @@
   "2411.01029": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work introduces semi-strong solving, which certifies exact values and canonical optimal moves on a region R: positions reachable when one fixed player follows a canonical optimal policy throughout play and the opponent may move arbitrarily, taking the union over both player orientations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2503.03361": {
     "citation_count": 0,
@@ -183627,7 +183627,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces MedImageEdu, a benchmark for multi-turn, evidence-grounded radiology patient education and provides a controlled testbed for assessing whether multimodal agents can teach from evidence rather than merely answer from text.",
-    "fetched_at": "2026-05-04T06:38:08.658601+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.14655": {
     "citation_count": 0,
@@ -186132,10 +186132,10 @@
     "fetched_at": "2026-04-20T06:14:04.043759+00:00"
   },
   "2603.28130": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
+    "citation_count": 10,
+    "influential_citation_count": 2,
     "tldr": "This comprehensive evaluation of both open-source and closed-source models uncovers a striking finding: while closed-source models (notably Gemini3-Pro) prove relatively robust, open-source alternatives suffer dramatic performance collapse, particularly on non-Latin scripts and real-world photographed documents.",
-    "fetched_at": "2026-04-20T06:14:04.043759+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.28135": {
     "citation_count": 0,
@@ -186836,8 +186836,8 @@
   "2603.24291": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Under a contextual stochastic block model, it is shown that mean aggregation can reverse the direction of the difference between the class means under heterophily, and that weighting same-class edges sufficiently more than cross-class edges preserves it.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.24436": {
     "citation_count": 0,
@@ -187406,8 +187406,8 @@
   "2603.29491": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Minimum Spanning Tree Compactness (MST-C) is introduced, a graph-based structural metric that captures higher-order geometric properties of attributions, such as spread and cohesion, and provides a robust, self-contained diagnostic for explanation compactness that complements existing notions of attribution complexity.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.29500": {
     "citation_count": 0,
@@ -195776,8 +195776,8 @@
   "2604.22565": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "HiLight, an Evidence Emphasis framework that turns evidence selection into a learned, non-destructive input-side control problem for frozen LLMs, is introduced, suggesting that evidence selection can be learned as a reusable input-side control mechanism for frozen LLMs.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.22601": {
     "citation_count": 0,
@@ -196086,10 +196086,10 @@
     "fetched_at": "2026-04-27T06:27:13.964785+00:00"
   },
   "2604.04426": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "ShieldNet is proposed, a network-level guardrail that detects MCP Tool Trojans from the traffic generated during tool execution, which generalizes to unseen servers and attacks, and adds little runtime overhead.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.04448": {
     "citation_count": 0,
@@ -198174,10 +198174,10 @@
     "fetched_at": "2026-04-27T06:27:13.964785+00:00"
   },
   "2604.06356": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
     "tldr": "It is found that speaking rate strongly affects ICL performance and is also mimicked in the output, whereas pitch range and intensity have little impact on performance and are not consistently reproduced.",
-    "fetched_at": "2026-04-27T06:27:13.964785+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.06358": {
     "citation_count": 0,
@@ -200094,10 +200094,10 @@
     "fetched_at": "2026-04-27T06:27:13.964785+00:00"
   },
   "2604.08008": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "This work introduces SearchAD, a large-scale rare image retrieval dataset for AD containing over 423k frames drawn from 11 established datasets, and establishes the first large-scale dataset for retrieval-driven data curation and long-tail perception research in AD.",
-    "fetched_at": "2026-04-27T06:27:13.964785+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.08030": {
     "citation_count": 0,
@@ -200796,10 +200796,10 @@
     "fetched_at": "2026-05-06T05:50:17.322609+00:00"
   },
   "2603.06881": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "This study presents a Physics-Informed Neural Operator (PINO)-based AI surrogate model designed for high-efficiency prediction of threshold voltage (Vth) shifts and retention behavior, and demonstrates its effectiveness on a single FeFET configuration, serving as a pathway toward modeling the retention loss mechanisms.",
-    "fetched_at": "2026-05-06T05:50:17.322609+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.12069": {
     "citation_count": 0,
@@ -200847,7 +200847,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-10-05T11:13:25.490499+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.22750": {
     "citation_count": 37,
@@ -206558,8 +206558,8 @@
   "2604.10933": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "The introduction of QShield, an analysis-guided framework for auditing hybrid quantum--classical neural networks' robustness claims, yields design principles and a practical guidelines for evaluating robustness claims about hybrid models.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.10949": {
     "citation_count": 0,
@@ -206916,10 +206916,10 @@
     "fetched_at": "2026-05-04T06:38:08.658601+00:00"
   },
   "2604.11287": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "LLM-generated exercise prescriptions showed high semantic similarity and generally aligned with guideline-based structures, but variability in quantitative components indicated that output stability may vary across prescription components even under identical prompting.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.11297": {
     "citation_count": 0,
@@ -210984,10 +210984,10 @@
     "fetched_at": "2026-05-25T08:17:25.345899+00:00"
   },
   "2605.03476": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 2,
+    "influential_citation_count": 1,
+    "tldr": "Results demonstrate that evidence-chain-based graph retrieval verification substantially improves the factual reliability of clinical documentation, while simultaneously producing reusable annotated datasets for downstream model training and distillation.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2301.08719": {
     "citation_count": 16,
@@ -211671,7 +211671,7 @@
     "citation_count": 2,
     "influential_citation_count": 0,
     "tldr": "A bandit-based meta-optimizer for searching over a discrete set of reward profiles using noisy interaction feedback, and it is shown that this mechanism can reduce hallucinations on programming benchmarks by as much as 52\\%.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.04071": {
     "citation_count": 1,
@@ -213477,7 +213477,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.05415": {
     "citation_count": 0,
@@ -214755,7 +214755,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.13298": {
     "citation_count": 0,
@@ -215684,8 +215684,8 @@
   "2605.07230": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work identifies previously overlooked patterns in the target model's behavior that emerge naturally in tree-based speculative decoding, and formalizes two properties, semantic interchangeability and convergence, arising from the redundancies in the target model's hidden state representations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.07212": {
     "citation_count": 0,
@@ -219990,10 +219990,10 @@
     "fetched_at": "2026-06-08T08:51:28.525442+00:00"
   },
   "2605.11215": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "ReCoVer is proposed, a resilient LLM pre-training system that upholds a single invariant: each iteration keeps the number of microbatches constant, ensuring per-iteration gradients remain stochastically equivalent to a failure-free run.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.11186": {
     "citation_count": 0,
@@ -220674,10 +220674,10 @@
     "fetched_at": "2026-06-01T09:23:08.061714+00:00"
   },
   "2605.11659": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Semantic Probe is proposed, a plug-and-play attention rectification framework for both adapter- and prompt-based methods that achieves strong performance and benefiting both fine-tuning paradigms.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.11632": {
     "citation_count": 0,
@@ -220992,10 +220992,10 @@
     "fetched_at": "2026-07-01T07:02:58.727703+00:00"
   },
   "2605.08851": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "The OT-Bridge Editor is proposed, which reframes localized editing as a constrained entropic optimal transport (OT) problem and leverages geometric information to steer the generation path, enabling stronger geometric control.",
-    "fetched_at": "2026-06-01T09:23:08.061714+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.08193": {
     "citation_count": 2,
@@ -221697,7 +221697,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-07-27T06:59:35.570101+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.14108": {
     "citation_count": 0,
@@ -221766,10 +221766,10 @@
     "fetched_at": "2026-09-07T08:52:02.115285+00:00"
   },
   "2605.14368": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work hypothesizes that diffusion-friendly interfaces can be identified from representation geometry and operationalizes this hypothesis using three training-free geometric proxies: local compactness, global stiffness, and effective rank.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.14323": {
     "citation_count": 0,
@@ -223346,8 +223346,8 @@
   "2604.24597": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work compares quantum kernel support vector machines (QSVMs) with classical models in simulation under a matched protocol on MIMIC-CXR chest radiograph embeddings from three encoders, six finding labels, CheXpert, MIMIC-IV-ECHO, ten OpenML tabular datasets, MNIST and Fashion-MNIST, and concludes that whether the QSVM wins depends on its configuration and the label.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.24608": {
     "citation_count": 0,
@@ -227034,10 +227034,10 @@
     "fetched_at": "2026-05-30T06:14:55.007062+00:00"
   },
   "2605.16342": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "DACA-GRPO introduces two complementary mechanisms: Denoising Progress Scores, which extract per-token importance weights from intermediate predictions at no additional forward cost, and Stratified Masking Likelihood, which partitions token positions into strata so that each token is predicted with most of the sequence as context, reducing the mean-field bias.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.16315": {
     "citation_count": 0,
@@ -228402,10 +228402,10 @@
     "fetched_at": "2026-09-09T07:39:23.658551+00:00"
   },
   "2605.21661": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work formulates test-time adaptation as a hierarchical variational model, where control is amortized into a lightweight yet expressive stochastic policy, which naturally supports few-step diffusion sampling and achieves state-of-the-art perceptual quality across several challenging inverse problems.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.21654": {
     "citation_count": 0,
@@ -229142,8 +229142,8 @@
   "2605.22102": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "ExComm, a communication protocol for exploration-stage agentic test-time scaling, is proposed, motivated by the empirical observation that the majority of intermediate errors in parallel agentic reasoning produce detectable cross-agent factual conflicts.",
-    "fetched_at": "2026-06-08T08:51:28.525442+00:00"
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.22090": {
     "citation_count": 0,
@@ -230253,7 +230253,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.22905": {
     "citation_count": 0,
@@ -230652,10 +230652,10 @@
     "fetched_at": "2026-06-04T07:36:27.723987+00:00"
   },
   "2605.23215": {
-    "citation_count": 4,
+    "citation_count": 9,
     "influential_citation_count": 0,
     "tldr": "FastKernels, a benchmark of 384 tasks drawn from 47 representative architectures across 8 categories, whose kernels suffice to reimplement 94.6% (472/499) of HuggingFace Transformers architectures with outputs matching the native implementations.",
-    "fetched_at": "2026-10-12T11:38:13.677822+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.23200": {
     "citation_count": 0,
@@ -230703,7 +230703,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.23887": {
     "citation_count": 0,
@@ -233960,8 +233960,8 @@
   "2605.24528": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work contributes a computational analysis of behavior that formalizes the cognitive process by which children generate new hypotheses and respond to environmental uncertainty as inference unfolds, and provides a computational analysis of the form generated hypotheses may take in practice.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.24490": {
     "citation_count": 0,
@@ -237066,10 +237066,10 @@
     "fetched_at": "2026-06-15T09:59:09.859126+00:00"
   },
   "2605.29491": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "It is demonstrated that reinforcement learning, specifically Group Relative Policy Optimization (GRPO) can restore the probabilistic boundary between robust and distracted behaviors, and improve robustness by up to 15.5% without compromising general instruction-following capability.",
-    "fetched_at": "2026-06-15T09:59:09.859126+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.29475": {
     "citation_count": 0,
@@ -237636,10 +237636,10 @@
     "fetched_at": "2026-06-11T14:53:05.766073+00:00"
   },
   "2605.17101": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "SEMA-RAG is proposed, a Self-Evolving Multi-Agent RAG framework for medical question answering, which assigns these roles to three specialist agents: the Interpreter Agent for clinical schema interpretation, the Explorer Agent for sufficiency-driven self-evolving retrieval, and the Arbiter Agent for evidence adjudication and answer selection.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.08145": {
     "citation_count": 0,
@@ -238464,10 +238464,10 @@
     "fetched_at": "2026-06-11T14:53:05.766073+00:00"
   },
   "2605.30794": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
+    "citation_count": 11,
+    "influential_citation_count": 2,
     "tldr": "The first comprehensive mechanical drawing understanding dataset, MechVQA, is introduced and the MechVL model is developed through a multi-stage training paradigm, building a strong domain-specialized baseline and significantly enhancing mechanical drawing understanding ability.",
-    "fetched_at": "2026-07-23T05:44:37.863636+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.30740": {
     "citation_count": 0,
@@ -239622,10 +239622,10 @@
     "fetched_at": "2026-06-01T09:23:08.061714+00:00"
   },
   "2507.07871": {
-    "citation_count": 5,
-    "influential_citation_count": 0,
+    "citation_count": 9,
+    "influential_citation_count": 1,
     "tldr": "A defense with a sample-count-independent upper bound on forgery success for blind attackers, conditional on key-symmetric, independent detector outcomes is proposed, which is modality-agnostic, since it treats the underlying watermarking method as a black-box.",
-    "fetched_at": "2026-10-12T11:38:13.677822+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2507.11198": {
     "citation_count": 0,
@@ -252254,8 +252254,8 @@
   "2605.18913": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-06-08T08:51:28.525442+00:00"
+    "tldr": "SCAFDS (Systemic Contagion-Aware Fraud Detection System), a seven-stage integrated surveillance pipeline addressing five structural limitations of prior art, is introduced.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.18915": {
     "citation_count": 0,
@@ -255198,10 +255198,10 @@
     "fetched_at": "2026-11-25T11:52:30.136958+00:00"
   },
   "2606.11386": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-06-29T14:51:03.509475+00:00"
+    "citation_count": 5,
+    "influential_citation_count": 1,
+    "tldr": "This work analyzes the predictive behavior encoded in FD-SLM hidden representations and finds that they exhibit stream-specific predictive patterns: during listening, they preferentially predict the incoming user stream, whereas during speaking, they preferentially predict the model output stream.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.11375": {
     "citation_count": 0,
@@ -256176,10 +256176,10 @@
     "fetched_at": "2026-11-27T11:32:43.261294+00:00"
   },
   "2606.12169": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work introduces OpenMedReason, a large-scale, open multimodal medical reasoning corpus comprising approximately 450K examples, including 196K examples with reasoning traces grounded in human-authored biomedical publications that exhibits its effectiveness in both supervised fine-tuning (SFT) and reinforcement-based alignment.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.12346": {
     "citation_count": 1,
@@ -259286,8 +259286,8 @@
   "2605.24845": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Cofola is introduced, a declarative language for combinatorial counting over sets, bags, tuples, sequences, partitions, and compositions, with backend-independent joint counting semantics, and exact count preservation on a supported fragment under exact symbolic computation is proved.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.24856": {
     "citation_count": 1,
@@ -259406,8 +259406,8 @@
   "2605.24957": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Spatial-Aware Dynamic Intervention (SADI) is presented, which reframes attention modulation as a smooth, continuous recalibration process that effectively rectifies semantic drift while maintaining comparable generation fluency and description richness in evaluations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.24958": {
     "citation_count": 0,
@@ -261726,10 +261726,10 @@
     "fetched_at": "2026-06-15T09:59:09.859126+00:00"
   },
   "2605.27851": {
-    "citation_count": 0,
+    "citation_count": 5,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work introduces context-flip evaluation, testing 12 models across a safety benchmark and two commonsense controls using paired variants where the nominally safe action becomes harmful in situations where the nominally safe action becomes harmful.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.27853": {
     "citation_count": 0,
@@ -263244,10 +263244,10 @@
     "fetched_at": "2026-06-15T09:59:09.859126+00:00"
   },
   "2605.29919": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "Viewing equilibrium computation as the joint problem of learning solver mechanisms and mapping the geometry of solvability is suggested, suggesting that solvability is governed by latent structural properties defining a continuous solver-aligned geometry of games.",
-    "fetched_at": "2026-06-15T09:59:09.859126+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.29927": {
     "citation_count": 1,
@@ -264258,10 +264258,10 @@
     "fetched_at": "2026-07-06T08:17:27.125493+00:00"
   },
   "2606.08402": {
-    "citation_count": 0,
+    "citation_count": 6,
     "influential_citation_count": 0,
     "tldr": "This work proposes a multi-agent orchestration framework that decomposes single-image 3D scene generation into three structured stages: scene initialization, environment construction, and multi-agent refinement, and introduces a geometry-aware layout predictor supervised by sparse geometric priors derived from point maps.",
-    "fetched_at": "2026-07-06T08:17:27.125493+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.13693": {
     "citation_count": 0,
@@ -264282,10 +264282,10 @@
     "fetched_at": "2026-12-04T03:40:28.730131+00:00"
   },
   "2606.14934": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "The Separable Neural Architecture is introduced, a function representational class combining neural approximation with tensor decomposition that serves as a compact mathematical substrate for continuous parameter manifolds to enable real-time inversion, optimization loops, and rapid uncertainty propagation.",
-    "fetched_at": "2026-06-25T06:39:20.093191+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.14929": {
     "citation_count": 0,
@@ -267357,7 +267357,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A synthetic data generation strategy tailored to indoor scenes is introduced, significantly reducing the synthetic-to-real domain gap-validated through quantitative comparisons with widely used completion datasets.",
-    "fetched_at": "2026-07-07T06:36:43.413913+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.18425": {
     "citation_count": 0,
@@ -268050,10 +268050,10 @@
     "fetched_at": "2026-11-23T13:59:39.524031+00:00"
   },
   "2606.19152": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Adsorption configuration discovery with Machine intelligence and relaxation feedback is proposed, a closed-loop multi-agent framework that enables autonomous error correction through MLFF relaxation feedback and delivers reliability, self-reflection, and interpretability simultaneously, supporting more DFT-informed autonomous chemistry workflows.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.19135": {
     "citation_count": 0,
@@ -269886,10 +269886,10 @@
     "fetched_at": "2026-06-22T09:54:15.508337+00:00"
   },
   "2606.01086": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
+    "citation_count": 6,
+    "influential_citation_count": 1,
     "tldr": "Strong Stochastic Flow Maps are proposed as a novel framework for learning the strong solution map of additive-noise SDEs, directly generalizing deterministic flow maps to the stochastic setting and a polynomial approximation to Brownian motion is introduced and shown to converge pathwise.",
-    "fetched_at": "2026-06-22T09:54:15.508337+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.01092": {
     "citation_count": 1,
@@ -271257,7 +271257,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "VLBM (Variational Latent Basis Model), a theory guided latent forecasting framework that separates stable dynamics from OOD induced deviations, achieves state of the art OOD robustness and ID accuracy, and supports latent structured forecasting as a principled route to robust prediction under mixed ID and OOD conditions.",
-    "fetched_at": "2026-06-22T09:54:15.508337+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.02147": {
     "citation_count": 0,
@@ -274290,10 +274290,10 @@
     "fetched_at": "2026-07-07T06:36:43.413913+00:00"
   },
   "2606.21008": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "It is presented evidence that analogy is at the core of LLM intelligence, and to the authors' knowledge the first eigen-equation that judges the judges for an LLM council-of-peers, which scores players as generators and judges at once.",
-    "fetched_at": "2026-08-31T08:59:33.070431+00:00"
+    "tldr": "A benchmark is introduced that is fully self-contained, needs no ground truth, and rises with the models it measures, hypothesize that both benchmarks measure the same thing in different ways: a language model holds its knowledge as archetypal contexts, relationship patterns valid across many topic domains.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.20980": {
     "citation_count": 0,
@@ -278396,8 +278396,8 @@
   "2606.26400": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-07-13T06:50:55.216510+00:00"
+    "tldr": "An agentic aggregator framework is proposed that streamlines this decision environment by coupling an optimization-based electric bus scheduling model with supervisory agents for disturbance detection, tariff adaptation, and schedule evaluation, and reveals a critical trade-off.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.26620": {
     "citation_count": 0,
@@ -280152,10 +280152,10 @@
     "fetched_at": "2026-06-29T14:51:03.509475+00:00"
   },
   "2606.09071": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 16,
+    "influential_citation_count": 3,
+    "tldr": "Across four localization benchmarks spanning multi-hop reasoning across domains, \\methodname achieves the highest localization accuracy among same-auditor methods across all four benchmarks, with the largest gains on structured tool-use traces, while providing actionable localization even when ground-truth answers are unavailable.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.09084": {
     "citation_count": 0,
@@ -281298,10 +281298,10 @@
     "fetched_at": "2026-06-29T14:51:03.509475+00:00"
   },
   "2606.10173": {
-    "citation_count": 1,
+    "citation_count": 2,
     "influential_citation_count": 1,
-    "tldr": "A feature-boundary audit method for OS-integrated AI that combines a taxonomy of six privacy-failure surfaces, a five-dimension control rubric with separate evidence grades, and explicit records for adjacent data and authority paths is presented.",
-    "fetched_at": "2026-11-02T12:00:04.386305+00:00"
+    "tldr": "A feature-boundary audit method combining six privacy-failure surfaces, a five-dimension rubric with separate evidence grades, and records for adjacent data and authority paths that identifies ambiguities in notice, retention, path ownership, and accountability is presented.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.10180": {
     "citation_count": 0,
@@ -282894,16 +282894,16 @@
     "fetched_at": "2026-07-20T06:43:29.722784+00:00"
   },
   "2606.27698": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "These evaluations across four diverse architectures demonstrate up to a 55% relative reduction in Word Error Rate, while also providing granular word- and sentence-level certifications to enhance acoustic security.",
-    "fetched_at": "2026-07-20T06:43:29.722784+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.27694": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "This work presents a novel meta-learning framework for anytime-valid certified robustness that adaptively deploys computational resources and demonstrates how anytime-validity enables adaptively allocating compute based upon application-specific risk thresholds, a form of resource triage impossible under classic certification frameworks.",
-    "fetched_at": "2026-07-08T05:42:46.607262+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.27918": {
     "citation_count": 0,
@@ -283998,10 +283998,10 @@
     "fetched_at": "2026-08-24T03:44:13.679215+00:00"
   },
   "2606.28446": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A domain-informed representation learning framework for irregular astronomical time series with Joint-Embedding predictive architecture (JEPA), combining semantics-preserving views, uncertainty-aware tokenization, and multi-view self-distillation, demonstrating that domain-informed multi-view self-distillation is an effective strategy for learning representations of irregular time series.",
-    "fetched_at": "2026-07-09T06:32:32.113831+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.28445": {
     "citation_count": 0,
@@ -285285,7 +285285,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work explores multi-agent deliberation (MAD) and introduces two novel multi-agent frameworks inspired by courtroom procedures and legal argumentation, demonstrating the potential of law-inspired multi-agent approaches for deliberation.",
-    "fetched_at": "2026-07-20T06:43:29.722784+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.30905": {
     "citation_count": 0,
@@ -285704,8 +285704,8 @@
   "2606.31178": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "AETDICE addresses both requirements within a single method and captures the distinct trade-offs induced by AET objectives, including those that combine both levels of nonlinearity, which existing approaches do not address.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.31171": {
     "citation_count": 0,
@@ -286662,10 +286662,10 @@
     "fetched_at": "2026-09-09T07:39:23.658551+00:00"
   },
   "2607.00025": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 5,
+    "influential_citation_count": 1,
+    "tldr": "This work develops a recurrent neural network (RNN) whose architecture is directly derived from the synaptic-resolution brain connectome of the fruit fly Drosophila melanogaster, and demonstrates the feasibility of training the fly connectome neural network to perform vision-based navigation in MuJoCo, achieving performance comparable to modern hand-crafted networks of similar parameter counts.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.00009": {
     "citation_count": 0,
@@ -288060,10 +288060,10 @@
     "fetched_at": "2026-07-20T06:43:29.722784+00:00"
   },
   "2607.01480": {
-    "citation_count": 1,
-    "influential_citation_count": 0,
+    "citation_count": 9,
+    "influential_citation_count": 1,
     "tldr": "Procedural Memory Distillation is proposed, which converts crossepisode signals into reusable procedural memory and distills it into the policy's weights during training, yielding a memory-free model at inference.",
-    "fetched_at": "2026-07-27T06:59:37.367620+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.01470": {
     "citation_count": 0,
@@ -290196,10 +290196,10 @@
     "fetched_at": "2026-07-06T08:17:27.125493+00:00"
   },
   "2405.15768": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "The Optimal Transport And Fisher-ratio (OTAF) objective to learn a low-dimensional projection of the ambient feature space by maximizing a Fisher ratio of between-class to within-class variation based on Wasserstein distances is proposed.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2410.11687": {
     "citation_count": 0,
@@ -293816,8 +293816,8 @@
   "2607.07235": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-07-27T06:59:35.570101+00:00"
+    "tldr": "This work introduces ORCAID, a novel method for extracting interpretable rule-based policies from RL agents operating in mixed continuous-discrete environments with continuous action spaces, with an efficient oblique decision tree training algorithm that partitions the state space by hyperplanes and fits local linear models.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.07232": {
     "citation_count": 0,
@@ -293906,8 +293906,8 @@
   "2607.07040": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work develops a novel protocol that naturally scales with agent capabilities, requires no human-authored questions, and is also judge-free, illustrating a route by which model-generated evaluation could continue to measure systems as they approach and exceed the human frontier.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.07016": {
     "citation_count": 0,
@@ -297440,8 +297440,8 @@
   "2606.23436": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Unified Slots (Unified Slots), an unsupervised framework for learning robust and disentangled object-centric representations from videos, achieves state-of-the-art performance in unsupervised object-centric video decomposition and tracking across synthetic and real-world benchmarks.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.23441": {
     "citation_count": 0,
@@ -298692,10 +298692,10 @@
     "fetched_at": "2026-07-22T05:39:53.862771+00:00"
   },
   "2607.10474": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
+    "citation_count": 2,
+    "influential_citation_count": 1,
     "tldr": "This work introduces RLVP: Reinforcement Learning with Verifiable Physics, an RL post-training framework for multi-PDE solver code generation and shows that a smaller LLM post-trained with RLVP can outperform prompting a frontier model on in-distribution PDE solver generation.",
-    "fetched_at": "2026-07-22T05:39:53.862771+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.10601": {
     "citation_count": 0,
@@ -310574,8 +310574,8 @@
   "2504.13853": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "A protein-corona-guided framework using GenShin, a geometry-enhanced pose-free graph neural network that scores lipid-protein pairs without requiring intermolecular binding poses, provides a route towards protein-corona-informed pre-synthesis design of lipid-based nanocarriers.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2504.20412": {
     "citation_count": 0,
@@ -311103,7 +311103,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.04517": {
     "citation_count": 1,
@@ -312135,7 +312135,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.21620": {
     "citation_count": 0,
@@ -312600,10 +312600,10 @@
     "fetched_at": "2026-08-14T04:42:46.807766+00:00"
   },
   "2607.22385": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "The results establish AgentRCA as a framework for diagnosing industrial faults from normal-operation data while making the evidence underlying each diagnosis explicit and inspectable.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.22355": {
     "citation_count": 0,
@@ -317538,10 +317538,10 @@
     "fetched_at": "2026-08-17T03:41:45.145259+00:00"
   },
   "2603.29888": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "On average, gen AI improves service speed and subjective service quality, measured by customer ratings, but has no significant effect on objective service quality, measured by customer retrials, in e-commerce after-sales operations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.28649": {
     "citation_count": 0,
@@ -318828,10 +318828,10 @@
     "fetched_at": "2026-08-03T06:56:53.180182+00:00"
   },
   "2607.11643": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 10,
+    "influential_citation_count": 1,
+    "tldr": "Xiaomi-Robotics-U0 is the first model to support high-quality multi-view scene generation across multiple robot embodiments and to introduce structured, controllable embodied transfer for fine-grained editing while preserving multi-view consistency and interaction dynamics.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.11649": {
     "citation_count": 0,
@@ -319140,10 +319140,10 @@
     "fetched_at": "2026-08-18T03:35:43.181239+00:00"
   },
   "2608.00026": {
-    "citation_count": 0,
+    "citation_count": 6,
     "influential_citation_count": 0,
     "tldr": "The results show that token attribution is not a reliable proxy for marginal energy under batched execution, and that measured Shapley ground truth can calibrate low-cost request features toward fairer attribution.",
-    "fetched_at": "2026-08-13T04:45:21.539655+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.00076": {
     "citation_count": 1,
@@ -320343,7 +320343,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes a plug-in video token compression framework that introduces an offline-to-online paradigm: a frequency-aware global codebook is learned once in the visual feature space and reused for lightweight online compression through codebook lookup and aggregation, reducing repeated per-video computation and the need for model-specific compression designs.",
-    "fetched_at": "2026-08-24T04:41:24.595317+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.01233": {
     "citation_count": 0,
@@ -321138,10 +321138,10 @@
     "fetched_at": "2026-08-24T04:41:24.595317+00:00"
   },
   "2608.02948": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-08-24T04:41:24.595317+00:00"
+    "citation_count": 7,
+    "influential_citation_count": 1,
+    "tldr": "It is shown that soft rubric PI provides a larger and more effective training signal on student roll-outs than hard reference completion PI in this regime, and contrary to intuition, soft rubric PI provides a larger and more effective training signal than hard reference completion PI in this regime.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.02938": {
     "citation_count": 0,
@@ -321195,7 +321195,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.02996": {
     "citation_count": 0,
@@ -321900,10 +321900,10 @@
     "fetched_at": "2026-08-24T04:41:24.595317+00:00"
   },
   "2608.03447": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "Approximate Speculative Decoding (ASD) is introduced, a training-free verifier that replaces binary first-mismatch truncation with budgeted longest-prefix selection and reuses the contiguous target-greedy suffix without additional approximate decisions or target-model forward passes.",
-    "fetched_at": "2026-09-08T07:29:37.544942+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.03428": {
     "citation_count": 0,
@@ -324048,10 +324048,10 @@
     "fetched_at": "2026-08-24T04:41:24.595317+00:00"
   },
   "2608.05439": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
     "tldr": "This work establishes a foundation for trustworthy natural language interfaces by enabling AI systems to recognize when generated specifications may not be reliable, and demonstrates improved translation reliability, robustness under the evaluated cross-tier shifts, and effective uncertainty-aware abstention.",
-    "fetched_at": "2026-08-24T04:41:24.595317+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.05346": {
     "citation_count": 0,
@@ -327975,7 +327975,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-08-24T04:42:30.808354+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.08207": {
     "citation_count": 0,
@@ -334449,7 +334449,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "RecursiveECG, an evidence-driven LLM-as-Designer framework in which an LLM serves as an offline model designer that refines ECG classifiers based on concrete failures and objective ECG evidence is presented.",
-    "fetched_at": "2026-08-17T04:39:08.775798+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2607.24434": {
     "citation_count": 0,
@@ -335274,10 +335274,10 @@
     "fetched_at": "2026-08-26T03:45:45.342561+00:00"
   },
   "2608.14825": {
-    "citation_count": 0,
+    "citation_count": 3,
     "influential_citation_count": 0,
     "tldr": "It is indicated that measurable, state-dependent misalignment can arise in competitive multi-agent environments without engineered elicitation, in patterns associated with operational scarcity and counterparty behavior rather than model capability alone.",
-    "fetched_at": "2026-09-02T07:24:13.199628+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.14808": {
     "citation_count": 0,
@@ -340893,7 +340893,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes zero-knowledge auditable control and zero-trust verifiable agentic intent architecture ($Z^2$-ACT), which integrates the aforementioned four primitives across the non-real-time and near-real-time RICs.",
-    "fetched_at": "2026-09-04T07:29:27.912123+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.21027": {
     "citation_count": 0,
@@ -346833,7 +346833,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.27010": {
     "citation_count": 0,
@@ -351168,10 +351168,10 @@
     "fetched_at": "2026-09-09T07:39:23.658551+00:00"
   },
   "2608.29308": {
-    "citation_count": 0,
+    "citation_count": 5,
     "influential_citation_count": 0,
-    "tldr": "The main contribution is to show how stability with respect to a random $D$ can be used to bound distortion, and combines infinite-dimensional conic linear-programming duality, heuristic nonlinear optimization, and exact rational verification via the Bernstein basis.",
-    "fetched_at": "2026-09-09T07:39:23.658551+00:00"
+    "tldr": "The proof introduces random-size stable lotteries, proves their existence, and derives the new bound through a potential argument, improving the upper bound to 2.1441.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.29307": {
     "citation_count": 0,
@@ -352173,7 +352173,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2609.00450": {
     "citation_count": 0,
@@ -354237,7 +354237,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-09-14T08:49:46.575437+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2609.02685": {
     "citation_count": 0,
@@ -375033,7 +375033,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "JuntaLearner is introduced, a gradient-based circuit discovery method that learns to rank components by their causal impact across varying-sized sets of components and witnesses, and measures of necessity and task specificity, and the circuit recognition score are introduced.",
-    "fetched_at": "2026-10-13T09:49:26.224703+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.04211": {
     "citation_count": 0,
@@ -380421,7 +380421,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A Cross-Medium Recovery Policy (CMRP) centered on confidence-triggered template selection is introduced that supplies MixFormerV2 with the fixed initial template, a window-best pre-trigger template, and a trigger-frame Kalman-guided image crop, together with their associated weights, without retraining the visual backbone.",
-    "fetched_at": "2026-11-02T12:00:00.557399+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.11019": {
     "citation_count": 0,
@@ -385449,7 +385449,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2609.27276": {
     "citation_count": 0,
@@ -389166,10 +389166,10 @@
     "fetched_at": "2026-11-02T12:00:00.557399+00:00"
   },
   "2610.05912": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "MiniCorp, an office simulator for studying how agents can collectively run a company while generating enterprise data at scale, is introduced and end-to-end fidelity against patterns reported in empirical studies of real markets is evaluated.",
-    "fetched_at": "2026-11-02T12:00:00.557399+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.18355": {
     "citation_count": 0,
@@ -391611,7 +391611,7 @@
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "Stochastic Truncated On-Policy Distillation (STOPD) is introduced, which accelerates OPD by randomly truncating student rollouts and correcting the resulting sampling bias with blockwise inverse-probability weighting (IPW).",
-    "fetched_at": "2026-11-25T11:52:30.136958+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.21594": {
     "citation_count": 10,
@@ -393012,10 +393012,10 @@
     "fetched_at": "2026-10-27T08:27:52.168825+00:00"
   },
   "2610.23195": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "This work presents a configuration-oriented analysis and decision guidelines for scalable DNN fuzzing targeting two bottlenecks: inefficient seed utilization and the cost of coverage guidance and shows that retraining with generated corner cases improves generalization robustness by up to 77 percentage points on average.",
-    "fetched_at": "2026-10-27T08:27:52.168825+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.23194": {
     "citation_count": 0,
@@ -393069,7 +393069,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Human-centric impact localization is introduced, a new task that localizes target physical impacts temporally within a video and spatially on the human body and shows that physical impact localization remains challenging for existing methods.",
-    "fetched_at": "2026-10-26T09:39:12.750060+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.22885": {
     "citation_count": 0,
@@ -400461,7 +400461,7 @@
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "This work proposes a framework close to recursive self-improvement: the same frozen model, on the same version of the harness, first solves tasks as the solver and then, as the proposer, reads the complete run records and directly edits the harness that runs it.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2609.38379": {
     "citation_count": 1,
@@ -401409,7 +401409,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is found that blackout and freezing produce distinct physical failure modes even when task-success rates are similarly low: freezing causes more extreme joint behavior, whereas blackout after gripper closure can cause more object drops, most markedly without proprioception.",
-    "fetched_at": "2026-10-19T09:34:19.423045+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2609.39146": {
     "citation_count": 0,
@@ -402189,7 +402189,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "ConflictGuide reduces task and conflict-related errors by up to 28% and 14%, respectively, relative to scalar-only AutoResearch, with gains extending to other code agents, with gains extending to other code agents.",
-    "fetched_at": "2026-10-19T09:34:19.423045+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2609.39955": {
     "citation_count": 0,
@@ -404871,7 +404871,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.24014": {
     "citation_count": 0,
@@ -406665,7 +406665,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This investigation reveals important limitations of the current methods that try to leverage internal VLM signals to detect hallucinations and suggests that strong detection performance is often driven by detecting language-based hallucinations, and when methods rely on token position, they tend to be less visually grounded and exhibit reduced robustness when hallucinations occur earlier in a text response.",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.27012": {
     "citation_count": 0,
@@ -408032,8 +408032,8 @@
   "2503.00128": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-11-09T12:43:14.474132+00:00"
+    "tldr": "This work presents AnnoCaseLaw as a densely annotated benchmark comprising $471$ U.S. civil-negligence court opinions with more than $12,000$ expert highlights across five annotation categories and evaluates proprietary frontier, open-weight, legal-specialised, and decision models on their ability to reproduce these annotations.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.18297": {
     "citation_count": 0,
@@ -408315,7 +408315,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.29010": {
     "citation_count": 0,
@@ -409905,7 +409905,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-09T12:43:14.474132+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.30349": {
     "citation_count": 0,
@@ -410967,7 +410967,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Temporal Gradient Magnitude (TGM) is introduced which performs content-aware sampling to concentrate computation on informative regions while avoiding redundant processing and demonstrates that content-aware allocation of VLM capacity, processing fewer frames more intelligently rather than all frames uniformly, is a more effective axis of progress than uniformly densifying VLM inference across frames.",
-    "fetched_at": "2026-11-09T12:43:14.474132+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.31461": {
     "citation_count": 0,
@@ -411165,7 +411165,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.05140": {
     "citation_count": 0,
@@ -412773,7 +412773,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.06765": {
     "citation_count": 0,
@@ -417240,10 +417240,10 @@
     "fetched_at": "2026-11-16T12:24:09.519733+00:00"
   },
   "2610.36288": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "This work examines whether a targeted LLM training approach can transfer distinct RE skills to open models via inverse basic-block execution: given an x86-64 basic block and a desired output register state, the model predicts the input register values that produce it.",
-    "fetched_at": "2026-11-16T12:24:09.519733+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.36208": {
     "citation_count": 0,
@@ -417537,7 +417537,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.36668": {
     "citation_count": 0,
@@ -417663,7 +417663,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.36623": {
     "citation_count": 0,
@@ -418533,7 +418533,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.37689": {
     "citation_count": 0,
@@ -420801,7 +420801,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Subliminal learning, the transfer of a model's trait through data with no semantic trace of it, has been shown for students trained on a teacher's text, and is established as a chain of four stages: the trait must show in the judge's scores, favour strings that move the student, accumulate and reach the answers.",
-    "fetched_at": "2026-11-10T10:53:02.909905+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.41296": {
     "citation_count": 0,
@@ -420861,7 +420861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.41677": {
     "citation_count": 0,
@@ -425703,7 +425703,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.03684": {
     "citation_count": 0,
@@ -427455,7 +427455,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-23T22:26:07.835075+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.07222": {
     "citation_count": 0,
@@ -427929,7 +427929,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.07646": {
     "citation_count": 0,
@@ -427998,10 +427998,10 @@
     "fetched_at": "2026-11-23T13:59:39.524031+00:00"
   },
   "2611.08269": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A preregistered study of 73 tasks on 60 documented changes in CPython, Node.js and SQLite finds that after an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.08263": {
     "citation_count": 0,
@@ -428511,7 +428511,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.25359": {
     "citation_count": 0,
@@ -430881,7 +430881,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.09140": {
     "citation_count": 0,
@@ -433971,7 +433971,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The CArdio-Respiratory Multi-modal ENcoder (CARMEN), a single encoder pretrained without labels on ten cardiorespiratory waveforms, outperformed three pretrained foundation models on 14--17 of 19 tasks, and none of them exceeded it on any task.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.14889": {
     "citation_count": 0,
@@ -434055,7 +434055,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Inspired by multi-timescale predictive coding in the human brain, $\\varepsilon$-WM is proposed, a world model that adapts to unknown dynamics through error-driven corrections across fast and slow timescales.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.15067": {
     "citation_count": 0,
@@ -434115,7 +434115,7 @@
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "RSI-PDEbench is introduced, a benchmark of 1,001 cases spanning 42 equation templates, including both classical and fractional PDEs, and RSI-PDE, a recursively self-improving agent harness that shortlists candidate equations by residual loss, uses relative $L^2$ feedback to refine coefficients and numerical solvers, and applies a validation gate to policy and memory updates.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.14942": {
     "citation_count": 0,
@@ -434157,7 +434157,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The type-theoretic and institutional foundations of Eigenius, a kernel for provenance-preserving scientific stores, are presented and consistency in Grothendieck universes is proved and mechanize the metatheory in Lean 4 with zero sorry.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.15101": {
     "citation_count": 0,
@@ -434493,7 +434493,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "EvoTrias sets a new state of the art on mathematical, systems, and algorithm-design benchmarks, a separation-of-powers architecture in which each decision has one owner: Structured Governance for what spans evolution rounds, Open Proposal for construction inside a task, and Protected Judgment behind a private evaluator.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.15268": {
     "citation_count": 0,
@@ -434574,10 +434574,10 @@
     "fetched_at": "2026-11-30T14:49:54.674206+00:00"
   },
   "2611.15968": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "DuoJEPA trains one encoder per modality with the self-supervised LeJEPA objective and appends to each encoder a single transformer layer that translates its embedding into the other encoder's space, supervised by a contrastive objective computed entirely within that target space.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.15814": {
     "citation_count": 0,
@@ -434673,7 +434673,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Four mechanistic observation lenses are defined: the structural lens observes component updates, the representational lens observes hidden states, the distributional lens observes token probabilities, and the semantical lens observes distributions over meanings, which gives a principle for selecting UQ methods for different targets.",
-    "fetched_at": "2026-11-29T11:07:03.809819+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.16013": {
     "citation_count": 0,
@@ -434889,7 +434889,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.17527": {
     "citation_count": 0,
@@ -435267,7 +435267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.17814": {
     "citation_count": 0,
@@ -435381,7 +435381,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "X-Nav is presented, to the authors' knowledge the first system to take a bipedal humanoid through a language-instructed long-horizon mission from indoors to outdoors, and achieves competitive results on the R2R-CE and RxR-CE benchmarks.",
-    "fetched_at": "2026-11-23T22:26:07.835075+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.17556": {
     "citation_count": 0,
@@ -436377,13 +436377,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "MedEvo, which uses medical knowledge, namely a tag taxonomy and error-type diagnosis, to navigate both trajectory repair and data selection, shows that failed trajectories contain reasoning worth preserving, that repair success does not imply learning value, and that independent feedback is key to sustained improvement.",
-    "fetched_at": "2026-11-16T12:24:09.519733+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.17718": {
     "citation_count": 1,
     "influential_citation_count": 1,
     "tldr": "",
-    "fetched_at": "2026-11-16T12:24:09.519733+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.20586": {
     "citation_count": 0,
@@ -436539,7 +436539,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2610.35031": {
     "citation_count": 0,
@@ -438693,7 +438693,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.19043": {
     "citation_count": 0,
@@ -439467,7 +439467,7 @@
     "citation_count": 2,
     "influential_citation_count": 0,
     "tldr": "This is the first work that achieves safe autonomous control of vehicles in oversteer while simultaneously avoiding obstacles, and Experimental results show that QC-SAC attains near-optimal driving policies, significantly surpassing state-of-the-art IL, RL, and HL baselines.",
-    "fetched_at": "2026-11-26T11:36:52.508800+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2504.01301": {
     "citation_count": 12,
@@ -439947,7 +439947,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.20242": {
     "citation_count": 0,
@@ -440121,7 +440121,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.23611": {
     "citation_count": 0,
@@ -441576,10 +441576,10 @@
     "fetched_at": "2026-11-27T11:32:43.261294+00:00"
   },
   "2611.17309": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A learned version of Hopfield&Tank's energy from the 80s, which is term CRAM, solves 99.996% of Sudoku-Extreme and 100% of Maze-Unique test puzzles after 42 ms and 132 ms of training on one GPU, at least 1,000x faster than looped models on these tasks.",
-    "fetched_at": "2026-11-27T11:32:43.261294+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.00172": {
     "citation_count": 0,
@@ -441957,7 +441957,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Post-hoc rewriting is used to reduce demographic disparities in LLM-generated text when the source model is inaccessible and should be reported as transfer across objectives, evaluators and their prompts, and editing policies.",
-    "fetched_at": "2026-11-28T10:59:33.524939+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.25254": {
     "citation_count": 0,
@@ -442269,7 +442269,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.25754": {
     "citation_count": 0,
@@ -443019,13 +443019,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.22537": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.10684": {
     "citation_count": 1,
@@ -443115,13 +443115,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26940": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26935": {
     "citation_count": 0,
@@ -443157,7 +443157,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26734": {
     "citation_count": 0,
@@ -443175,13 +443175,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26938": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26912": {
     "citation_count": 0,
@@ -443199,7 +443199,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26849": {
     "citation_count": 0,
@@ -443421,7 +443421,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27106": {
     "citation_count": 0,
@@ -443529,7 +443529,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27032": {
     "citation_count": 0,
@@ -443589,7 +443589,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27149": {
     "citation_count": 0,
@@ -443613,7 +443613,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27064": {
     "citation_count": 0,
@@ -443649,7 +443649,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27214": {
     "citation_count": 0,
@@ -443733,7 +443733,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27390": {
     "citation_count": 0,
@@ -443931,7 +443931,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27368": {
     "citation_count": 0,
@@ -444183,7 +444183,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27673": {
     "citation_count": 0,
@@ -444285,7 +444285,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27504": {
     "citation_count": 0,
@@ -444345,7 +444345,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.27963": {
     "citation_count": 1,
@@ -445371,7 +445371,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-11-23T13:59:39.524031+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.02510": {
     "citation_count": 0,
@@ -447819,7 +447819,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28263": {
     "citation_count": 0,
@@ -447861,7 +447861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28193": {
     "citation_count": 0,
@@ -448191,7 +448191,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28418": {
     "citation_count": 0,
@@ -448287,7 +448287,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28465": {
     "citation_count": 0,
@@ -448353,7 +448353,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28529": {
     "citation_count": 0,
@@ -448491,7 +448491,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28660": {
     "citation_count": 0,
@@ -448521,7 +448521,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28618": {
     "citation_count": 0,
@@ -448701,7 +448701,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.29099": {
     "citation_count": 0,
@@ -448821,7 +448821,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.29006": {
     "citation_count": 0,
@@ -448845,7 +448845,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.28968": {
     "citation_count": 0,
@@ -449229,7 +449229,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.29375": {
     "citation_count": 0,
@@ -449373,13 +449373,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31246": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.29120": {
     "citation_count": 0,
@@ -449595,7 +449595,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31570": {
     "citation_count": 0,
@@ -449709,7 +449709,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31475": {
     "citation_count": 0,
@@ -449751,7 +449751,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31345": {
     "citation_count": 0,
@@ -449853,7 +449853,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31690": {
     "citation_count": 0,
@@ -449889,7 +449889,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31787": {
     "citation_count": 0,
@@ -449919,13 +449919,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31686": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31682": {
     "citation_count": 0,
@@ -450057,7 +450057,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31801": {
     "citation_count": 0,
@@ -450075,7 +450075,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31767": {
     "citation_count": 0,
@@ -450201,13 +450201,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31892": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.32031": {
     "citation_count": 0,
@@ -450267,7 +450267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31868": {
     "citation_count": 1,
@@ -450309,7 +450309,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31977": {
     "citation_count": 2,
@@ -450705,7 +450705,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.32199": {
     "citation_count": 0,
@@ -450897,7 +450897,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.32431": {
     "citation_count": 0,
@@ -450945,7 +450945,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2606.08340": {
     "citation_count": 7,
@@ -451239,7 +451239,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33390": {
     "citation_count": 0,
@@ -451377,7 +451377,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33399": {
     "citation_count": 0,
@@ -451419,7 +451419,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33162": {
     "citation_count": 0,
@@ -451635,7 +451635,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33605": {
     "citation_count": 0,
@@ -451647,7 +451647,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33563": {
     "citation_count": 0,
@@ -451809,7 +451809,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34075": {
     "citation_count": 0,
@@ -451881,7 +451881,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33893": {
     "citation_count": 0,
@@ -451899,7 +451899,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.33957": {
     "citation_count": 0,
@@ -452019,7 +452019,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34130": {
     "citation_count": 0,
@@ -452151,7 +452151,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34366": {
     "citation_count": 0,
@@ -452355,7 +452355,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34440": {
     "citation_count": 0,
@@ -452469,7 +452469,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34703": {
     "citation_count": 0,
@@ -452571,7 +452571,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34656": {
     "citation_count": 0,
@@ -452691,7 +452691,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34986": {
     "citation_count": 0,
@@ -452745,7 +452745,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.31065": {
     "citation_count": 0,
@@ -452781,7 +452781,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.34988": {
     "citation_count": 0,
@@ -452871,7 +452871,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35363": {
     "citation_count": 0,
@@ -452949,7 +452949,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35264": {
     "citation_count": 0,
@@ -453105,13 +453105,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35092": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35058": {
     "citation_count": 0,
@@ -453177,7 +453177,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35465": {
     "citation_count": 0,
@@ -453213,7 +453213,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35702": {
     "citation_count": 0,
@@ -453267,7 +453267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35595": {
     "citation_count": 0,
@@ -453339,7 +453339,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35509": {
     "citation_count": 0,
@@ -453489,19 +453489,19 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.36016": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35996": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35977": {
     "citation_count": 0,
@@ -453645,13 +453645,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.35747": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.36007": {
     "citation_count": 0,
@@ -453843,7 +453843,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.36404": {
     "citation_count": 0,
@@ -454041,7 +454041,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2508.16636": {
     "citation_count": 2,
@@ -456585,7 +456585,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.37975": {
     "citation_count": 0,
@@ -456627,7 +456627,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.26553": {
     "citation_count": 0,
@@ -456747,7 +456747,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38033": {
     "citation_count": 0,
@@ -456897,7 +456897,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38195": {
     "citation_count": 0,
@@ -456921,13 +456921,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38190": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38189": {
     "citation_count": 0,
@@ -456987,7 +456987,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38312": {
     "citation_count": 0,
@@ -457101,7 +457101,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38245": {
     "citation_count": 0,
@@ -457131,7 +457131,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38397": {
     "citation_count": 0,
@@ -457167,7 +457167,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38273": {
     "citation_count": 0,
@@ -457191,13 +457191,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38456": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38444": {
     "citation_count": 0,
@@ -457251,7 +457251,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38268": {
     "citation_count": 0,
@@ -457401,7 +457401,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38606": {
     "citation_count": 0,
@@ -457635,7 +457635,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38925": {
     "citation_count": 0,
@@ -457665,7 +457665,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38823": {
     "citation_count": 0,
@@ -457695,7 +457695,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38857": {
     "citation_count": 0,
@@ -457713,7 +457713,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.39151": {
     "citation_count": 0,
@@ -457761,7 +457761,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38906": {
     "citation_count": 0,
@@ -457773,7 +457773,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.39145": {
     "citation_count": 0,
@@ -457839,7 +457839,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38931": {
     "citation_count": 0,
@@ -457869,7 +457869,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.38972": {
     "citation_count": 0,
@@ -457911,7 +457911,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.39287": {
     "citation_count": 0,
@@ -458049,7 +458049,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2611.39371": {
     "citation_count": 0,
@@ -458178,88 +458178,88 @@
     "fetched_at": "2026-12-06T11:02:08.258623+00:00"
   },
   "2509.03370": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "The Neural Field Turing Machine (NFTM), a theoretical framework for computation on spatial fields through local, iterative updates, is introduced and its practical realizability is demonstrated through three minimal instantiations using standard neural architectures.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2409.18142": {
-    "citation_count": 0,
+    "citation_count": 35,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This paper presents a systematic and comprehensive overview of 358 peer-reviewed multimodal benchmarks published between 2024 and 2026, and distill actionable benchmark design blueprints and a pre-release validity checklist to guide reliable evaluation design.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2508.11738": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 20,
+    "influential_citation_count": 3,
+    "tldr": "This study systematically reviewed 109 studies published between 2019 and 2024 to identify key patterns and insights regarding AI implementation in rural healthcare delivery and reveals significant promise for AI applications, such as predictive analytics, telemedicine platforms, and automated diagnostic tools, in improving healthcare accessibility, quality, and efficiency.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2505.20890": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "CoDA, a frequency-asymmetric co-design for quantized, batch-normalized edge convolutional neural networks (CNNs) that improves accuracy by up to 8.63 pp on CIFAR10-C and 6.99 pp on ImageNet-C over forward-only TTA baselines, and improves the accuracy-efficiency tradeoff with INT8 execution of compute-heavy layers on edge platforms.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2403.13850": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2506.09659": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 10,
+    "influential_citation_count": 1,
+    "tldr": "The IFG method improves both exploration and final performance on math and code tasks, and combines well with Reinforcement Learning from Verifier Feedback (RLVF), and can be used to increase the diversity of instruction-tuned models.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2409.07415": {
-    "citation_count": 0,
+    "citation_count": 4,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "A thorough examination of existing healthcare AI S&P research is provided, offering a unified framework that enables the identification of under-explored areas and compelling insights into the pressing need for cybersecurity research in the rapidly evolving field of healthcare AI.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "1604.03655": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 192,
+    "influential_citation_count": 17,
+    "tldr": "This work considers the well-studied cake cutting problem and proposes a discrete and bounded envy-free protocol for any number of agents that can find in at most nn+1 queries an envy- free partial allocation of the cake.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.07924": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "Trajectory-Shaped Discrete Flow Matching (TS-DFM) achieves the best perplexity of any discrete-generation baseline the authors compare against, including methods trained on 6x more data or using 5x larger models.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.27437": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "This work proposes MGRetrieval, a progressive retrieval method through intent-specific memory regions for long-term dialogue agents that achieves the strongest overall performance among the evaluated retrieval baselines and consistently improves three representative memory systems while substantially reducing their token costs.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2603.27016": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "GGL is presented, a novel iterative method for shape reconstruction from point clouds leveraging an unconditioned generative model as a prior that efficiently leverages the prior to generatively reconstruct realistic shapes, while maintaining the measurement consistency of optimization-based methods.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2604.09967": {
-    "citation_count": 0,
-    "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "citation_count": 20,
+    "influential_citation_count": 1,
+    "tldr": "This work proposes Muon$^2, an extension of Muon, to improve both quality and efficiency by applying Adam-style adaptive second-moment preconditioning before orthogonalization, and characterize the practical orthogonalization quality via directional alignment.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2605.09167": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "WorldSpeech, a 24 kHz multilingual speech corpus comprising 65k hours of aligned audio-transcript data across 76 languages, collected from diverse public sources including parliamentary proceedings, international broadcasts, and public-domain audiobooks, is introduced.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2602.18089": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "tldr": "DohaScript is introduced, a parallel multi-writer dataset of handwritten Hindi text collected from 531 contributors that aims to provide a controlled, quality-validated benchmark for advancing continuous handwritten Devanagari research in low-resource settings.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2608.22071": {
     "citation_count": 2,
@@ -458337,7 +458337,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00004": {
     "citation_count": 0,
@@ -458547,19 +458547,19 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00380": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00307": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00427": {
     "citation_count": 0,
@@ -458709,7 +458709,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00577": {
     "citation_count": 0,
@@ -458775,7 +458775,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00583": {
     "citation_count": 0,
@@ -458805,7 +458805,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00503": {
     "citation_count": 0,
@@ -458817,7 +458817,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00457": {
     "citation_count": 0,
@@ -458865,7 +458865,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00752": {
     "citation_count": 0,
@@ -458883,7 +458883,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00543": {
     "citation_count": 0,
@@ -458991,7 +458991,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00604": {
     "citation_count": 0,
@@ -459009,7 +459009,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.01021": {
     "citation_count": 0,
@@ -459135,7 +459135,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00803": {
     "citation_count": 0,
@@ -459159,7 +459159,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00985": {
     "citation_count": 0,
@@ -459171,7 +459171,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00963": {
     "citation_count": 1,
@@ -459267,7 +459267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.00917": {
     "citation_count": 1,
@@ -459417,7 +459417,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.01202": {
     "citation_count": 0,
@@ -459501,7 +459501,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.01153": {
     "citation_count": 0,
@@ -459513,7 +459513,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.01308": {
     "citation_count": 0,
@@ -459561,7 +459561,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.01304": {
     "citation_count": 0,
@@ -459585,7 +459585,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.01143": {
     "citation_count": 0,
@@ -459771,7 +459771,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.03822": {
     "citation_count": 0,
@@ -459789,7 +459789,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04379": {
     "citation_count": 0,
@@ -459861,7 +459861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04376": {
     "citation_count": 0,
@@ -459951,7 +459951,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04685": {
     "citation_count": 0,
@@ -460005,7 +460005,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04816": {
     "citation_count": 0,
@@ -460089,7 +460089,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04598": {
     "citation_count": 0,
@@ -460155,7 +460155,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04785": {
     "citation_count": 0,
@@ -460191,7 +460191,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04731": {
     "citation_count": 0,
@@ -460305,7 +460305,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05164": {
     "citation_count": 0,
@@ -460335,7 +460335,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05037": {
     "citation_count": 0,
@@ -460359,13 +460359,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05007": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05153": {
     "citation_count": 0,
@@ -460413,7 +460413,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.04853": {
     "citation_count": 0,
@@ -460575,7 +460575,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05241": {
     "citation_count": 0,
@@ -460767,7 +460767,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05348": {
     "citation_count": 0,
@@ -460791,7 +460791,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05204": {
     "citation_count": 0,
@@ -460887,13 +460887,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05497": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05484": {
     "citation_count": 0,
@@ -460905,7 +460905,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05532": {
     "citation_count": 0,
@@ -461079,7 +461079,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.05666": {
     "citation_count": 0,
@@ -461397,12 +461397,1506 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-06T11:02:08.258623+00:00"
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   },
   "2612.02011": {
     "citation_count": 1,
     "influential_citation_count": 1,
     "tldr": "This survey provides an overview of the known connections between GNNs and modal logic, and covers expressive power, static analysis, verification, explanation, graph transformers, as well as expressive extensions that take GNNs beyond the Weisfeiler-Leman barrier.",
     "fetched_at": "2026-12-05T11:18:07.081066+00:00"
+  },
+  "2508.21739": {
+    "citation_count": 2,
+    "influential_citation_count": 0,
+    "tldr": "A benchmark comparison showed that SNL achieves competitive or superior latency in most tested architectures, while in some cases also offering FPGA resource savings, demonstrates SNL's versatility, opening new opportunities for researchers and academics in fields such as high-energy physics, medical imaging, robotics, and many more.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2602.23614": {
+    "citation_count": 3,
+    "influential_citation_count": 0,
+    "tldr": "A systematic benchmark of multimodal fusion between Electronic Health Records (EHR) and chest X-rays (CXR) on standardized cohorts from MIMIC-IV and MIMIC-CXR is conducted, aiming to answer four fundamental questions: when multimodal fusion improves clinical prediction, how different fusion strategies compare, how robust existing methods are to missing modalities, and whether multimodal models achieve algorithmic fairness.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2508.13049": {
+    "citation_count": 8,
+    "influential_citation_count": 0,
+    "tldr": "XR-NPE establishes itself as a scalable, precision-adaptive compute engine for future resource-constrained XR devices as well as a layer-adaptive hybrid-algorithmic implementation that supports ultra-low bit precision to significantly reduce memory bandwidth requirements.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2504.15323": {
+    "citation_count": 4,
+    "influential_citation_count": 0,
+    "tldr": "This work formulate gradient descent as an Euler discretization of an ordinary differential equation and train an auxiliary network to predict the task-conditional drift using only the few-shot support set, establishing a practical middle ground between direct transfer and fully fine-tuned approaches.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2411.19140": {
+    "citation_count": 6,
+    "influential_citation_count": 0,
+    "tldr": "Investigation of ChatGPT-4o's multimodal content generation reveals that ChatGPT-4o consistently censors sexual content and nudity, while showing leniency towards violence and drug use, calling for more balanced and ethical content moderation practices.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2507.11710": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "This work proposes FLEX as a GGM framework which leverages two mechanism: (1) structurally-conditioned graph generation, and (2) adversarial co-training between an auto-encoder and GNN.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2504.10679": {
+    "citation_count": 4,
+    "influential_citation_count": 0,
+    "tldr": "The present framework offers an accurate and scalable solution for brand reputation monitoring in code-mixed and low-resource banking environments and confirms that fine-tuned transformer models outperform traditional methods in multilingual financial text analysis.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2507.00951": {
+    "citation_count": 13,
+    "influential_citation_count": 1,
+    "tldr": "This paper analyzes the architectural and cognitive foundations of general intelligence, highlighting the role of modular reasoning, persistent memory, and multi-agent coordination, and emphasizes the rise of Agentic RAG frameworks that combine retrieval, planning, and dynamic tool use to enable more adaptive behavior.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2506.09286": {
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "tldr": "This research addresses this challenge by incorporating the effects of sub-sampling in the derivation of causal graphs, resulting in more accurate and intuitive outcomes, and uses a constraint optimization approach, specifically answer set programming (ASP), to find the optimal set of answers.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2502.13524": {
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "tldr": "In the MobileViM network, a new dimension-independent mechanism and a dual-direction traversing approach to incorporate with a vision-Mamba-based framework are invented, which achieves segmentation speeds exceeding 90 frames per second on a single graphics processing unit.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2604.02490": {
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "tldr": "This paper presents a zero-label malware family classification framework based on a weighted hierarchical ensemble of pretrained large language models (LLMs) that enhances robustness, reduces individual model instability, and aligns with analyst-style reasoning.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2209.08538": {
+    "citation_count": 418,
+    "influential_citation_count": 18,
+    "tldr": "The Road Damage Dataset, RDD2022, encompassing of 47,420 road images from majorly six countries, Japan, India, the Czech Republic, Norway, the United States, and China, is described, offering a rich resource for algorithmic evaluation in diverse image\u2010based applications, including classification and object detection.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2505.10278": {
+    "citation_count": 13,
+    "influential_citation_count": 3,
+    "tldr": "The Multi-Agent Scaling Simulation (MASS) is introduced, a novel framework that leverages multi-agent simulation for direct, end-to-end portfolio construction and demonstrates that as the number of agents increases exponentially, the aggregated decisions yield progressively higher excess returns.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2311.09269": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "A new 6DoF OPE network (NormNet) for different scale objects in stacked scenarios, where each object's scale is first learned with point-wise regression, and all objects in the stacked scenario are normalized into the same scale through semantic segmentation and affine transformation.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2506.14477": {
+    "citation_count": 25,
+    "influential_citation_count": 4,
+    "tldr": "gui-Robust is introduced, a novel dataset designed for comprehensive GUI agent evaluation, explicitly incorporating seven common types of anomalies observed in everyday GUI interactions, and a semi-automated dataset construction paradigm that collects user action sequences from natural interactions via RPA tools and then generates corresponding step and task descriptions for these actions with the assistance of MLLMs.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2508.08314": {
+    "citation_count": 19,
+    "influential_citation_count": 2,
+    "tldr": "This study introduces and evaluates an iterative refinement strategy for question generation, repeatedly producing, assessing, and improving questions through cycles of LLM-generated critique and revision, and suggests that for students in this sample the AI-generated questions performed comparably to expert-created questions designed for standardized exams.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2602.13303": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "Orthogonal Variance Guidance (OVG), an inference-time method that corrects the ODE dynamics to enforce the theoretical Gaussian noise magnitude within the null-space of the structural gradient, is proposed.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06371": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06370": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2611.37500": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "This work reproduces a hint-induced authorization bypass in a real agent stack built on the OpenAI Agents SDK and the official MCP filesystem server and shows that this practice creates a security problem.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.02421": {
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "tldr": "This work studies one trap: a flagged exception handler in a function whose docstring says the exception must propagate, a flagged exception handler in a function whose docstring says the exception must propagate, and how to test the documented behavior.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06379": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06375": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06345": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2611.41591": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "The evaluated models missed most annotated issues and often described a different issue even when the category and time matched, which is unusual for clinical issue discovery, temporal localization, and explanation within hospital narratives.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06351": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06334": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06323": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.03227": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "ValIGN is introduced, a framework that estimates question-conditioned corpus stance through full-corpus lexical counting, reservoir sampling, stance judgment, and multilingual pooling, and it is shown that measured corpus stance predicts model response distributions beyond question text.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2611.31056": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "DKnown-Jev-2 is presented, an article-level answer evidence classifier designed for evidence integration across multiple paragraphs that jointly encodes question conditions, article metadata, and paragraph content, and uses a pointer-style classification head to predict Answer Evidence (AE) and Non-answer Evidence (NE) in a single forward pass.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.05986": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "ABot-World-0.5 is presented, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity and chart a full-stack path toward Reliable Physical Intelligence in worlds where users can anticipate the effects of every action.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.02370": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "A fixed-answerer intervention raises InternVL3 accuracy when its self-predicted crop is replaced by a Qwen-predicted crop, indicating that localization quality is a major bottleneck on V*.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2611.16493": {
+    "citation_count": 1,
+    "influential_citation_count": 0,
+    "tldr": "ReA-Bench is introduced, a diagnostic benchmark for auditing responsible agent behavior that organizes auditing challenges into six tiers: internal safety knowledge, contradictions within trajectories, evidence retrieval in long contexts, verification of sources and reasoning, indirect steering, and missing information.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06380": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06331": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06223": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "This work establishes an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data, and studies the limit of fresh data by fitting a scaling law over one nominal pass.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2611.31082": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "Evaluating the capability of LLM agents in the hardware domain, ChiProgramBench, a benchmark of 18 tasks derived from open-source processors, accelerators, codecs, transforms, interconnects, and control circuits, shows that behavioral recovery and efficient implementation remain distinct challenges in hardware.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06384": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06341": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06337": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06330": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06327": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.02298": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "WebRelay, a plan-first, phrase-last synthesis framework that locks cross-site routes, deliverables, and trajectory-checkable requirements over a 517-site typed information-flow graph before a language model chooses entities and phrases goals, is developed, yielding 3,549 tasks.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2611.36857": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "TheoremV, an agentic framework that uses Lean 4 theorem proving to automatically build complete proofs of end-to-end functional equivalence between large-scale RTL designs and high-level reference models, is presented.",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06768": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06759": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06724": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06721": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06712": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06650": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06594": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06546": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06477": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06385": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06667": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06638": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06583": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06563": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06544": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06478": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06456": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06762": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06754": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06726": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06722": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06689": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06634": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06584": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06578": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06516": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06472": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06461": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06453": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06435": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06757": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06756": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06732": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06694": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06512": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06496": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06494": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06661": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06637": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06564": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06555": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06455": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06755": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06744": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06715": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06700": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06695": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06681": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06674": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06387": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06917": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06846": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06827": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07068": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07060": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07056": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07005": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06988": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06984": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06971": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06945": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07028": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07027": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06943": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06930": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07066": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07043": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06903": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06892": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06865": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06816": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06798": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06913": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06905": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06867": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06844": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07023": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07019": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07010": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06918": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07046": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06991": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06967": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06954": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06880": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06875": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06859": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06838": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06802": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06780": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07018": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07000": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06981": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06937": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07070": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06886": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06854": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06778": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06911": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.06883": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07479": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07408": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07320": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07307": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07299": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07298": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07289": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07256": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07248": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07247": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07231": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07148": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07328": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07472": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07467": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07453": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07372": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07368": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07329": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07203": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07179": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07089": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07085": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07423": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07324": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07292": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07265": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07240": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07194": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07143": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07094": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07253": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07180": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07173": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07139": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07456": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07445": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07395": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07373": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07369": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07331": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07244": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07343": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07271": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07266": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07232": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07216": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07126": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07106": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07455": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07719": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07644": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07560": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07885": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07806": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07766": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07765": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07869": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07730": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07701": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07680": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07642": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07598": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07583": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07555": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07908": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07530": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07734": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07725": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07676": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07614": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07599": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07574": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07564": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07552": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07874": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07837": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07827": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07782": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07780": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07709": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07723": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07604": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07896": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07894": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07822": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07802": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07771": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07510": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07503": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07500": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07498": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07921": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07857": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07853": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07814": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07712": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07618": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07602": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07594": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07943": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.04139": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07941": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07926": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
+  },
+  "2612.07980": {
+    "citation_count": 0,
+    "influential_citation_count": 0,
+    "tldr": "",
+    "fetched_at": "2026-12-07T12:17:32.583691+00:00"
   }
 }
