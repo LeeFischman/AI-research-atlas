@@ -1,120 +1,135 @@
 {
-  "last_fetched_date": "2026-11-22",
+  "last_fetched_date": "2026-11-29",
   "pool": [
     {
       "id": "1304.3111",
-      "ss_citation_count": 2012,
+      "ss_citation_count": 2014,
       "ss_influential_citations": 124
     },
     {
       "id": "1804.08328",
-      "ss_citation_count": 1514,
+      "ss_citation_count": 1520,
       "ss_influential_citations": 160
     },
     {
       "id": "1808.10654",
-      "ss_citation_count": 1100,
-      "ss_influential_citations": 114
+      "ss_citation_count": 1105,
+      "ss_influential_citations": 115
     },
     {
       "id": "2605.29358",
-      "ss_citation_count": 1020,
-      "ss_influential_citations": 71
-    },
-    {
-      "id": "2502.18864",
-      "ss_citation_count": 728,
-      "ss_influential_citations": 40
-    },
-    {
-      "id": "2304.11127",
-      "ss_citation_count": 519,
-      "ss_influential_citations": 29
-    },
-    {
-      "id": "2506.02153",
-      "ss_citation_count": 490,
-      "ss_influential_citations": 31
-    },
-    {
-      "id": "2501.14249",
-      "ss_citation_count": 485,
-      "ss_influential_citations": 65
-    },
-    {
-      "id": "2603.19312",
-      "ss_citation_count": 486,
-      "ss_influential_citations": 157
-    },
-    {
-      "id": "2511.16624",
-      "ss_citation_count": 440,
-      "ss_influential_citations": 99
-    },
-    {
-      "id": "2602.12670",
-      "ss_citation_count": 406,
+      "ss_citation_count": 1042,
       "ss_influential_citations": 73
     },
     {
+      "id": "2502.18864",
+      "ss_citation_count": 767,
+      "ss_influential_citations": 41
+    },
+    {
+      "id": "2403.03218",
+      "ss_citation_count": 681,
+      "ss_influential_citations": 196
+    },
+    {
+      "id": "2304.11127",
+      "ss_citation_count": 527,
+      "ss_influential_citations": 31
+    },
+    {
+      "id": "2506.02153",
+      "ss_citation_count": 498,
+      "ss_influential_citations": 31
+    },
+    {
+      "id": "2603.19312",
+      "ss_citation_count": 521,
+      "ss_influential_citations": 168
+    },
+    {
+      "id": "2501.14249",
+      "ss_citation_count": 491,
+      "ss_influential_citations": 67
+    },
+    {
+      "id": "2505.23281",
+      "ss_citation_count": 450,
+      "ss_influential_citations": 42
+    },
+    {
+      "id": "2511.16624",
+      "ss_citation_count": 470,
+      "ss_influential_citations": 105
+    },
+    {
+      "id": "2602.12670",
+      "ss_citation_count": 424,
+      "ss_influential_citations": 80
+    },
+    {
       "id": "2511.07820",
-      "ss_citation_count": 394,
-      "ss_influential_citations": 85
-    },
-    {
-      "id": "2411.10109",
-      "ss_citation_count": 348,
-      "ss_influential_citations": 27
-    },
-    {
-      "id": "2407.00079",
-      "ss_citation_count": 354,
-      "ss_influential_citations": 34
+      "ss_citation_count": 424,
+      "ss_influential_citations": 92
     },
     {
       "id": "2507.05257",
-      "ss_citation_count": 358,
+      "ss_citation_count": 369,
       "ss_influential_citations": 49
     },
     {
-      "id": "2506.07044",
-      "ss_citation_count": 314,
-      "ss_influential_citations": 44
+      "id": "2407.00079",
+      "ss_citation_count": 366,
+      "ss_influential_citations": 35
     },
     {
-      "id": "2505.23747",
-      "ss_citation_count": 309,
-      "ss_influential_citations": 38
+      "id": "2411.10109",
+      "ss_citation_count": 347,
+      "ss_influential_citations": 26
     },
     {
       "id": "2606.02800",
-      "ss_citation_count": 333,
-      "ss_influential_citations": 63
+      "ss_citation_count": 377,
+      "ss_influential_citations": 78
     },
     {
-      "id": "2503.07265",
-      "ss_citation_count": 249,
-      "ss_influential_citations": 49
+      "id": "2506.07044",
+      "ss_citation_count": 323,
+      "ss_influential_citations": 45
+    },
+    {
+      "id": "2505.23747",
+      "ss_citation_count": 323,
+      "ss_influential_citations": 39
     },
     {
       "id": "2504.11703",
-      "ss_citation_count": 268,
-      "ss_influential_citations": 28
+      "ss_citation_count": 282,
+      "ss_influential_citations": 30
+    },
+    {
+      "id": "2603.22435",
+      "ss_citation_count": 285,
+      "ss_influential_citations": 48
+    },
+    {
+      "id": "2503.07265",
+      "ss_citation_count": 255,
+      "ss_influential_citations": 49
     },
     {
       "id": "2603.25158",
-      "ss_citation_count": 243,
-      "ss_influential_citations": 54
-    },
-    {
-      "id": "2503.08679",
-      "ss_citation_count": 234,
-      "ss_influential_citations": 4
+      "ss_citation_count": 255,
+      "ss_influential_citations": 57
     },
     {
       "id": "2509.26633",
+      "ss_citation_count": 260,
+      "ss_influential_citations": 33
+    },
+    {
+      "id": "2503.08679",
       "ss_citation_count": 241,
-      "ss_influential_citations": 30
+      "ss_influential_citations": 4
     },
     {
       "id": "2310.10196",
@@ -122,79 +137,84 @@
       "ss_influential_citations": 2
     },
     {
-      "id": "2603.22435",
-      "ss_citation_count": 257,
-      "ss_influential_citations": 45
-    },
-    {
       "id": "2403.11207",
-      "ss_citation_count": 211,
-      "ss_influential_citations": 50
+      "ss_citation_count": 216,
+      "ss_influential_citations": 51
     },
     {
       "id": "2507.21802",
-      "ss_citation_count": 208,
-      "ss_influential_citations": 33
+      "ss_citation_count": 212,
+      "ss_influential_citations": 35
     },
     {
       "id": "2510.00615",
-      "ss_citation_count": 204,
-      "ss_influential_citations": 23
+      "ss_citation_count": 215,
+      "ss_influential_citations": 24
     },
     {
       "id": "2410.06703",
-      "ss_citation_count": 189,
-      "ss_influential_citations": 12
+      "ss_citation_count": 198,
+      "ss_influential_citations": 14
     },
     {
       "id": "2602.02474",
-      "ss_citation_count": 183,
-      "ss_influential_citations": 13
-    },
-    {
-      "id": "2402.02399",
-      "ss_citation_count": 174,
-      "ss_influential_citations": 11
+      "ss_citation_count": 187,
+      "ss_influential_citations": 14
     },
     {
       "id": "2510.09653",
-      "ss_citation_count": 175,
-      "ss_influential_citations": 14
+      "ss_citation_count": 180,
+      "ss_influential_citations": 15
     },
     {
       "id": "2409.11363",
-      "ss_citation_count": 175,
+      "ss_citation_count": 188,
       "ss_influential_citations": 14
     },
     {
-      "id": "2510.01171",
-      "ss_citation_count": 171,
-      "ss_influential_citations": 22
-    },
-    {
-      "id": "2511.20857",
-      "ss_citation_count": 166,
+      "id": "2402.02399",
+      "ss_citation_count": 175,
       "ss_influential_citations": 10
     },
     {
+      "id": "2510.01171",
+      "ss_citation_count": 176,
+      "ss_influential_citations": 23
+    },
+    {
       "id": "2604.01687",
-      "ss_citation_count": 169,
-      "ss_influential_citations": 9
+      "ss_citation_count": 172,
+      "ss_influential_citations": 10
+    },
+    {
+      "id": "2511.20857",
+      "ss_citation_count": 171,
+      "ss_influential_citations": 10
     },
     {
       "id": "2404.02039",
-      "ss_citation_count": 154,
+      "ss_citation_count": 158,
       "ss_influential_citations": 4
     },
     {
+      "id": "2507.07969",
+      "ss_citation_count": 154,
+      "ss_influential_citations": 32
+    },
+    {
       "id": "2506.12851",
-      "ss_citation_count": 147,
+      "ss_citation_count": 153,
       "ss_influential_citations": 9
     },
     {
       "id": "2408.01319",
-      "ss_citation_count": 145,
+      "ss_citation_count": 146,
       "ss_influential_citations": 4
+    },
+    {
+      "id": "2510.09608",
+      "ss_citation_count": 158,
+      "ss_influential_citations": 17
     },
     {
       "id": "2010.03496",
@@ -202,29 +222,19 @@
       "ss_influential_citations": 16
     },
     {
-      "id": "2507.07969",
-      "ss_citation_count": 148,
-      "ss_influential_citations": 31
-    },
-    {
       "id": "2602.12430",
-      "ss_citation_count": 137,
-      "ss_influential_citations": 8
+      "ss_citation_count": 144,
+      "ss_influential_citations": 9
     },
     {
       "id": "2607.00248",
-      "ss_citation_count": 137,
-      "ss_influential_citations": 18
-    },
-    {
-      "id": "2510.09608",
-      "ss_citation_count": 145,
-      "ss_influential_citations": 15
+      "ss_citation_count": 141,
+      "ss_influential_citations": 19
     },
     {
       "id": "2505.16278",
-      "ss_citation_count": 129,
-      "ss_influential_citations": 8
+      "ss_citation_count": 134,
+      "ss_influential_citations": 9
     },
     {
       "id": "2408.03910",
@@ -233,68 +243,88 @@
     },
     {
       "id": "2512.24601",
-      "ss_citation_count": 123,
-      "ss_influential_citations": 14
-    },
-    {
-      "id": "2401.11963",
-      "ss_citation_count": 122,
-      "ss_influential_citations": 2
+      "ss_citation_count": 129,
+      "ss_influential_citations": 16
     },
     {
       "id": "2408.05109",
+      "ss_citation_count": 125,
+      "ss_influential_citations": 12
+    },
+    {
+      "id": "2401.11963",
       "ss_citation_count": 123,
-      "ss_influential_citations": 11
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2601.07372",
+      "ss_citation_count": 127,
+      "ss_influential_citations": 30
     },
     {
       "id": "2509.02046",
-      "ss_citation_count": 115,
+      "ss_citation_count": 116,
       "ss_influential_citations": 11
     },
     {
       "id": "2011.10254",
-      "ss_citation_count": 113,
+      "ss_citation_count": 114,
       "ss_influential_citations": 0
-    },
-    {
-      "id": "2601.07372",
-      "ss_citation_count": 122,
-      "ss_influential_citations": 28
-    },
-    {
-      "id": "2209.11572",
-      "ss_citation_count": 109,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2302.12039",
-      "ss_citation_count": 111,
-      "ss_influential_citations": 4
     },
     {
       "id": "2603.15401",
-      "ss_citation_count": 113,
+      "ss_citation_count": 115,
       "ss_influential_citations": 18
     },
     {
       "id": "2602.16666",
-      "ss_citation_count": 113,
+      "ss_citation_count": 119,
       "ss_influential_citations": 11
     },
     {
       "id": "2512.01031",
-      "ss_citation_count": 112,
+      "ss_citation_count": 124,
       "ss_influential_citations": 22
     },
     {
+      "id": "2302.12039",
+      "ss_citation_count": 112,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2209.11572",
+      "ss_citation_count": 110,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.19980",
+      "ss_citation_count": 121,
+      "ss_influential_citations": 9
+    },
+    {
       "id": "2504.18875",
-      "ss_citation_count": 108,
+      "ss_citation_count": 109,
       "ss_influential_citations": 11
     },
     {
-      "id": "2303.07863",
-      "ss_citation_count": 101,
-      "ss_influential_citations": 0
+      "id": "2511.02230",
+      "ss_citation_count": 112,
+      "ss_influential_citations": 17
+    },
+    {
+      "id": "2606.15768",
+      "ss_citation_count": 123,
+      "ss_influential_citations": 21
+    },
+    {
+      "id": "2603.12056",
+      "ss_citation_count": 107,
+      "ss_influential_citations": 10
+    },
+    {
+      "id": "2603.01229",
+      "ss_citation_count": 111,
+      "ss_influential_citations": 41
     },
     {
       "id": "2603.10165",
@@ -302,9 +332,14 @@
       "ss_influential_citations": 7
     },
     {
-      "id": "2511.02230",
-      "ss_citation_count": 106,
-      "ss_influential_citations": 17
+      "id": "2510.11370",
+      "ss_citation_count": 110,
+      "ss_influential_citations": 24
+    },
+    {
+      "id": "2303.07863",
+      "ss_citation_count": 102,
+      "ss_influential_citations": 0
     },
     {
       "id": "2502.18770",
@@ -312,29 +347,9 @@
       "ss_influential_citations": 9
     },
     {
-      "id": "2603.12056",
-      "ss_citation_count": 104,
-      "ss_influential_citations": 10
-    },
-    {
-      "id": "2606.15768",
-      "ss_citation_count": 105,
-      "ss_influential_citations": 16
-    },
-    {
       "id": "2608.17017",
-      "ss_citation_count": 101,
+      "ss_citation_count": 102,
       "ss_influential_citations": 1
-    },
-    {
-      "id": "2606.19980",
-      "ss_citation_count": 109,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2510.11370",
-      "ss_citation_count": 103,
-      "ss_influential_citations": 21
     },
     {
       "id": "2503.10677",
@@ -343,58 +358,73 @@
     },
     {
       "id": "2505.07813",
-      "ss_citation_count": 97,
-      "ss_influential_citations": 5
+      "ss_citation_count": 106,
+      "ss_influential_citations": 6
+    },
+    {
+      "id": "2511.20639",
+      "ss_citation_count": 106,
+      "ss_influential_citations": 22
     },
     {
       "id": "2403.14606",
-      "ss_citation_count": 95,
+      "ss_citation_count": 96,
       "ss_influential_citations": 6
     },
     {
       "id": "2602.16813",
-      "ss_citation_count": 94,
-      "ss_influential_citations": 29
-    },
-    {
-      "id": "2511.20639",
       "ss_citation_count": 96,
-      "ss_influential_citations": 20
-    },
-    {
-      "id": "2603.01229",
-      "ss_citation_count": 104,
-      "ss_influential_citations": 38
-    },
-    {
-      "id": "2503.22458",
-      "ss_citation_count": 87,
-      "ss_influential_citations": 3
+      "ss_influential_citations": 30
     },
     {
       "id": "2509.06503",
-      "ss_citation_count": 91,
+      "ss_citation_count": 98,
       "ss_influential_citations": 6
     },
     {
       "id": "2507.14111",
-      "ss_citation_count": 91,
-      "ss_influential_citations": 5
-    },
-    {
-      "id": "2406.01586",
-      "ss_citation_count": 85,
-      "ss_influential_citations": 4
+      "ss_citation_count": 94,
+      "ss_influential_citations": 6
     },
     {
       "id": "2407.06576",
-      "ss_citation_count": 88,
+      "ss_citation_count": 90,
       "ss_influential_citations": 12
     },
     {
+      "id": "2503.22458",
+      "ss_citation_count": 88,
+      "ss_influential_citations": 3
+    },
+    {
       "id": "2505.23399",
-      "ss_citation_count": 86,
+      "ss_citation_count": 87,
       "ss_influential_citations": 1
+    },
+    {
+      "id": "2406.01586",
+      "ss_citation_count": 87,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2510.08558",
+      "ss_citation_count": 88,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2604.08377",
+      "ss_citation_count": 87,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2607.12227",
+      "ss_citation_count": 88,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2509.12040",
+      "ss_citation_count": 88,
+      "ss_influential_citations": 5
     },
     {
       "id": "2605.09519",
@@ -402,9 +432,14 @@
       "ss_influential_citations": 12
     },
     {
-      "id": "2510.08558",
-      "ss_citation_count": 85,
-      "ss_influential_citations": 3
+      "id": "2111.08222",
+      "ss_citation_count": 83,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2609.26550",
+      "ss_citation_count": 95,
+      "ss_influential_citations": 17
     },
     {
       "id": "2508.10875",
@@ -412,24 +447,14 @@
       "ss_influential_citations": 2
     },
     {
-      "id": "2604.08377",
+      "id": "2407.20242",
       "ss_citation_count": 84,
-      "ss_influential_citations": 7
+      "ss_influential_citations": 8
     },
     {
-      "id": "2111.08222",
-      "ss_citation_count": 82,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2607.12227",
-      "ss_citation_count": 83,
-      "ss_influential_citations": 4
-    },
-    {
-      "id": "2509.12040",
-      "ss_citation_count": 83,
-      "ss_influential_citations": 5
+      "id": "2604.06132",
+      "ss_citation_count": 80,
+      "ss_influential_citations": 14
     },
     {
       "id": "2509.06216",
@@ -438,33 +463,38 @@
     },
     {
       "id": "2604.20779",
-      "ss_citation_count": 78,
-      "ss_influential_citations": 12
-    },
-    {
-      "id": "2407.20242",
-      "ss_citation_count": 81,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2609.26550",
-      "ss_citation_count": 82,
+      "ss_citation_count": 83,
       "ss_influential_citations": 13
     },
     {
+      "id": "2606.29537",
+      "ss_citation_count": 84,
+      "ss_influential_citations": 28
+    },
+    {
       "id": "2501.10332",
-      "ss_citation_count": 75,
+      "ss_citation_count": 78,
       "ss_influential_citations": 4
     },
     {
       "id": "2604.11757",
-      "ss_citation_count": 75,
-      "ss_influential_citations": 14
+      "ss_citation_count": 82,
+      "ss_influential_citations": 15
+    },
+    {
+      "id": "2603.19461",
+      "ss_citation_count": 82,
+      "ss_influential_citations": 6
     },
     {
       "id": "2403.07008",
       "ss_citation_count": 74,
       "ss_influential_citations": 5
+    },
+    {
+      "id": "2506.05233",
+      "ss_citation_count": 75,
+      "ss_influential_citations": 12
     },
     {
       "id": "2009.11997",
@@ -473,7 +503,7 @@
     },
     {
       "id": "2409.01754",
-      "ss_citation_count": 70,
+      "ss_citation_count": 71,
       "ss_influential_citations": 2
     },
     {
@@ -482,24 +512,19 @@
       "ss_influential_citations": 3
     },
     {
-      "id": "2603.19461",
-      "ss_citation_count": 75,
-      "ss_influential_citations": 6
+      "id": "2511.17006",
+      "ss_citation_count": 71,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2509.05614",
+      "ss_citation_count": 73,
+      "ss_influential_citations": 9
     },
     {
       "id": "2308.12241",
       "ss_citation_count": 67,
       "ss_influential_citations": 5
-    },
-    {
-      "id": "2511.17006",
-      "ss_citation_count": 69,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2506.05233",
-      "ss_citation_count": 71,
-      "ss_influential_citations": 12
     },
     {
       "id": "2510.17281",
@@ -508,13 +533,8 @@
     },
     {
       "id": "2505.13775",
-      "ss_citation_count": 65,
+      "ss_citation_count": 67,
       "ss_influential_citations": 3
-    },
-    {
-      "id": "2606.29537",
-      "ss_citation_count": 78,
-      "ss_influential_citations": 27
     },
     {
       "id": "2504.12329",
@@ -522,34 +542,59 @@
       "ss_influential_citations": 8
     },
     {
+      "id": "2602.13977",
+      "ss_citation_count": 70,
+      "ss_influential_citations": 9
+    },
+    {
+      "id": "2609.24972",
+      "ss_citation_count": 73,
+      "ss_influential_citations": 11
+    },
+    {
       "id": "2411.02355",
       "ss_citation_count": 63,
       "ss_influential_citations": 5
     },
     {
+      "id": "2506.16042",
+      "ss_citation_count": 65,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2601.20245",
+      "ss_citation_count": 63,
+      "ss_influential_citations": 6
+    },
+    {
       "id": "2503.19990",
-      "ss_citation_count": 62,
+      "ss_citation_count": 63,
       "ss_influential_citations": 5
     },
     {
+      "id": "2605.11989",
+      "ss_citation_count": 63,
+      "ss_influential_citations": 0
+    },
+    {
       "id": "2407.10887",
-      "ss_citation_count": 61,
+      "ss_citation_count": 62,
       "ss_influential_citations": 12
     },
     {
-      "id": "2604.14228",
-      "ss_citation_count": 1,
-      "ss_influential_citations": 0
+      "id": "2410.02091",
+      "ss_citation_count": 65,
+      "ss_influential_citations": 7
     },
     {
-      "id": "2509.05614",
-      "ss_citation_count": 68,
-      "ss_influential_citations": 9
-    },
-    {
-      "id": "2605.11989",
+      "id": "2503.14434",
       "ss_citation_count": 62,
-      "ss_influential_citations": 0
+      "ss_influential_citations": 14
+    },
+    {
+      "id": "2603.04448",
+      "ss_citation_count": 62,
+      "ss_influential_citations": 6
     },
     {
       "id": "1808.07645",
@@ -558,13 +603,8 @@
     },
     {
       "id": "2605.30621",
-      "ss_citation_count": 59,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2410.02091",
       "ss_citation_count": 61,
-      "ss_influential_citations": 4
+      "ss_influential_citations": 7
     },
     {
       "id": "2402.14989",
@@ -572,49 +612,44 @@
       "ss_influential_citations": 4
     },
     {
-      "id": "2603.04448",
-      "ss_citation_count": 60,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2506.16042",
-      "ss_citation_count": 63,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2405.10632",
-      "ss_citation_count": 58,
-      "ss_influential_citations": 4
-    },
-    {
-      "id": "2602.13977",
-      "ss_citation_count": 64,
-      "ss_influential_citations": 9
-    },
-    {
-      "id": "2503.14434",
-      "ss_citation_count": 61,
-      "ss_influential_citations": 14
-    },
-    {
-      "id": "2407.07111",
-      "ss_citation_count": 57,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2312.00326",
-      "ss_citation_count": 59,
+      "ss_citation_count": 60,
       "ss_influential_citations": 3
     },
     {
       "id": "2507.01663",
-      "ss_citation_count": 59,
+      "ss_citation_count": 60,
       "ss_influential_citations": 10
     },
     {
       "id": "2605.10938",
+      "ss_citation_count": 63,
+      "ss_influential_citations": 31
+    },
+    {
+      "id": "2511.09149",
+      "ss_citation_count": 66,
+      "ss_influential_citations": 15
+    },
+    {
+      "id": "2405.10632",
       "ss_citation_count": 59,
-      "ss_influential_citations": 28
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2407.07111",
+      "ss_citation_count": 58,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2511.19046",
+      "ss_citation_count": 63,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2505.20161",
+      "ss_citation_count": 56,
+      "ss_influential_citations": 10
     },
     {
       "id": "2502.15631",
@@ -623,68 +658,48 @@
     },
     {
       "id": "2507.05386",
-      "ss_citation_count": 55,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2504.16129",
-      "ss_citation_count": 55,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2511.09149",
-      "ss_citation_count": 59,
-      "ss_influential_citations": 14
-    },
-    {
-      "id": "2609.24972",
-      "ss_citation_count": 64,
-      "ss_influential_citations": 11
-    },
-    {
-      "id": "2511.02208",
-      "ss_citation_count": 54,
+      "ss_citation_count": 57,
       "ss_influential_citations": 8
     },
     {
-      "id": "2505.20161",
-      "ss_citation_count": 56,
-      "ss_influential_citations": 10
+      "id": "2504.16129",
+      "ss_citation_count": 57,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2606.04990",
+      "ss_citation_count": 58,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2609.37647",
+      "ss_citation_count": 64,
+      "ss_influential_citations": 9
+    },
+    {
+      "id": "2511.02208",
+      "ss_citation_count": 57,
+      "ss_influential_citations": 9
     },
     {
       "id": "2510.23587",
-      "ss_citation_count": 54,
+      "ss_citation_count": 55,
       "ss_influential_citations": 1
     },
     {
       "id": "2507.14267",
-      "ss_citation_count": 54,
+      "ss_citation_count": 56,
       "ss_influential_citations": 2
     },
     {
-      "id": "2003.05746",
-      "ss_citation_count": 52,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2503.14858",
-      "ss_citation_count": 52,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2601.07055",
-      "ss_citation_count": 52,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2606.04990",
-      "ss_citation_count": 55,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2511.19046",
+      "id": "2604.07822",
       "ss_citation_count": 57,
-      "ss_influential_citations": 5
+      "ss_influential_citations": 6
+    },
+    {
+      "id": "2606.18206",
+      "ss_citation_count": 54,
+      "ss_influential_citations": 8
     },
     {
       "id": "2502.08942",
@@ -693,28 +708,53 @@
     },
     {
       "id": "2511.02734",
-      "ss_citation_count": 53,
+      "ss_citation_count": 54,
       "ss_influential_citations": 1
     },
     {
-      "id": "2604.07822",
-      "ss_citation_count": 54,
-      "ss_influential_citations": 5
+      "id": "2606.05405",
+      "ss_citation_count": 59,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2003.05746",
+      "ss_citation_count": 52,
+      "ss_influential_citations": 6
+    },
+    {
+      "id": "2503.14858",
+      "ss_citation_count": 53,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2601.07055",
+      "ss_citation_count": 56,
+      "ss_influential_citations": 6
     },
     {
       "id": "2509.24372",
+      "ss_citation_count": 54,
+      "ss_influential_citations": 10
+    },
+    {
+      "id": "2601.07568",
       "ss_citation_count": 51,
       "ss_influential_citations": 9
     },
     {
-      "id": "2607.05464",
-      "ss_citation_count": 48,
-      "ss_influential_citations": 1
+      "id": "2601.07718",
+      "ss_citation_count": 54,
+      "ss_influential_citations": 6
     },
     {
-      "id": "2601.07568",
+      "id": "2502.11491",
       "ss_citation_count": 50,
-      "ss_influential_citations": 9
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2607.05464",
+      "ss_citation_count": 51,
+      "ss_influential_citations": 1
     },
     {
       "id": "2502.09254",
@@ -722,59 +762,19 @@
       "ss_influential_citations": 12
     },
     {
-      "id": "2609.37647",
-      "ss_citation_count": 55,
-      "ss_influential_citations": 9
-    },
-    {
-      "id": "2510.00915",
-      "ss_citation_count": 47,
-      "ss_influential_citations": 9
-    },
-    {
-      "id": "2503.21821",
-      "ss_citation_count": 47,
-      "ss_influential_citations": 6
-    },
-    {
       "id": "2606.02979",
       "ss_citation_count": 48,
       "ss_influential_citations": 2
     },
     {
-      "id": "2502.11491",
-      "ss_citation_count": 49,
-      "ss_influential_citations": 5
-    },
-    {
-      "id": "2410.15236",
-      "ss_citation_count": 47,
-      "ss_influential_citations": 3
-    },
-    {
       "id": "2506.19037",
-      "ss_citation_count": 48,
+      "ss_citation_count": 50,
       "ss_influential_citations": 4
-    },
-    {
-      "id": "2606.05405",
-      "ss_citation_count": 53,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2502.09891",
-      "ss_citation_count": 46,
-      "ss_influential_citations": 3
     },
     {
       "id": "2503.05500",
-      "ss_citation_count": 48,
+      "ss_citation_count": 50,
       "ss_influential_citations": 4
-    },
-    {
-      "id": "2511.02817",
-      "ss_citation_count": 46,
-      "ss_influential_citations": 12
     },
     {
       "id": "2606.15912",
@@ -787,58 +787,78 @@
       "ss_influential_citations": 5
     },
     {
+      "id": "2502.10389",
+      "ss_citation_count": 51,
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2510.00915",
+      "ss_citation_count": 48,
+      "ss_influential_citations": 9
+    },
+    {
+      "id": "2503.21821",
+      "ss_citation_count": 47,
+      "ss_influential_citations": 6
+    },
+    {
+      "id": "2410.15236",
+      "ss_citation_count": 48,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2511.15684",
+      "ss_citation_count": 50,
+      "ss_influential_citations": 8
+    },
+    {
+      "id": "2502.09891",
+      "ss_citation_count": 47,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2511.02817",
+      "ss_citation_count": 47,
+      "ss_influential_citations": 12
+    },
+    {
+      "id": "2602.16708",
+      "ss_citation_count": 47,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2609.26758",
+      "ss_citation_count": 47,
+      "ss_influential_citations": 5
+    },
+    {
       "id": "2503.07459",
       "ss_citation_count": 44,
       "ss_influential_citations": 2
     },
     {
-      "id": "2601.07718",
-      "ss_citation_count": 50,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2502.10389",
-      "ss_citation_count": 48,
-      "ss_influential_citations": 5
-    },
-    {
       "id": "2508.00500",
-      "ss_citation_count": 43,
+      "ss_citation_count": 44,
       "ss_influential_citations": 0
     },
     {
-      "id": "2511.15684",
-      "ss_citation_count": 47,
-      "ss_influential_citations": 7
-    },
-    {
       "id": "2604.02022",
-      "ss_citation_count": 43,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2602.16708",
-      "ss_citation_count": 46,
+      "ss_citation_count": 44,
       "ss_influential_citations": 7
     },
     {
       "id": "2604.11791",
-      "ss_citation_count": 43,
+      "ss_citation_count": 45,
       "ss_influential_citations": 2
     },
     {
-      "id": "2405.13003",
-      "ss_citation_count": 42,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2507.06219",
-      "ss_citation_count": 43,
+      "ss_citation_count": 45,
       "ss_influential_citations": 0
     },
     {
       "id": "2407.18957",
-      "ss_citation_count": 43,
+      "ss_citation_count": 44,
       "ss_influential_citations": 5
     },
     {
@@ -847,8 +867,53 @@
       "ss_influential_citations": 2
     },
     {
+      "id": "2510.14959",
+      "ss_citation_count": 46,
+      "ss_influential_citations": 8
+    },
+    {
+      "id": "2405.13003",
+      "ss_citation_count": 42,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2606.01770",
+      "ss_citation_count": 45,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2602.16763",
+      "ss_citation_count": 45,
+      "ss_influential_citations": 1
+    },
+    {
       "id": "2304.11171",
       "ss_citation_count": 41,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2508.05002",
+      "ss_citation_count": 41,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2508.17692",
+      "ss_citation_count": 43,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2602.06358",
+      "ss_citation_count": 42,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2411.15122",
+      "ss_citation_count": 42,
+      "ss_influential_citations": 9
+    },
+    {
+      "id": "2604.07639",
+      "ss_citation_count": 43,
       "ss_influential_citations": 3
     },
     {
@@ -857,49 +922,29 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2510.14959",
-      "ss_citation_count": 43,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2606.01770",
-      "ss_citation_count": 42,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2508.05002",
-      "ss_citation_count": 41,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2609.39975",
       "ss_citation_count": 40,
       "ss_influential_citations": 1
     },
     {
       "id": "2501.00826",
-      "ss_citation_count": 40,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2508.17692",
-      "ss_citation_count": 41,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2602.16763",
       "ss_citation_count": 42,
       "ss_influential_citations": 2
     },
     {
-      "id": "2609.26758",
-      "ss_citation_count": 45,
-      "ss_influential_citations": 5
+      "id": "2507.06185",
+      "ss_citation_count": 41,
+      "ss_influential_citations": 3
     },
     {
-      "id": "2602.06358",
-      "ss_citation_count": 41,
+      "id": "2505.04021",
+      "ss_citation_count": 45,
       "ss_influential_citations": 7
+    },
+    {
+      "id": "2507.13231",
+      "ss_citation_count": 40,
+      "ss_influential_citations": 6
     },
     {
       "id": "2502.14254",
@@ -912,28 +957,18 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2411.15122",
-      "ss_citation_count": 41,
-      "ss_influential_citations": 9
-    },
-    {
       "id": "2505.17117",
-      "ss_citation_count": 39,
+      "ss_citation_count": 40,
       "ss_influential_citations": 2
     },
     {
       "id": "2602.22724",
-      "ss_citation_count": 39,
+      "ss_citation_count": 40,
       "ss_influential_citations": 1
     },
     {
-      "id": "2604.07639",
-      "ss_citation_count": 41,
-      "ss_influential_citations": 3
-    },
-    {
       "id": "2511.04689",
-      "ss_citation_count": 39,
+      "ss_citation_count": 41,
       "ss_influential_citations": 3
     },
     {
@@ -942,14 +977,14 @@
       "ss_influential_citations": 2
     },
     {
-      "id": "2507.06185",
+      "id": "2501.13946",
       "ss_citation_count": 40,
-      "ss_influential_citations": 3
+      "ss_influential_citations": 1
     },
     {
-      "id": "2501.13946",
+      "id": "2601.11100",
       "ss_citation_count": 39,
-      "ss_influential_citations": 1
+      "ss_influential_citations": 3
     },
     {
       "id": "2205.11930",
@@ -962,9 +997,9 @@
       "ss_influential_citations": 2
     },
     {
-      "id": "2601.11100",
-      "ss_citation_count": 39,
-      "ss_influential_citations": 3
+      "id": "2604.08523",
+      "ss_citation_count": 38,
+      "ss_influential_citations": 2
     },
     {
       "id": "2311.17633",
@@ -977,28 +1012,18 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2604.08523",
+      "id": "2511.20597",
       "ss_citation_count": 38,
-      "ss_influential_citations": 2
+      "ss_influential_citations": 3
     },
     {
-      "id": "2505.04021",
-      "ss_citation_count": 40,
+      "id": "2508.12538",
+      "ss_citation_count": 37,
       "ss_influential_citations": 5
-    },
-    {
-      "id": "2601.12538",
-      "ss_citation_count": 34,
-      "ss_influential_citations": 6
     },
     {
       "id": "2506.10630",
       "ss_citation_count": 36,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2511.20597",
-      "ss_citation_count": 37,
       "ss_influential_citations": 3
     },
     {
@@ -1007,29 +1032,9 @@
       "ss_influential_citations": 2
     },
     {
-      "id": "2508.12538",
-      "ss_citation_count": 37,
-      "ss_influential_citations": 5
-    },
-    {
-      "id": "2410.14606",
-      "ss_citation_count": 35,
-      "ss_influential_citations": 11
-    },
-    {
-      "id": "2506.19960",
-      "ss_citation_count": 34,
-      "ss_influential_citations": 3
-    },
-    {
       "id": "2502.15637",
       "ss_citation_count": 36,
       "ss_influential_citations": 3
-    },
-    {
-      "id": "2607.05804",
-      "ss_citation_count": 35,
-      "ss_influential_citations": 4
     },
     {
       "id": "2511.07885",
@@ -1037,9 +1042,54 @@
       "ss_influential_citations": 4
     },
     {
-      "id": "2409.08290",
+      "id": "2410.14606",
       "ss_citation_count": 35,
+      "ss_influential_citations": 11
+    },
+    {
+      "id": "2607.05804",
+      "ss_citation_count": 35,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2409.08290",
+      "ss_citation_count": 36,
       "ss_influential_citations": 1
+    },
+    {
+      "id": "2512.03627",
+      "ss_citation_count": 35,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2601.12538",
+      "ss_citation_count": 35,
+      "ss_influential_citations": 6
+    },
+    {
+      "id": "2506.19960",
+      "ss_citation_count": 35,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2505.17847",
+      "ss_citation_count": 34,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2511.06836",
+      "ss_citation_count": 37,
+      "ss_influential_citations": 9
+    },
+    {
+      "id": "2506.21621",
+      "ss_citation_count": 34,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2607.00033",
+      "ss_citation_count": 36,
+      "ss_influential_citations": 8
     },
     {
       "id": "2011.10396",
@@ -1047,14 +1097,9 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2505.17847",
-      "ss_citation_count": 34,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2409.08379",
-      "ss_citation_count": 32,
-      "ss_influential_citations": 3
+      "ss_citation_count": 33,
+      "ss_influential_citations": 4
     },
     {
       "id": "2602.15397",
@@ -1063,8 +1108,28 @@
     },
     {
       "id": "2506.04018",
-      "ss_citation_count": 32,
+      "ss_citation_count": 33,
       "ss_influential_citations": 2
+    },
+    {
+      "id": "2211.14411",
+      "ss_citation_count": 33,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2409.09253",
+      "ss_citation_count": 32,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.06473",
+      "ss_citation_count": 36,
+      "ss_influential_citations": 11
+    },
+    {
+      "id": "2606.03159",
+      "ss_citation_count": 35,
+      "ss_influential_citations": 4
     },
     {
       "id": "2601.21590",
@@ -1077,54 +1142,19 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2211.14411",
-      "ss_citation_count": 32,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2409.09253",
-      "ss_citation_count": 32,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2511.06836",
-      "ss_citation_count": 34,
-      "ss_influential_citations": 9
-    },
-    {
-      "id": "2606.06473",
-      "ss_citation_count": 32,
-      "ss_influential_citations": 10
-    },
-    {
-      "id": "2407.15073",
-      "ss_citation_count": 29,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2501.09223",
       "ss_citation_count": 31,
       "ss_influential_citations": 2
     },
     {
       "id": "2605.06222",
-      "ss_citation_count": 30,
+      "ss_citation_count": 29,
       "ss_influential_citations": 1
     },
     {
       "id": "2605.19943",
-      "ss_citation_count": 30,
-      "ss_influential_citations": 8
-    },
-    {
-      "id": "2505.00240",
-      "ss_citation_count": 29,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2511.16660",
-      "ss_citation_count": 28,
-      "ss_influential_citations": 2
+      "ss_citation_count": 32,
+      "ss_influential_citations": 9
     },
     {
       "id": "2406.16232",
@@ -1132,24 +1162,54 @@
       "ss_influential_citations": 8
     },
     {
+      "id": "2604.18572",
+      "ss_citation_count": 33,
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2407.15073",
+      "ss_citation_count": 30,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2505.00240",
+      "ss_citation_count": 30,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2607.19190",
+      "ss_citation_count": 38,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2511.16660",
+      "ss_citation_count": 30,
+      "ss_influential_citations": 2
+    },
+    {
       "id": "2603.13285",
       "ss_citation_count": 28,
       "ss_influential_citations": 2
     },
     {
-      "id": "2604.18572",
+      "id": "2610.17205",
       "ss_citation_count": 30,
       "ss_influential_citations": 3
     },
     {
-      "id": "2610.17205",
-      "ss_citation_count": 28,
-      "ss_influential_citations": 1
+      "id": "2512.21711",
+      "ss_citation_count": 30,
+      "ss_influential_citations": 3
     },
     {
-      "id": "2512.21711",
+      "id": "2609.31142",
+      "ss_citation_count": 29,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2504.12110",
       "ss_citation_count": 28,
-      "ss_influential_citations": 3
+      "ss_influential_citations": 2
     },
     {
       "id": "2502.11741",
@@ -1157,14 +1217,34 @@
       "ss_influential_citations": 4
     },
     {
-      "id": "2609.31142",
-      "ss_citation_count": 28,
-      "ss_influential_citations": 7
+      "id": "2607.26057",
+      "ss_citation_count": 29,
+      "ss_influential_citations": 5
     },
     {
-      "id": "2607.26057",
+      "id": "2603.23481",
       "ss_citation_count": 27,
-      "ss_influential_citations": 5
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.03056",
+      "ss_citation_count": 28,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2606.26294",
+      "ss_citation_count": 30,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2603.17808",
+      "ss_citation_count": 29,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2602.01541",
+      "ss_citation_count": 27,
+      "ss_influential_citations": 0
     },
     {
       "id": "2512.05117",
@@ -1177,14 +1257,14 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2603.23481",
+      "id": "2510.10035",
       "ss_citation_count": 27,
       "ss_influential_citations": 0
     },
     {
-      "id": "2607.00033",
-      "ss_citation_count": 33,
-      "ss_influential_citations": 8
+      "id": "2605.30117",
+      "ss_citation_count": 28,
+      "ss_influential_citations": 2
     },
     {
       "id": "2403.04571",
@@ -1198,28 +1278,13 @@
     },
     {
       "id": "2510.00294",
-      "ss_citation_count": 25,
+      "ss_citation_count": 26,
       "ss_influential_citations": 2
-    },
-    {
-      "id": "2504.12110",
-      "ss_citation_count": 28,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2606.03159",
-      "ss_citation_count": 32,
-      "ss_influential_citations": 3
     },
     {
       "id": "2502.13141",
       "ss_citation_count": 25,
       "ss_influential_citations": 0
-    },
-    {
-      "id": "2606.03056",
-      "ss_citation_count": 27,
-      "ss_influential_citations": 3
     },
     {
       "id": "2508.13021",
@@ -1228,28 +1293,13 @@
     },
     {
       "id": "2605.12925",
-      "ss_citation_count": 25,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2605.18890",
-      "ss_citation_count": 25,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2606.26294",
-      "ss_citation_count": 27,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2508.02276",
-      "ss_citation_count": 24,
+      "ss_citation_count": 26,
       "ss_influential_citations": 2
     },
     {
-      "id": "2510.10035",
+      "id": "2605.18890",
       "ss_citation_count": 26,
-      "ss_influential_citations": 0
+      "ss_influential_citations": 1
     },
     {
       "id": "2507.18074",
@@ -1257,13 +1307,18 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2601.18510",
-      "ss_citation_count": 24,
-      "ss_influential_citations": 1
+      "id": "2509.05486",
+      "ss_citation_count": 25,
+      "ss_influential_citations": 2
     },
     {
-      "id": "2603.17808",
-      "ss_citation_count": 27,
+      "id": "2508.02276",
+      "ss_citation_count": 24,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2601.18510",
+      "ss_citation_count": 24,
       "ss_influential_citations": 1
     },
     {
@@ -1277,38 +1332,73 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2603.16065",
-      "ss_citation_count": 22,
-      "ss_influential_citations": 1
+      "id": "2601.06640",
+      "ss_citation_count": 26,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2606.10244",
+      "ss_citation_count": 24,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2605.07807",
+      "ss_citation_count": 24,
+      "ss_influential_citations": 2
     },
     {
       "id": "2510.25502",
-      "ss_citation_count": 23,
+      "ss_citation_count": 24,
       "ss_influential_citations": 6
     },
     {
-      "id": "2605.30117",
-      "ss_citation_count": 26,
+      "id": "2606.11087",
+      "ss_citation_count": 25,
+      "ss_influential_citations": 7
+    },
+    {
+      "id": "2508.01415",
+      "ss_citation_count": 25,
       "ss_influential_citations": 2
     },
     {
-      "id": "2607.19190",
-      "ss_citation_count": 29,
-      "ss_influential_citations": 2
+      "id": "2510.05197",
+      "ss_citation_count": 23,
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2603.16065",
+      "ss_citation_count": 23,
+      "ss_influential_citations": 1
     },
     {
       "id": "2605.07161",
-      "ss_citation_count": 22,
+      "ss_citation_count": 24,
       "ss_influential_citations": 3
     },
     {
       "id": "2609.17488",
-      "ss_citation_count": 22,
-      "ss_influential_citations": 3
+      "ss_citation_count": 23,
+      "ss_influential_citations": 4
     },
     {
-      "id": "2601.06640",
-      "ss_citation_count": 24,
+      "id": "2603.26741",
+      "ss_citation_count": 22,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2511.18085",
+      "ss_citation_count": 22,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2511.21843",
+      "ss_citation_count": 25,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2501.14851",
+      "ss_citation_count": 22,
       "ss_influential_citations": 3
     },
     {
@@ -1318,13 +1408,13 @@
     },
     {
       "id": "2602.08847",
-      "ss_citation_count": 21,
+      "ss_citation_count": 23,
       "ss_influential_citations": 2
     },
     {
       "id": "2602.08236",
-      "ss_citation_count": 21,
-      "ss_influential_citations": 1
+      "ss_citation_count": 22,
+      "ss_influential_citations": 2
     },
     {
       "id": "2604.10547",
@@ -1337,18 +1427,8 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2506.04235",
-      "ss_citation_count": 20,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2607.00714",
-      "ss_citation_count": 20,
-      "ss_influential_citations": 0
-    },
-    {
       "id": "2601.01075",
-      "ss_citation_count": 21,
+      "ss_citation_count": 22,
       "ss_influential_citations": 2
     },
     {
@@ -1357,34 +1437,79 @@
       "ss_influential_citations": 6
     },
     {
-      "id": "2606.11087",
-      "ss_citation_count": 23,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2510.20094",
-      "ss_citation_count": 18,
+      "id": "2511.00917",
+      "ss_citation_count": 25,
       "ss_influential_citations": 1
     },
     {
-      "id": "2508.01415",
-      "ss_citation_count": 23,
+      "id": "2610.38095",
+      "ss_citation_count": 30,
+      "ss_influential_citations": 11
+    },
+    {
+      "id": "2611.29853",
+      "ss_citation_count": 21,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2512.18792",
+      "ss_citation_count": 21,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2506.04235",
+      "ss_citation_count": 20,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2607.00714",
+      "ss_citation_count": 21,
       "ss_influential_citations": 0
     },
     {
       "id": "2606.03303",
+      "ss_citation_count": 21,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2610.18773",
+      "ss_citation_count": 27,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2406.13144",
       "ss_citation_count": 20,
       "ss_influential_citations": 1
     },
     {
       "id": "2602.12612",
-      "ss_citation_count": 19,
+      "ss_citation_count": 20,
       "ss_influential_citations": 2
     },
     {
       "id": "2603.01608",
-      "ss_citation_count": 19,
+      "ss_citation_count": 20,
       "ss_influential_citations": 4
+    },
+    {
+      "id": "2512.14233",
+      "ss_citation_count": 21,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2610.10498",
+      "ss_citation_count": 21,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2607.21556",
+      "ss_citation_count": 20,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2510.20094",
+      "ss_citation_count": 19,
+      "ss_influential_citations": 1
     },
     {
       "id": "2407.10247",
@@ -1398,18 +1523,8 @@
     },
     {
       "id": "2606.08432",
-      "ss_citation_count": 18,
-      "ss_influential_citations": 7
-    },
-    {
-      "id": "2512.14233",
       "ss_citation_count": 19,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2603.26741",
-      "ss_citation_count": 22,
-      "ss_influential_citations": 0
+      "ss_influential_citations": 7
     },
     {
       "id": "2603.10085",
@@ -1418,37 +1533,12 @@
     },
     {
       "id": "2504.18598",
-      "ss_citation_count": 18,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2511.18085",
-      "ss_citation_count": 22,
+      "ss_citation_count": 19,
       "ss_influential_citations": 1
     },
     {
       "id": "2609.24974",
       "ss_citation_count": 18,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2412.16633",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 5
-    },
-    {
-      "id": "2605.10194",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2602.17162",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.12894",
-      "ss_citation_count": 17,
       "ss_influential_citations": 2
     },
     {
@@ -1458,37 +1548,7 @@
     },
     {
       "id": "2602.07900",
-      "ss_citation_count": 18,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2511.21843",
-      "ss_citation_count": 22,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2511.00917",
-      "ss_citation_count": 21,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2604.15259",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2510.26130",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2511.00053",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2503.06477",
-      "ss_citation_count": 16,
+      "ss_citation_count": 19,
       "ss_influential_citations": 1
     },
     {
@@ -1503,8 +1563,8 @@
     },
     {
       "id": "2605.22535",
-      "ss_citation_count": 18,
-      "ss_influential_citations": 4
+      "ss_citation_count": 20,
+      "ss_influential_citations": 5
     },
     {
       "id": "2605.10325",
@@ -1512,19 +1572,84 @@
       "ss_influential_citations": 0
     },
     {
+      "id": "2509.21190",
+      "ss_citation_count": 19,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2502.10197",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2412.16633",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2605.10194",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2602.17162",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2605.12894",
+      "ss_citation_count": 16,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2604.15259",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2510.26130",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2511.00053",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 1
+    },
+    {
       "id": "2501.07440",
       "ss_citation_count": 17,
       "ss_influential_citations": 2
     },
     {
-      "id": "2511.09895",
+      "id": "2505.11109",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2512.14014",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2505.14260",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2602.16805",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2503.06477",
       "ss_citation_count": 16,
       "ss_influential_citations": 1
     },
     {
-      "id": "2505.11109",
+      "id": "2511.09895",
       "ss_citation_count": 17,
-      "ss_influential_citations": 2
+      "ss_influential_citations": 1
     },
     {
       "id": "2601.21582",
@@ -1552,14 +1677,39 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2303.07308",
-      "ss_citation_count": 15,
+      "id": "2608.10502",
+      "ss_citation_count": 18,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2606.31179",
+      "ss_citation_count": 16,
       "ss_influential_citations": 0
     },
     {
-      "id": "2512.14014",
+      "id": "2606.07687",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2603.05504",
       "ss_citation_count": 17,
       "ss_influential_citations": 1
+    },
+    {
+      "id": "2512.11269",
+      "ss_citation_count": 16,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2603.05438",
+      "ss_citation_count": 16,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2303.07308",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 0
     },
     {
       "id": "2510.06105",
@@ -1578,68 +1728,83 @@
     },
     {
       "id": "2610.17829",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2608.10502",
-      "ss_citation_count": 16,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2505.14260",
       "ss_citation_count": 17,
-      "ss_influential_citations": 3
+      "ss_influential_citations": 0
     },
     {
       "id": "2605.07396",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2610.10498",
-      "ss_citation_count": 19,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2606.31179",
       "ss_citation_count": 16,
       "ss_influential_citations": 0
     },
     {
-      "id": "2602.16805",
-      "ss_citation_count": 17,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2602.13444",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2607.21556",
-      "ss_citation_count": 19,
-      "ss_influential_citations": 4
-    },
-    {
-      "id": "2610.18773",
-      "ss_citation_count": 20,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2610.38095",
-      "ss_citation_count": 21,
-      "ss_influential_citations": 6
-    },
-    {
-      "id": "2509.22407",
-      "ss_citation_count": 14,
+      "ss_citation_count": 16,
       "ss_influential_citations": 0
     },
     {
       "id": "2507.09083",
       "ss_citation_count": 15,
       "ss_influential_citations": 1
+    },
+    {
+      "id": "2604.13226",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 4
+    },
+    {
+      "id": "2608.03874",
+      "ss_citation_count": 16,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2502.18733",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2602.00449",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2610.22367",
+      "ss_citation_count": 20,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2509.19774",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2512.23994",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2510.17932",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2610.39302",
+      "ss_citation_count": 20,
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2402.02552",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2511.18467",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2509.22407",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 0
     },
     {
       "id": "2410.02159",
@@ -1653,7 +1818,7 @@
     },
     {
       "id": "2609.24965",
-      "ss_citation_count": 14,
+      "ss_citation_count": 15,
       "ss_influential_citations": 2
     },
     {
@@ -1662,38 +1827,8 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2604.13226",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 4
-    },
-    {
-      "id": "2606.07687",
-      "ss_citation_count": 16,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2608.03874",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2509.21190",
-      "ss_citation_count": 18,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2502.18733",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2508.08833",
       "ss_citation_count": 14,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2602.00449",
-      "ss_citation_count": 15,
       "ss_influential_citations": 0
     },
     {
@@ -1702,34 +1837,9 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2603.05504",
-      "ss_citation_count": 16,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2610.22367",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 3
-    },
-    {
       "id": "2602.17594",
       "ss_citation_count": 14,
       "ss_influential_citations": 3
-    },
-    {
-      "id": "2605.12483",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2509.19774",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2602.01750",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 0
     },
     {
       "id": "2608.11669",
@@ -1737,19 +1847,9 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2512.23994",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2602.03478",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2605.24011",
-      "ss_citation_count": 14,
-      "ss_influential_citations": 4
+      "ss_citation_count": 13,
+      "ss_influential_citations": 3
     },
     {
       "id": "2510.08564",
@@ -1757,19 +1857,54 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2601.20055",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2608.02438",
       "ss_citation_count": 14,
       "ss_influential_citations": 2
     },
     {
-      "id": "2512.11269",
+      "id": "2608.16156",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2607.16051",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2605.06068",
+      "ss_citation_count": 15,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2605.18553",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2505.12707",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2605.12483",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2602.01750",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2602.03478",
       "ss_citation_count": 16,
-      "ss_influential_citations": 3
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2601.20055",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 1
     },
     {
       "id": "2605.09636",
@@ -1778,32 +1913,12 @@
     },
     {
       "id": "2609.38166",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2402.03941",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2507.21931",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2310.14040",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 0
+      "ss_citation_count": 16,
+      "ss_influential_citations": 3
     },
     {
       "id": "2603.16557",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2510.17932",
-      "ss_citation_count": 15,
+      "ss_citation_count": 14,
       "ss_influential_citations": 3
     },
     {
@@ -1813,7 +1928,7 @@
     },
     {
       "id": "2607.20064",
-      "ss_citation_count": 13,
+      "ss_citation_count": 14,
       "ss_influential_citations": 3
     },
     {
@@ -1832,18 +1947,63 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2608.16156",
-      "ss_citation_count": 14,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2605.13625",
       "ss_citation_count": 13,
       "ss_influential_citations": 0
     },
     {
-      "id": "2606.11559",
+      "id": "2604.25083",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2605.16679",
+      "ss_citation_count": 17,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2603.29928",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2601.05437",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2604.28123",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2610.00673",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2611.09892",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2402.03941",
       "ss_citation_count": 12,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2507.21931",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2310.14040",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.11559",
+      "ss_citation_count": 13,
       "ss_influential_citations": 0
     },
     {
@@ -1858,22 +2018,7 @@
     },
     {
       "id": "2601.12401",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2604.25083",
       "ss_citation_count": 13,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2607.16051",
-      "ss_citation_count": 14,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2507.21035",
-      "ss_citation_count": 11,
       "ss_influential_citations": 1
     },
     {
@@ -1882,24 +2027,49 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2605.06908",
+      "id": "2605.11633",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2512.01707",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 5
+    },
+    {
+      "id": "2607.11889",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2606.09864",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2608.19085",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2602.01664",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2602.12579",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2507.21035",
       "ss_citation_count": 11,
       "ss_influential_citations": 1
     },
     {
-      "id": "2605.16679",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2603.29928",
+      "id": "2605.06908",
       "ss_citation_count": 13,
       "ss_influential_citations": 1
-    },
-    {
-      "id": "2605.11633",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 0
     },
     {
       "id": "2602.03894",
@@ -1907,13 +2077,8 @@
       "ss_influential_citations": 4
     },
     {
-      "id": "2601.05437",
-      "ss_citation_count": 13,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2605.03327",
-      "ss_citation_count": 11,
+      "ss_citation_count": 10,
       "ss_influential_citations": 0
     },
     {
@@ -1922,24 +2087,14 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2512.01707",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 5
-    },
-    {
       "id": "2604.25370",
       "ss_citation_count": 11,
       "ss_influential_citations": 1
     },
     {
       "id": "2609.38827",
-      "ss_citation_count": 11,
+      "ss_citation_count": 12,
       "ss_influential_citations": 0
-    },
-    {
-      "id": "2610.39302",
-      "ss_citation_count": 15,
-      "ss_influential_citations": 4
     },
     {
       "id": "2511.19699",
@@ -1953,8 +2108,8 @@
     },
     {
       "id": "2602.14869",
-      "ss_citation_count": 11,
-      "ss_influential_citations": 0
+      "ss_citation_count": 12,
+      "ss_influential_citations": 1
     },
     {
       "id": "2510.15200",
@@ -1963,12 +2118,47 @@
     },
     {
       "id": "2609.39601",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2607.14651",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2512.20276",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2602.04805",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 3
+    },
+    {
+      "id": "2608.07556",
+      "ss_citation_count": 12,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2409.09045",
+      "ss_citation_count": 11,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2605.22511",
+      "ss_citation_count": 11,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2607.14203",
       "ss_citation_count": 11,
       "ss_influential_citations": 1
     },
     {
       "id": "2602.04212",
-      "ss_citation_count": 10,
+      "ss_citation_count": 11,
       "ss_influential_citations": 1
     },
     {
@@ -1982,28 +2172,23 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2607.11889",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 2
-    },
-    {
       "id": "2608.15165",
       "ss_citation_count": 10,
       "ss_influential_citations": 0
     },
     {
       "id": "2605.11036",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 2
+      "ss_citation_count": 11,
+      "ss_influential_citations": 3
     },
     {
       "id": "2606.29225",
-      "ss_citation_count": 10,
+      "ss_citation_count": 11,
       "ss_influential_citations": 0
     },
     {
       "id": "2605.12798",
-      "ss_citation_count": 10,
+      "ss_citation_count": 9,
       "ss_influential_citations": 0
     },
     {
@@ -2017,13 +2202,8 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2607.14651",
-      "ss_citation_count": 11,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2605.17862",
-      "ss_citation_count": 10,
+      "ss_citation_count": 11,
       "ss_influential_citations": 2
     },
     {
@@ -2032,23 +2212,8 @@
       "ss_influential_citations": 1
     },
     {
-      "id": "2512.20276",
-      "ss_citation_count": 11,
-      "ss_influential_citations": 3
-    },
-    {
-      "id": "2602.04805",
-      "ss_citation_count": 11,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2606.09864",
-      "ss_citation_count": 12,
-      "ss_influential_citations": 0
-    },
-    {
       "id": "2503.08823",
-      "ss_citation_count": 10,
+      "ss_citation_count": 11,
       "ss_influential_citations": 0
     },
     {
@@ -2063,12 +2228,12 @@
     },
     {
       "id": "2506.18852",
-      "ss_citation_count": 10,
+      "ss_citation_count": 12,
       "ss_influential_citations": 0
     },
     {
       "id": "2609.39600",
-      "ss_citation_count": 10,
+      "ss_citation_count": 13,
       "ss_influential_citations": 1
     },
     {
@@ -2082,11 +2247,6 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2508.20976",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2610.36108",
       "ss_citation_count": 10,
       "ss_influential_citations": 2
@@ -2097,9 +2257,74 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2608.07556",
+      "id": "2611.06637",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2605.29107",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.26428",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2509.24314",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.12683",
+      "ss_citation_count": 11,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2608.08600",
+      "ss_citation_count": 13,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2603.29602",
+      "ss_citation_count": 14,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.09659",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2602.18455",
       "ss_citation_count": 11,
       "ss_influential_citations": 0
+    },
+    {
+      "id": "2608.11242",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2605.09410",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2601.21285",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2607.23586",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2508.20976",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 1
     },
     {
       "id": "2605.06014",
@@ -2109,11 +2334,6 @@
     {
       "id": "2506.22276",
       "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2611.06637",
-      "ss_citation_count": 10,
       "ss_influential_citations": 0
     },
     {
@@ -2127,23 +2347,8 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2605.29107",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
-    },
-    {
       "id": "2606.29718",
       "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.06068",
-      "ss_citation_count": 14,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2608.19085",
-      "ss_citation_count": 12,
       "ss_influential_citations": 0
     },
     {
@@ -2157,11 +2362,6 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2606.26428",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
-    },
-    {
       "id": "2312.05586",
       "ss_citation_count": 9,
       "ss_influential_citations": 0
@@ -2170,11 +2370,6 @@
       "id": "2312.16336",
       "ss_citation_count": 9,
       "ss_influential_citations": 1
-    },
-    {
-      "id": "2509.24314",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
     },
     {
       "id": "2511.21622",
@@ -2188,17 +2383,12 @@
     },
     {
       "id": "2602.15012",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2606.12683",
       "ss_citation_count": 10,
       "ss_influential_citations": 1
     },
     {
       "id": "2407.08250",
-      "ss_citation_count": 9,
+      "ss_citation_count": 10,
       "ss_influential_citations": 0
     },
     {
@@ -2207,24 +2397,9 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2608.08600",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
-    },
-    {
       "id": "2606.06492",
       "ss_citation_count": 9,
       "ss_influential_citations": 0
-    },
-    {
-      "id": "2603.29602",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.18553",
-      "ss_citation_count": 14,
-      "ss_influential_citations": 2
     },
     {
       "id": "2507.00358",
@@ -2242,6 +2417,71 @@
       "ss_influential_citations": 1
     },
     {
+      "id": "2510.19818",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2602.02100",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2604.17465",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2509.22075",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2512.21326",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2607.03012",
+      "ss_citation_count": 10,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2604.10290",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2505.15863",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2604.01083",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 0
+    },
+    {
+      "id": "2606.05737",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2603.11409",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 1
+    },
+    {
+      "id": "2601.00417",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 2
+    },
+    {
+      "id": "2504.08207",
+      "ss_citation_count": 9,
+      "ss_influential_citations": 2
+    },
+    {
       "id": "2603.18740",
       "ss_citation_count": 8,
       "ss_influential_citations": 1
@@ -2252,11 +2492,6 @@
       "ss_influential_citations": 0
     },
     {
-      "id": "2606.09659",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 1
-    },
-    {
       "id": "2603.29552",
       "ss_citation_count": 8,
       "ss_influential_citations": 0
@@ -2265,241 +2500,6 @@
       "id": "2508.11256",
       "ss_citation_count": 8,
       "ss_influential_citations": 0
-    },
-    {
-      "id": "2602.18455",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2510.16973",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2510.15476",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2510.19818",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2512.15773",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2506.19846",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2602.02100",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2603.22677",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2604.17465",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.14355",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2509.22075",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2510.04257",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2511.08274",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2512.21326",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2608.11242",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2607.03012",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2604.10290",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2602.14612",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2604.16682",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.05980",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2308.06822",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.09410",
-      "ss_citation_count": 10,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2503.07338",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2606.02355",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.14434",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2505.22106",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2605.18565",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2509.03736",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2502.04356",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2508.08742",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2505.15863",
-      "ss_citation_count": 9,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2509.13334",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2601.03822",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2409.12500",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2606.26028",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 2
-    },
-    {
-      "id": "2604.13812",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2301.12022",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2509.12443",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2509.11080",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.07306",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2601.13217",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2407.00805",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2603.20957",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2605.06597",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2602.08241",
-      "ss_citation_count": 8,
-      "ss_influential_citations": 1
-    },
-    {
-      "id": "2509.24072",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 0
-    },
-    {
-      "id": "2609.15779",
-      "ss_citation_count": 7,
-      "ss_influential_citations": 1
     }
   ]
 }
