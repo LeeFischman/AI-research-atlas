@@ -1907,7 +1907,7 @@ def build_panel_html(run_date: str) -> tuple[str, str]:
 
   /* ── Sponsor bar (LIMIT Jobs) ──────────────────────────────────────── */
   #arm-sponsor {
-    position:fixed; left:0; right:0; bottom:0; z-index:999990;
+    position:fixed; left:0; right:0; bottom:26px; z-index:999990;  /* sits just above Embedding Atlas's bottom status row */
     display:flex; align-items:center; gap:24px;
     min-height:72px; box-sizing:border-box; padding:12px 64px 12px 24px;
     background:rgba(15,23,42,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
@@ -1938,7 +1938,7 @@ def build_panel_html(run_date: str) -> tuple[str, str]:
   }
   .arm-sp-close:hover { color:#f1f5f9; background:rgba(255,255,255,0.07); }
   @media (max-width:640px) {
-    #arm-sponsor { flex-wrap:wrap; gap:8px 12px; min-height:0; padding:10px 52px 12px 16px; }
+    #arm-sponsor { bottom:0; flex-wrap:wrap; gap:8px 12px; min-height:0; padding:10px 52px 12px 16px; }
     .arm-sp-rule, .arm-sp-sub { display:none; }
     .arm-sp-logo { font-size:18px; }
     .arm-sp-cta { font-size:13px; padding:10px 14px; margin-left:auto; }
