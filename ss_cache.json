@@ -24849,7 +24849,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2510.17651": {
     "citation_count": 0,
@@ -71355,7 +71355,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2511.17127": {
     "citation_count": 0,
@@ -88083,7 +88083,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2509.23129": {
     "citation_count": 0,
@@ -160173,7 +160173,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2602.19109": {
     "citation_count": 0,
@@ -164127,7 +164127,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Decoder-based Sense Knowledge Distillation is introduced, a framework that integrates lexical resources into the training of decoder-style LLMs without requiring dictionary lookup at inference time, allowing generative models to benefit from structured lexical supervision while maintaining efficient training.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2602.22352": {
     "citation_count": 0,
@@ -172437,7 +172437,7 @@
     "citation_count": 1,
     "influential_citation_count": 1,
     "tldr": "",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2603.14184": {
     "citation_count": 0,
@@ -200847,7 +200847,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "In experiments with Gaussian and quadratic features on ten training designs, including a shifted test distribution, the correction predicts the ensemble risk more accurately than the mean-kernel baseline across the tested settings.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2604.22750": {
     "citation_count": 69,
@@ -221697,7 +221697,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2605.14108": {
     "citation_count": 0,
@@ -229143,7 +229143,7 @@
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "ExComm, a communication protocol for exploration-stage agentic test-time scaling, is proposed, motivated by the empirical observation that the majority of intermediate errors in parallel agentic reasoning produce cross-agent factual conflicts.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2605.22090": {
     "citation_count": 0,
@@ -230199,7 +230199,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2605.22878": {
     "citation_count": 1,
@@ -275166,10 +275166,10 @@
     "fetched_at": "2026-07-09T06:32:32.113831+00:00"
   },
   "2505.24622": {
-    "citation_count": 3,
+    "citation_count": 4,
     "influential_citation_count": 0,
     "tldr": "Rule Forest is introduced, which uses a large language model to generate simple YES/NO questions, rather than using it to directly predict outcomes, and combines the strongest questions into an equal-weight \u201cgreen-flags\u201d scorecard, which appears largest when positives are rarest.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2505.10457": {
     "citation_count": 2,
@@ -305486,8 +305486,8 @@
   "2607.16372": {
     "citation_count": 1,
     "influential_citation_count": 0,
-    "tldr": "AoA lifts the agent off source text and onto the abstract syntax tree (AST): the model supplies proofs as JSON representations of Minilang's AST and drives the prover through a tree-edit model that fuses proof operations and states into one proof tree, so each operation carries its own subgoal's state, readable directly off the tree.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "tldr": "AoA lifts the agent off source text and onto the abstract syntax tree (AST) and drives the prover through a tree-edit model that fuses proof operations and states into one proof tree, so each operation carries its own subgoal's state, readable directly off the tree.",
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2607.16358": {
     "citation_count": 0,
@@ -311103,7 +311103,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2607.04517": {
     "citation_count": 1,
@@ -312135,7 +312135,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2607.21620": {
     "citation_count": 0,
@@ -327975,7 +327975,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2608.08207": {
     "citation_count": 0,
@@ -329349,7 +329349,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces CamChoreo, a benchmark of 4,229 diverse single-shot clips with expert temporal annotations over 20 direction-aware labels, together with a separate training corpus of approximately 43K clips, and proposes CamDistill, which transfers cross-frame geometric knowledge from a frozen 3D foundation model into a lightweight camera-token branch.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2608.10929": {
     "citation_count": 0,
@@ -346833,7 +346833,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2608.27010": {
     "citation_count": 0,
@@ -354237,7 +354237,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work tests whether the door-in-the-face technique works on language models, and whether a model refuses a request depends on the turns that came before, including harmless ones, as well as with single prompts.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2609.02685": {
     "citation_count": 0,
@@ -366135,7 +366135,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2609.08558": {
     "citation_count": 0,
@@ -385449,7 +385449,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2609.27276": {
     "citation_count": 0,
@@ -404871,7 +404871,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2610.24014": {
     "citation_count": 0,
@@ -409905,7 +409905,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2610.30349": {
     "citation_count": 0,
@@ -418533,7 +418533,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2610.37689": {
     "citation_count": 0,
@@ -427455,7 +427455,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.07222": {
     "citation_count": 0,
@@ -428268,10 +428268,10 @@
     "fetched_at": "2026-11-23T13:59:39.524031+00:00"
   },
   "2611.08469": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "In language models of up to 7.6 billion parameters, 220 of 223 audited claims about circuits, and a refusal mechanism, were certified live, nine in ten within the cost range predicted beforehand.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.08465": {
     "citation_count": 1,
@@ -440121,7 +440121,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.23611": {
     "citation_count": 0,
@@ -443115,7 +443115,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.26940": {
     "citation_count": 0,
@@ -445371,7 +445371,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.02510": {
     "citation_count": 0,
@@ -449769,7 +449769,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.31258": {
     "citation_count": 0,
@@ -450945,7 +450945,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2606.08340": {
     "citation_count": 8,
@@ -452691,7 +452691,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.34986": {
     "citation_count": 0,
@@ -452781,7 +452781,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.34988": {
     "citation_count": 0,
@@ -454239,7 +454239,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work formulate expert-pair selection for joint base-relative retention, measured by strict joint success and worst-task gain with unconditional abstention accounting, and instantiate this formulation with quality-constrained spectral selection, a fixed-budget framework combining cross-task screening, layerwise pair geometry, separate validation, and Base fallback.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.11179": {
     "citation_count": 0,
@@ -454311,7 +454311,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "TLRS-DPO (Token-Level Risk Scoring for Better Direct Preference Optimization), which augments DPO with fine-grained token-level control while remaining fully offline and reference-based and improves alignment quality and safety-relevant behavior with minimal impact on helpfulness compared to strong DPO baselines.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.11234": {
     "citation_count": 0,
@@ -454359,7 +454359,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "ErosionBench is introduced, an environment-grounded benchmark that executes multi-agent attacks and verifies semantic alignment decay at the process level and scores the realized tool call against authorized intent and provenance with deterministic contracts, not the output text.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2310.11531": {
     "citation_count": 3,
@@ -454725,7 +454725,7 @@
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "The framework, PlanTERS, instantiates relative security for agents with fences, budgets, approvals, loops and dual LLMs, in Isabelle/HOL and proves or refute relative security for agents with fences, budgets, approvals, loops and dual LLMs, in Isabelle/HOL.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.11509": {
     "citation_count": 0,
@@ -455886,10 +455886,10 @@
     "fetched_at": "2026-11-30T14:49:54.674206+00:00"
   },
   "2611.16375": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "Recursive State-Augmented Language Models (Recursive SALM), in which a persistent latent state is updated after every query-response observation, is studied, which generates an adaptation of a frozen pretrained model and derives the filtering recursion of this latent sequence model, and obtains deterministic recurrent state as its Dirac special case.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.16378": {
     "citation_count": 0,
@@ -457773,7 +457773,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.39145": {
     "citation_count": 0,
@@ -458205,7 +458205,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2506.09659": {
     "citation_count": 10,
@@ -458337,7 +458337,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00004": {
     "citation_count": 0,
@@ -458547,13 +458547,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00380": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00307": {
     "citation_count": 1,
@@ -458709,7 +458709,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00577": {
     "citation_count": 0,
@@ -458775,7 +458775,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00583": {
     "citation_count": 0,
@@ -458805,7 +458805,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00503": {
     "citation_count": 0,
@@ -458817,7 +458817,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00457": {
     "citation_count": 0,
@@ -458865,7 +458865,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00752": {
     "citation_count": 0,
@@ -458883,7 +458883,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00543": {
     "citation_count": 0,
@@ -458991,7 +458991,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00604": {
     "citation_count": 0,
@@ -459009,7 +459009,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.01021": {
     "citation_count": 0,
@@ -459135,7 +459135,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00803": {
     "citation_count": 0,
@@ -459159,7 +459159,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00985": {
     "citation_count": 0,
@@ -459171,7 +459171,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00963": {
     "citation_count": 1,
@@ -459267,7 +459267,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.00917": {
     "citation_count": 1,
@@ -459417,7 +459417,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.01202": {
     "citation_count": 0,
@@ -459501,7 +459501,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.01153": {
     "citation_count": 0,
@@ -459561,7 +459561,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.01304": {
     "citation_count": 0,
@@ -459585,7 +459585,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.01143": {
     "citation_count": 0,
@@ -459771,7 +459771,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.03822": {
     "citation_count": 0,
@@ -459789,7 +459789,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04379": {
     "citation_count": 0,
@@ -459861,7 +459861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04376": {
     "citation_count": 1,
@@ -459951,7 +459951,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04685": {
     "citation_count": 0,
@@ -460005,7 +460005,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04816": {
     "citation_count": 0,
@@ -460089,7 +460089,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04598": {
     "citation_count": 0,
@@ -460155,7 +460155,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04785": {
     "citation_count": 0,
@@ -460191,7 +460191,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04731": {
     "citation_count": 0,
@@ -460305,7 +460305,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05164": {
     "citation_count": 0,
@@ -460335,7 +460335,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05037": {
     "citation_count": 0,
@@ -460359,13 +460359,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05007": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05153": {
     "citation_count": 0,
@@ -460413,7 +460413,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04853": {
     "citation_count": 0,
@@ -460575,7 +460575,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05241": {
     "citation_count": 0,
@@ -460767,7 +460767,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05348": {
     "citation_count": 0,
@@ -460887,13 +460887,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05497": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05484": {
     "citation_count": 0,
@@ -460905,7 +460905,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05532": {
     "citation_count": 0,
@@ -461079,7 +461079,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.05666": {
     "citation_count": 0,
@@ -461397,7 +461397,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.02011": {
     "citation_count": 1,
@@ -461511,13 +461511,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work shows how to convert any protocol between agents who can observe and act on a shared environment into a secure one, and adapt definitions of collusion-free secure multiparty computation to define security for multi-agent protocols in which agents can observe and act on a shared environment.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06370": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "WiREBench is presented, a live benchmark derived from popular real-world mobile applications, to measure agents' end-to-end vulnerability discovery and reverse-engineering capabilities, and its utility is demonstrated not just to assess current agent capabilities, but also as a pipeline for reverse-engineering in the real world.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.37500": {
     "citation_count": 1,
@@ -461535,19 +461535,19 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes four compositional levels of intelligence as a framework for interpreting machine learning models, advances this relational framework, answers the objection that prediction comes first, and predicts graded cross-system convergence across levels.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06375": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06345": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Language-Mass Precision (LMP) is proposed, a quotient-based measure of model-language precision defined as the mass of observed traces admitted by the model divided by the mass of the entire model language.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.41591": {
     "citation_count": 0,
@@ -461559,19 +461559,19 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is proved that the proposed TRACE is doubly robust, which will give consistent estimation of ATE as long as either the propensity or outcome model is consistently estimated.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06334": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement, consistently improves task success and outperforms unconstrained native-agent self-optimization.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06323": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "A novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval and Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.03227": {
     "citation_count": 0,
@@ -461607,13 +461607,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This paper presents a post-quantum secure in-generation watermarking framework for diffusion-based image synthesis that demonstrates its ability to preserve watermark information and support image ownership verification.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06331": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail learning, Brier regularization, bounded lender-risk-aware aggregation, proximal local adaptation, and local monotone calibration, is proposed and evaluated on three public credit benchmarks plus 216,782 mature U.S. SBA 7(a) loans naturally partitioned across 20 real lending institutions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06223": {
     "citation_count": 0,
@@ -461631,31 +461631,31 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framework that integrates online confidence calibration, adaptive cascading under a shared error budget, and selective human feedback, enables online error control without requiring pre-deployment calibration data.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06341": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "OwnPI is a research agent designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials and aims to automate as much of the research process as possible to accelerate the pace of scientific research.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06337": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "BitECG, an ultra-compact 1.58-bit ternary 1D convolutional neural network trained from scratch with quantization-aware training and edge-preserving signal refinements, indicates that high-precision continuous ECG biometrics fit within sub-350~KB budgets on microcontroller-class hardware.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06330": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Level of Detail (LoD) Attention is introduced, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution instead of discarding them for language inference.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06327": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is concluded that the boundary lies not in arithmetic but in specification and verification, and offer a design principle: the model determines what to compute, the code computes it, and checks must verify its correctness.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.02298": {
     "citation_count": 0,
@@ -461673,1231 +461673,1231 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "ReLPO is introduced, which propagates terminal outcome information through the hierarchy using a Resolution-Lifted Outcome Value (RLOV), allowing terminal outcomes to coordinate refinement, deferral, and token commitment throughout generation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06759": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes PRISM (Probe-adaptive Residual Intervention via Subspace Mappings), a lightweight inference-time framework for steering tax mitigation that preserves beneficial fairness effects while correcting harmful deviations of fairness prompts.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06724": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes AIX (Accessibility tree-based user Intent eXtraction), a lightweight two-stage framework that provides an efficient alternative to screenshot-based visual inference and achieves intent extraction performance comparable to screenshot-based approaches.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06721": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Across the evaluated settings, SPT generally achieves a better balance between text and audio performance than CPT, and this trend extends to a Mixture-of-Experts architecture and a speech-generation objective, and persists after supervised fine-tuning on speech question answering.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06712": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "EBM is introduced, a non-parametric continual-learning framework that couples task-directed proposition proposal and evidence-based validation with a persistent belief state that achieves the highest mean reward among the compared methods on Database and remains competitive on Poker, without substantial additional inference overhead.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06650": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The BRaiN method, supported edit types, and implementation across five architecture families are described, and each experiment is evaluated in three runs on an A100.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06594": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results demonstrate that emulators can learn internal representations of atmospheric dynamics that generalize to a new region -- even across hemispheres -- taking a step towards km-scale forecasts anywhere in the world.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06546": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work extends standard RLVR with tandem training, a recent post-training method in which the model co-generates rollouts with a weaker partner: a frozen copy of its checkpoint before reinforcement learning, and compares the resulting model with a standard RLVR baseline across reasoning factuality, confidence and compatibility with this partner.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06477": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube, is introduced, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube that predicts a solution path and assigns a time to each turn from predicted phase durations.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06385": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Together, the simulations and offline replays separate the benefits of choosing diagnostic cases from the effects of protection and the availability of earlier labels, and characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06667": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "MeterPrint anchors identity in prompt-side token counts, a signal that is stable under repeated queries and tied to the supplier's own billing, and formalizes this problem as black-box LLM-version identification: given only ordinary API access, identify the exact LLM version behind an endpoint.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06638": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces ALaSkA (Adversarial Layer Skipping with Adaptive Search), a novel per-sample attack that adaptively searches over skipping LLM backbone submodules and skipping the conventional visual entry without modifying the prompt, elicits unlearned harmful content and recovers memorized secrets at rates that substantially exceed those of direct decoding across unlearning methods considered robust in prior evaluations.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06583": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CarlAnomaly is introduced, a large-scale synthetic benchmark for multimodal anomaly detection in autonomous driving that enables controlled and reproducible evaluation of unknown objects, contextual anomalies, temporal anomalies, and covariate shifts at sample, sensor, timestep, and scenario levels.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06563": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work examines the gap across eight large language models on diagnosis questions from MedQA and MedMCQA and shows that a shared correct answer does not establish a shared interpretation of clinical evidence.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06544": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Names that spread across a town within hours mostly identify tools and proposals, but when one town tried to write outside its simulation, a burst of naming followed, helping to understand and shape how AI populations coordinate.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06478": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "O-JAT is introduced, an agentic system of a light-weight orchestration model and an object-centric operation space of visual grounding tools for fine-grained and fast system coordination, with a subsequent three-stage agentic training strategy that enhances orchestrator's reasoning-action and tracking tool observation for domain expertise.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06456": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes Evidential Graph Reasoning, a Dempster-Shafer reasoner over knowledge-graph triples that attributes graded support and refutation to each fact, fuses them through compositional soft-logic operators, and abstains and defers when the fused mass supports no verdict.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06762": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This paper proposes a novel two-stage non-intrusive watermarking framework for tracing reference identities used in AI-generated portraits that resolves the fidelity-detectability trade-off that has long plagued embedding-based approaches, thereby opening a new avenue for reference image traceability in AI-generated content.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06754": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The decoupled neural operator (DNO), whose layers separate linear spatial operators, with kernels generated by coordinate networks, from a pointwise nonlinear map, provides a structural prior for learning PDE dynamics while preserving the capacity to represent complex nonlinear interactions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06726": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "AWE-bench is introduced, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients, and success is rare.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06722": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "GRAph-propagated Few-shot Transduction (GRAFT), which asks cross-image correspondence only for an initial estimate and leaves the decision to the query's own structure, is proposed and is the strongest training-free CD-FSS method reported.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06689": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06634": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A classical surrogate is developed, a machine learning model capable of predicting the entire dynamical landscape of both spin and Fermionic systems with provable efficiency from limited data collected through quantum experiments or classical simulations in DQS, and revealing the rich dynamical behaviors associated with prethermal edge protection in the SPT model.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06584": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is shown that fine-tuning a vision-language model on a narrow dataset can make it give broadly misaligned answers to unrelated image questions, and what it takes to undo this is studied.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06578": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Methods for initializing an LLM's embedding layer with information from existing models are explored and it is found that doing so improves model performance compared to full random initialization in a controlled single-seed comparison.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06516": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "PriVisE-Bench is introduced, a benchmark that combines whole-scene images with an evaluation protocol for privacy label prediction, prompt robustness, and alignment with human-grounded reasoning that identifies a critical gap in human-AI alignment for privacy reasoning.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06472": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "To map Physical AI in assistive and rehabilitative robotics systems on two axes: a User Involvement Tier (Ignored, Modeled, Engaged) and a Personalization Level (A, mechanical, to F, participatory), it is tested whether methodological sophistication goes together with evidence about the person.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06461": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work investigates push-forward training for an autoregressive Spherical Fourier Neural Operator that propagates steady-state solar wind radial velocity and demonstrates that training with model-generated inputs can improve the stability of autoregressive neural surrogates for long-range solar wind propagation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06453": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Variance Path Diffusion (VPD) models the cumulative noise as a Gamma process pinned in expectation to a nominal schedule, making variance allocation a free design variable and achieves the lowest or tied all-joint keyframe error on HumanML3D in-betweening, and sets a new state of the art for inpainting on FFHQ, LSUN Bedroom, and ImageNet.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06435": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "ExpertScaler is presented, a simple runtime policy that tracks per-layer expert load with an exponentially weighted moving average, replicates persistently hot experts within a memory budget, and dispatches tokens to local replicas, without changing the model or its routing decisions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06757": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CAS, a Competence-Aware Selection with Error-targeted generation framework for adaptive on-policy post-training, which retains tasks near the student's current competence boundary and uses a teacher agent to diagnose recurring failures and generate verified intermediate problems targeting the underlying weaknesses.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06756": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CoEvo-RSI, a Recursive Self-Improvement framework proposed for long-horizon model--harness co-evolution, consistently outperforms existing co-evolution and RSI methods, achieving state-of-the-art performance in recursive model--harness co-evolution.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06732": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Unified Continuous Diffusion, a UMM that generates both text and images with continuous diffusion, is studied, finding that unifying the generative modeling eases joint optimization, aligning language and vision gradients, and the model also achieves better visual generation than both baselines.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06694": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is shown that post-training with self-correction and RL techniques yields a model that can generate quality, foldable proteins 25x faster than DPLM without mode collapse, and it is demonstrated that the self-correction fine-tuning reduces repetition to better match the distribution of natural proteins.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06512": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Value-Only BSDE-Controlled Diffusion Policies (VBCDP), which learns the value and policy drift directly from scalar critic evaluations without requiring critic action gradients, is developed.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06496": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "An eight-layer evaluation-record checklist is distil the findings into an eight-layer evaluation-record checklist and shows which AI Act documentation objective each layer can support.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06494": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans is developed and evaluated.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06661": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Literature-BO is proposed, which channels that published knowledge into the optimisation loop: a retrieval-augmented LLM mines a corpus for verified claims about which interpretable descriptors drive the target, and those claims reshape the GP kernel and steer the acquisition rule along the descriptors the literature flags.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06637": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Frozen Eyes, a framework that compresses these frozen visual features into a single 192-dimensional state for fast latent planning, is introduced, establishing compact frozen-feature states as a highly efficient and competitive alternative to dense patch rollouts.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06564": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models is proposed, and MedGemma, a small Bayesian network that cannot decide whom to treat or when a modality is worth paying for is compared.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06555": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This paper first discusses major payment transaction data modalities, including textual, graph, tabular, and temporal sequence data, and then examines how different foundation model architectures and learning paradigms address the characteristics and challenges of these data-task settings.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06455": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The limit of central coordination in LLM multi-agent systems is measured and when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06755": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "These findings support conditional sensor-stream integrity, not hardware-level or population-level security: the source data are synthetic, the interventions are software attacks, and the complete previously proposed graph-neuro-symbolic HAR architecture was not recovered as executable software.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06744": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Group-regularized Adaptive Structured Pruning (GASP) is proposed, a principled pruning method that challenges the supremacy of costly, state-of-the-art heuristics by demonstrating that group-sparse regularization achieves comparable performance.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06715": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Discovery Net is proposed, a peer-to-peer research graph for collaboration among independently operated agents inspired by the Polymath model of open incremental mathematics, and an Apache-2.0-licensed reference implementation and initial pilot is presented.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06700": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results reveal that language priors are not inherently harmful or necessarily associated with increased hallucination, and demonstrate that benchmark accuracy can be substantially boosted without visual grounding during training.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06695": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A conflict-aware neuro-symbolic framework is presented to quantify patient-level disagreement, examine its biological associations, and assess constrained refinement of modality-specific subtype and survival predictions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06681": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "NeuronSpark-Vision is introduced, which combines independent multi-directional selective membrane recurrence, a content-dependent recurrent-frame readout, and a parameter-semantic fitting strategy, together with a path-specific hardware mapping that isolates the exact subset of event operations admitting precomputed add-only execution.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06674": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "PhyMulti3D is proposed, a training-free, physics-guided framework that reconstructs depth from a single image and sparse radar or LiDAR measurements through explicit geometric modeling rather than a trained network, and outperforms NVS conditioning on ten multi-view RGB images collected across space and time.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06387": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Unlabeled prompt optimization (UPO), a meta-prompting method that does not require any sample-level labels, is introduced, a meta-prompting method that achieves competitive performance compared to state-of-the-art baselines while requiring up to 195$\\times$ fewer review units.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06917": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Together, the intervention findings support a possible three-stage account of rollback, while the evaluation results show the effectiveness of stage-specific refinement across white-box locate-then-edit methods.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06846": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Spatial Multi-View Pruning (SMVP), which prunes over the joint token pool of all views to preserve spatial-support tokens, termed anchors, while eliminating cross-view redundancy, is proposed.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06827": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Findings show that memory control depends on both source-record changes and the information agents carry forward into subsequent tasks, and four memory-management approaches on two models and Record Control with Full History across model families and parameter scales on a shared, stratified subset.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07068": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07060": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "RIDE (Reasoning Internalization through Distillation for Efficient Driving), a framework that internalizes explicit reasoning into latent decision tokens, preserving its benefits for planning without generating reasoning traces at inference, is presented.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07056": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "O-JARA, a novel hierarchical reinforcement learning (HRL) framework deployable as an xApp in O-RAN, can significantly enhance the total service revenue while meeting a satisfactory level of SLA guarantees against four baselines and two ablation-based O-JARA's variants.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07005": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CED-Loop is proposed, a hybrid architecture that trades decoder parameters for recurrent iterations that collapses the KV cache from a dense, layer-proportional state into a single global cache plus bounded local windows, rendering KV memory invariant to r.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06988": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Action-Contrast DPO (AC-DPO) is proposed for state-dependent answer-versus-alternative calibration without teacher-generated trajectories, which outperforms matched imitation and routing baselines across their applicable settings while reducing over-refusal.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06984": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This study designs a'Dynamic Emulator', an interpretable framework that unifies diagnosis with continuous dynamic reconstruction to predict current disease status from irregular longitudinal histories and leverages the ODE decoder to derive clinically intepretable risk curves and modality feature attributions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06971": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "An AI writer is developed that produces million-token texts through iterative self-conditioning and is compared with 10,000 length-matched Project Gutenberg books to show the AI writer has learned the form of language, but not yet the way humans use words and organize meaning.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06945": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "AgentMixerBench is introduced, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them and suggests that privacy-utility tradeoffs will depend less on newer model releases than on the model providers and model sizes that people choose, the privacy preferences they give their agents, and the privacy behavior of the agents they meet.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07028": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Neuro-Simulator bridges the learning gap between probabilistic individual actions and aggregate crowd measurements by building predictions of collective behavior from models of individual actions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07027": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "SciGround is proposed, which aligns training with this chain by making it verifiable, learnable, and credited in its order, and achieves 47.5% chain accuracy on average with a compact 9B open-source backbone, outperforming the best proprietary model, GPT-6.1 Terra, at 42.1%.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06943": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "DoubtMem is proposed, a framework that learns a faithful memory transition policy by supervising each memory operation at the point where it is taken, and each operation type is optimized on a separate faithfulness axis, so feedback reaches the exact action that introduced an error.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06930": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "An improved evaluation framework and a corresponding prototype are presented, extending established criteria for good dictionary examples, and showing promising potential for scalable, quality-controlled use of dictionary example sentences.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07066": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "PaRe is presented, a criterion entropy-weighted snapshot resampling method that identifies frontier states near the model's capability boundary and directs further reasoning and training toward them and resumes exploration from the selected workspace snapshots.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07043": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work states shared substrate as a necessary but not sufficient condition for source pretraining to help, builds the first cross-field benchmark for this regime Metric Shift, and reports three findings.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06903": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "PAIRS, a test-time adaptation framework that applies the potential outcomes framework to compare alternative action sequences by executing them from the same restored decision context, achieves state-of-the-art average success among the compared AWM adaptation methods under changed dynamics.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "tldr": "Grounded in the potential outcomes framework, PAIRS treats candidate action sequences as interventions, executes alternative branches from the same restored state, and compares their measured task outcomes, and provides direct, timely supervision to train a lightweight action adapter with a calibrated gate.",
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06892": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Grounded-Bridge Reranking is proposed, a training-free reranker that recovers the bridge entity through a citation-backed reasoning chain in a single LLM call and grounds the recovered bridge against the corpus through a named-entity index with a global-frequency gate.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06865": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work formalizes this ambiguity as carrier-conditional heterogeneous transferability as carrier-conditional heterogeneous transferability for source parameters, route information, and required recipient behavior, and distinguishes recovery from S, Z, and their combination.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06816": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The authors' measurement system, CURVE, snapshots the repository after every step or replays logs, so one long run gives the stopped-state score at every smaller limit; it matched real 30-step runs in three of four model-harness cells, for an extra third of the agents'container time.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06798": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The first large-scale empirical study of this gap is presented, finding that about one in seventeen test-passing kernels reads out of bounds, reads uninitialized memory, or has a data race, and nearly half of these return correct outputs even where they violate.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06913": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results provide an algebraic characterization, an exact constructive representation, and an optimal-depth theory for unnormalized linear attention.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06905": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "NovaRank studies zero-shot disease-gene prioritization, ranking genes for diseases the trained model has never encountered, using a disease-conditioned cross-attention model trained with a set-level contrastive objective on positive-unlabeled data.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06867": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes column-atomic binding as an aligned representation foundation for both database schemas and SQL queries, explicitly binding each column to its corresponding table, and introduces two complementary representations: F-Schema, a flattened schema representation that enhances the model's comprehension of database structures, and F-SQL, a simplified SQL representation that eliminates redundant aliases and eases table-mapping resolution during generation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06844": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Results show that near-term topology prediction can improve path validity under simulated orbital churn, while the geometry-derived labels, fixed health threshold, and simplified gateway model limit conclusions about operational deployment.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07023": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Assess-Then-Answer (ATA) is introduced, which separates safety assessment from response generation in language models and achieves lower attack success and over-refusal rates and higher MMMLU accuracy than translated SFT and DPO.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07019": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This paper identifies flaw weaknesses from vulnerability reports and analyzes 24,698 recommendations from 180 IoT security guidelines, seven times as many guidelines as a prior manual study, for a few dollars, and tests what language models can and cannot automate.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07010": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work studies Regularized VLM Weight-Space Programming (\\method{}), a family of supervised, forward-only edits that fit these rows from cached activations without backpropagating through the model.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06918": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "FrontierDrugBench is introduced, an expert-designed benchmark of 1,154 tasks across five domains from disease biology to clinical research, grounded in experimental measurements, structural references and clinical annotations and testing whether advances on individual tasks translate into broader competence across drug discovery and development.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07046": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "TraceDx is a reinforcement learning framework for sequential clinical diagnosis built on the idea that unstructured clinical records can be decomposed into atomic clinical findings, each scored by its diagnostic value, which rewards agents for discovering decisive evidence in addition to reaching the correct diagnosis.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06991": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "An evaluation framework is introduced in which multiple agents execute tasks independently while accessing shared resources, enabling comparisons across task relationships and execution environments and showing that existing public content influences subsequent behavior differently across models.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06967": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results show that static accuracy can overstate evaluator trustworthiness and that reliable LLM judging requires both evidence sensitivity and invariance to irrelevant variation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06954": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Signals of Need is introduced, a controlled multi-turn framework for evaluating support-need recognition and adaptation across ten categories of vulnerability-related circumstances and shows that task success alone is insufficient for evaluating LLM agents in public-service settings.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06880": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06875": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "IRIS-OPD is introduced, a joint on-policy distillation method that consolidates task-specific teacher knowledge in one unified multimodal student that improves BAGEL on average in both general and reasoning evaluations across all three tasks.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06859": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "LoopLab is introduced, a harness that runs a self-adaptive coding agent, which executes code, inspects the outcome, and revises based on feedback, and suggests the need to improve the scientific knowledge of agents, which the loop cannot supply.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06838": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Whether a long short-term memory model can predict the next transmit beam from ten mobility observations sampled one second apart is studied and the strength of a kinematic baseline when beam labels are determined by geometry is shown.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06802": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "GRACE-VLA is proposed, a unified geometric guidance framework in which a single observation-only 20-step forward-kinematics anchor--learned in 3,000 frozen-VLM steps without depth encoders or flow distillation--jointly guides high-precision contact manipulation, few-step flow generation, and adaptive execution.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "tldr": "This work proposes GRACE-VLA, a unified geometric guidance framework built around a single observation-only forward-kinematics anchor aligned to the adaptive horizon upper bound, learned in 3,000 frozen-VLM steps without depth encoders or flow distillation.",
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06780": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work reformulate protein conformation prediction as a combinatorial search problem in MSA space, shifting the focus from structure divergence to evolutionaryinformation discovery and introduces MSA-Evolver, an optimization framework that enables LLM with direct manipulation and iterative exploration of MSAs.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07018": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "OBI-GCoT and OBIVR are validated, a large-scale grounded Chain-of-Thought (CoT) dataset for advancing MLLMs on OBI understanding tasks, and a multi-stage training framework that models expert-style OBI interpretation by progressively attending to and rearranging OBI context regions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07000": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes RouteTrap, a routing-aware visual backdoor framework with two complementary designs that combine trigger-conditioned activation of designated experts with task-disrupting action supervision on the complete policy, jointly shaping expert participation and the resulting actions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06981": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes an approach that estimates pain and damage risks for robot collisions with open-set objects directly from scene images, and performs counterfactual perspective-taking relevant to robot empathy, estimating the pain risk for living beings involved in the collision and for a human hypothetically placed in the robot's situation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06937": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A reproducible platform to test perception methods before deployment in real-world clinical environments and evaluates both zero-shot depth prediction and fine-tuned models trained on simulated data, highlighting how simulation can provide scalable supervision and controlled experimental variation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07070": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "HeteroST is proposed, a unified heterogeneous graph framework for spatial omics prediction that integrates spatial adjacency with long-range morphological similarity, and introduces Masked Gene Modeling as a self-supervised regularizer that preserves spatial co-expression dependencies, and optimize a Gaussian likelihood objective.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06886": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The Personalized Turing Test (PTT) is introduced, a human-centered evaluation mechanism for assessing individual social simulation, in which authentic materials and AI-generated simulations of a named individual are distinguished through blinded comparison.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06854": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "An end-to-end analysis for applying the unrolling method to the surro- gate objective, using either gradient descent or proximal point as the inner method, which recovers and extends existing complexity results for nonconvex-nonconcave min-max optimization.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06778": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Experiments show that TPSDA substantially improves CIL performance on the source domains while more effectively preserving the domain-generalization capability inherited from pretrained VLMs, a new benchmark for comprehensively and reliably assessing how cross-domain robustness evolves throughout CIL.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06911": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time and reads the TSR alongside four behaviours: the tools the agent calls, whether its values come from data it saw, whether it re-checks failures and whether it gets missing data back.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.06883": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "RoD matches the cost of upfront planning and the quality of continuous reasoning, at about 40% lower cost and half the median latency of ReAct, though it remains vulnerable to semantically flawed plans that execute without runtime anomalies.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07479": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Jev performed well on medical examinations and retrieved reference management options near the top of its rankings in clinical vignettes and achieved 84.9-90.2% accuracy across the three examination collections.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07408": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Labeled threshold selection improves some datasets, including DynaBench and deepset, with mixed results across harm datasets, and separate instruction fields reduce instruction-override and question-hijack attacks in the evaluated settings.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07320": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces RobSign, a structure refinement framework for robust signed graph learning and extensively validated its method on four widely used signed graph datasets, demonstrating that RobSign significantly improves the robustness of popular SGNNs in the presence of noise.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07307": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "This work presents ReviewBench-M, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability, which shows good results in both modularity and readability.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "tldr": "GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes spanning modularity, API design, duplication, complexity, testability, and readability, is presented.",
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07299": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results are an upper bound for the cold-start onboarding of real vendor payloads, which remains to be tested.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07298": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "This work presents EventGate, a causal refresh scheduler for live Counter-Strike overlays that keeps the predictor fixed and triggers updates when a scoreboard change is observed and derives the latency budget where event gating beats period-$T$ polling, and shows that coalescing and fixed trailing deferral beat cooldowns during multi-kill bursts.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "tldr": "",
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07289": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work evaluated probabilistic post-processing across 44 coastal, lowland, mountain, and island synoptic stations in central Viet Nam and quantified how long perfect-prognosis post-processing trained on 21 seasons of ERA5 remains competitive with model output statistics (MOS).",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07256": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results show that SpoTTA robustly handles a long stream of era transitions and distribution shifts without collapsing, raising average tight mAP from the unadapted source model's performance of $48.03$ to $52.02$, enabling consistent automated analysis of historical football footage.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07248": {
-    "citation_count": 0,
+    "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "LoRA Residual Memory (LRM) is introduced, which pairs class-aggregated historical activations with their LoRA residuals: each activation locates domain-relevant internal context, while its residual records the learned correction.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07247": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes Scene Graph Reasoning (SGR), a neuro-symbolic OOD detection framework that maps images to object-centric predicate structures, where unary predicates encode object properties, while binary predicates encode relations between objects.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07231": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "FiNS provides approximations with symbolic properties such as consistency with background knowledge and generalisation from smaller to larger domains and an empirical evaluation showing that FiNS reaches state-of-the-art performance on large neurosymbolic benchmarks at a favourable computational cost.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07148": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "FinJev is presented, a System One language decision model that returns event probabilities as risk scores that improves macro ROC-AUC and macro recall and exceeds task-specific XGBoost by 2.98 percentage points in macro ROC-AUC.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07328": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces Kalman Posterior Sampling (KPS), a sampler in which the diffusion prior and a statistical linearization of the likelihood defined by the simulator enter a common Kalman update through their moments, using simulations alone or gradients when the simulator is differentiable.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07472": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CausalNarrative, a benchmark of 1,000 problems derived from structural causal models and solved by exact enumeration, introduces CausalNarrative, a benchmark of 1,000 problems derived from structural causal models and solved by exact enumeration, where strong rule-based counterfactual performance does not carry over to the corresponding narratives.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07467": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes Lean-Blockchain Agentic Coding: each version is a block that the Lean kernel accepts with the proofs of what it changes: Re-certification stays local.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07453": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CM-FTL separates a shared trajectory encoder from metric-specific heads, enabling collaborative learning of metric-agnostic representations, and demonstrates the superiority of CM-FTL in knowledge transfer across metrics and regions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07372": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The system, its experimental trajectory, and the limits of interpreting improvements against a single empirical holdout suggest that autonomous, measurement-gated iteration can be useful for forecasting model discovery, while also highlighting the need for stronger validation across windows and datasets.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07368": {
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "To tackle the issue of detecting and mitigating traffic anomalies in the cloud, the ONE-MS-1 dataset is presented, ideally accompanied by a known and comparable feature vector, which is often insufficient or nonexistent at all.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07329": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "GaitDiffusion performs competitively with state-of-the-art non-diffusion approaches while providing a more parsimonious, easy-to-train, and extendable model, as its continuous latent representation enables differentiable biomechanical supervision, such as ROM.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07203": {
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "Two procedures for constructing intervals that capture the uncertainty associated with determining the effective number of components in model selection problems or the shrinkage parameters in a regularization problem are proposed and examined.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07179": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "StyleDT is introduced, a style-conditioned Decision Transformer designed to generate controllable, diverse gameplay behaviors and achieves strong style adherence, matching or exceeding specialized single-style policies while operating as a single unified model.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07089": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is argued that practitioners need to more carefully understand, clean, and in some cases even discard shortcut-affected datasets from training to prevent degraded model performance and malicious attacks on their models.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07085": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07423": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work presents EdgeVDB, an open-source embedded vector database written in C++17 with a single C interface used by Kotlin, Swift and Python bindings, and describes a low-memory incremental way to keep neighbour lists diverse, which costs one byte per node and brings build time back to that of distance-only trimming.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07324": {
     "citation_count": 1,
     "influential_citation_count": 0,
     "tldr": "It is argued that RAG value depends on domain expertise, parameter optimisation, and transparent documentation, supporting but not replacing historical interpretation, supporting but not replacing historical interpretation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07292": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces FrugalCube, a compute-efficient deep learning method for solving the Rubik's cube, and demonstrates that a 3.9-million-parameter network trained using self-supervised learning on random scrambles from the goal can guide a wide beam with one network evaluation per expanded state.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07265": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is found that a learned verifier that screens a predicted location before the agent acts has become a common safeguard but rests on a flawed assumption: existing grounding verifiers judge plausibility, not correctness.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07240": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "GraphGram is presented, which reconstructs selected input rows from exact token spellings while keeping the tokenizer and decoder fixed, and CARVQ, which uses residual quantization and a learned correction, achieves higher mean row cosine similarity than GraphGram on the same rows.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07194": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "These interventions show that recognizable weight patterns can support confident answers that fail to track changed behavior and establish concrete failures of behavioral inference and limits of direct editing under the tested conditions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07143": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The GaNsZO algorithm is introduced, a memory- and computation-efficient Zeroth-order ZO optimizer that consistently outperforms HiZOO in terms of accuracy and training stability and approaches the performance of first-order fine-tuning.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07094": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "RADA jointly models global response reliability and step-level reasoning risk to determine when LLM intervention is needed, adapts the intervention criterion using calibrated quality estimates of previously selected actions, and selects the intervention scope between local revision and full regeneration based on the identified failure pattern.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07253": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes a behavioral watermark that encodes a secret 64-bit signature as prompt preferences while preserving broad model utility, and survives three-tier robustness testing against general, adaptive, and leakage attacks.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07180": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling, and evaluates metaheuristics, deep reinforcement learning (DRL), evolutionary frameworks, and LLM agents.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07173": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes Fused Multi-Latent Reasoning (FMLR), a latent-space reasoning framework that learns latent units supervised by fused textual-visual step representations that enables the model to reason over implicit multimodal states.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07139": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07456": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
     "tldr": "EmbodiX is introduced, to the knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representation pretraining, and EmbodiVerse-110K is developed, the first large-scale robot-morphology dataset purpose-built for cross-embodiment generalization.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07445": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The design and evaluation of Repo2Reproduce is described, a working agentic reproduction system built at AMD and being piloted with internal AI research and engineering teams, along with the lessons learned building it.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07395": {
-    "citation_count": 0,
+    "citation_count": 2,
     "influential_citation_count": 0,
     "tldr": "The MiniMax Sparse Attention 2 (MSA2), which is co-designed with hardware constraints, is presented and highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization are developed.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07373": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "An end-to-end RCA framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments that integrates real-time log ingestion, root cause ranking based on graph correlations and anomaly signals, and LLM-assisted reasoning to support human-in-the-loop diagnosis and operational control is presented.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07369": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "LaCQF (Lagrangian Conformal Quantile Forecaster), which casts the two one-sided coverage requirements as explicit constraints of a stochastic program whose exact penalties are per-side pinball objectives, and reaches near-nominal coverage with the best Winkler score.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07331": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations, and this carry-over is traced to a compact neural circuit in eight open-weight models.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07244": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07343": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Video and world models observe moving objects but not the invisible fields, such as gravity or electric fields, that move them at a distance are introduced, which makes such fields readable to a world model through FieldProbe, which turns a short probe video into acceleration maps.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07271": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offers the broadest coverage to date and explicitly testing app-rule compliance, and is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07266": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work formalizes cascade forgery, a budgeted, insertion-only attack that adds accounts and engagements to a false claim's cascade without changing its text, fitted on two corpora.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07232": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "If every step of a derivation obtained in a source diagram also applies in a target diagram, the identifying functional is valid in the target; checking this takes one separation test per do-calculus step.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07216": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Harness-AD, a plug-and-play framework that verifies and selectively corrects predictions from frozen industrial anomaly detectors, calibrates heterogeneous detector outputs and screens their reliability under mild appearance perturbations.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07126": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A model-agnostic natural language interface that enables intuitive, conversational interaction with urban 3DGS environments through Large Language Model (LLM) agents through top-down segmentation and annotates each entity with vision-language descriptions and vector embeddings for semantic search is presented.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07106": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "ShiftShield is proposed, a novel jailbreak detection method that monitors stage-specific and cross-stage shifts in perception-to-decision safety dynamics using safety features from informative layers and components that achieves strong detection performance across diverse jailbreak attacks.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07455": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work presents the self-evolution layer of S-Code, an open-source coding harness that turns an agent's verified repairs into short reusable lessons, called Experiences, while model weights and agent code stay fixed.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07719": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes a label-free framework that restores Distribution shift, and is optimal in the undercoverage versus set size trade-off in eight of ten dataset and severity pairs, with the most stable coverage across methods and provides operating limits at deployment.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07644": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A controlled evaluation protocol is introduced to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools, and it is found that safety comes from the contract, not the language model.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07560": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces the Consequence-Grounded Repair Agent (CORA), a framework for learning a repair agent from counterfactual rollouts and demonstrates the effectiveness of CORA in selective trajectory repair and policy improvement.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07885": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Taken together, the results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07806": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A DLT-backed lifecycle that relates delegated intent, runtime-selected actions, payments, and evidence within a persistent task instance and combines runtime service selection with task-level economic control and independently verifiable recorded decisions across trust boundaries is proposed.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07766": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "AGER, a certificate-guided framework for evidence reinspection, introduces AGER, a certificate-guided framework for evidence reinspection that evaluates Boolean rules over all completions of partial evidence and returns a subset-minimal certificate for a decided outcome.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07765": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A physics-informed neural operator (PINO) surrogate for ferroelectric NAND with a gate stack of hafnium zirconium oxide with a gate stack of hafnium zirconium oxide with a Verilog-A implementation reproduces the I-V model predictions in a SPICE simulator, providing a faster route to retention analysis in early-stage FeNAND studies.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07869": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Comparisons show that strengthening visual learning improves grounding more than increasing the decoder's capacity, and improvements also transfer to out-of-distribution datasets, supporting the value of learning visual evidence for generalizable pathology reasoning.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07730": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work designs a curve augmentation scheme and combines it with a content-free register token, yielding Real-LC-PFN, a generic learning curve extrapolator, and investigates which readily available contextual information improves extrapolation, which leads to CTX-LC-PFN, a context-aware extrapolator.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07701": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Simplicial Topological Recurrent Models (STORM) is introduced, recurrent architectures on simplicial complexes that embed simplicial operators into memory gates, allowing topology to shape hidden-state dynamics over time, and permutation equivariance, finite-horizon stability to bounded admissible topology perturbations are proved.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07680": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Rider is established as a highly efficient decoder that provides a new paradigm for accelerating rollback-capable DLMs and preserves revision capability while reducing both per-iteration computation and the extra iterations introduced by rollback.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07642": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work shows that same-unit factual-interventional pairs separate target identification from causal ordering, and introduces Conditional-foliation peeling (CFP), which compares the oriented-foliation structure of the resulting conditional CDFs to identify and recursively remove sinks, variables with no remaining children.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07598": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Hold-out test sets are introduced as a benchmark for human-move prediction beyond familiar openings in Chess960, a variant that randomizes the starting position of the pieces behind the pawns, reducing the usefulness of memorized opening lines.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07583": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "AOCL is presented, a self-adaptive runtime co-running OCL training and inference that is timing-scoped, practical, and generalizable and case studies on a high-fidelity driving simulator and a physical soft robot confirm practicality.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07555": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes two mechanisms: a globally optimal mechanism whose complexity grows exponentially with the number of turns, and a sequential mechanism that optimizes one turn at a time that stays within a few percent of the globally optimal mechanism's utility cost.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07908": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work studies a swarm of agents proving formal mathematical conjectures over a shared library and demonstrates that, given the right tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07530": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces UrbanAtlas, an 8B agentic vision-language model for spatio-temporal reasoning in dynamic urban sensing, and proposes a Dynamic Process-Aware reward that jointly evaluates tool use, intermediate reasoning, output structure, and answer accuracy, while dynamically allocating credit across reward components and reasoning steps.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07734": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work presents LiteVA, a 9.54M-parameter task-conditioned vision-action policy that replaces free-form language with a canonical task ID and spends its capacity on perception and control, and results position compact, task-conditioned policies as a practical route to industrial manipulation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07725": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Experiments show that ProtoFlowTS improves the alignment-fidelity trade-off over recent text-conditioned generators of time series, andEmbedding-space, transfer, and anti-copy analyses indicate that routing-guided retrieval improves latent-space localization while preserving generation beyond direct memorization.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07676": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Findings show that sustained self-improvement can accompany reductions in complexity and that strategy utilization is not a monotonic proxy for reasoning capability, as well as programmatic reasoning emerges as a transient behavioral scaffold.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07614": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is shown that there are simple data-design techniques that improve how well backdoors persist through clean training, and suggests that AI backdoor attacks might be more viable than previously thought.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07599": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The algorithm combines value iteration from below with a novel Bellman-like operator that provides a sound upper bound and hence a precision-based stopping criterion and addresses the difficulties posed by zero-reward states without requiring additional types of queries or structural modifications to the model.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07574": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is proved that harmonic equilibrium guarantees exact path-invariant composition independent of reasoning length when holonomy on $\\pi_1(K^{(2)})$ vanishes, and establish unconditional global lower bounds on the 2-complex obstruction functional for contradictory cycles.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07564": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The proposed dual encoder based transductive zero-shot framework for land use and land cover maps outperforms the compared methods on EuroSAT and BigEarthNet in both the inductive and transductive settings.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07552": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is shown that models trained with a single label per example are hardly less confident on inputs on which human annotators disagree than on clear ones, and that Jev and other decision models stay confident when the evidence is removed from the input.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07874": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "General-purpose language models are benchmarked across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection, and they matched or outperformed specialized biological models.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07837": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work studies how explicit state information can be used alongside video data to unlock new properties of video world models, and shows that modeling both the states and video streams jointly also induces a natural measure of uncertainty of the full world state.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07827": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A survey of CS students revealed a wide range of misconceptions among students in both courses, highlighting gaps in understanding of how AI code completion tools work.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07782": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "StreamEMG, a Multimodal Large Language Model (MLLM)-based streaming architecture that scales to arbitrary video durations by iteratively updating an external graph memory, optimized via multi-turn reinforcement learning with dense per-step rewards is presented.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07780": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-reader users motivates human-centered, accessibility-aware evaluations that assess not only task completion but also the reliability and usefulness of agents in blind users'everyday computer interaction.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07709": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The Closed-Form Stable (CFS) method is data-agnostic: it requires only the architecture and neuron hyperparameters and derives closed-form weight and bias distributions that jointly account for temporal recurrence, refractory reset, and signal propagation across depth.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07723": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "KeyBERT relevance, which measures how topical a token is, does no better than BERT similarity, and the conclusion does not extend to corpus frequency: at a fixed rate and spread, frequency weights are worse than the same weights permuted, so there the assignment matters.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07604": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A framework that converts digital pathology image-text similarity from a pretrained vision-language model into a continuous biomarker score using a small annotated development dataset to select natural language prompts and similarity thresholds is developed, without fine-tuning the model or training a downstream predictor.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07896": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The results identify both where functional information is most accessible in ESM-2 and which sparse features are causally involved in its predictions, and which sparse features are causally involved in its predictions.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07894": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work proposes Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis and achieves comparable or better performance than prior missing-modality methods.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07822": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A successor-measure-based framework is presented as an ideal, intractable, two-phase framework to compare, analyze, and combine these diverse URL paradigms through a unifying thread and it is demonstrated how this framework can be used to derive new algorithms by intelligently combining various paradigms on both discrete and continuous environments.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07802": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "A reference-pool interval is constructed that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel, targeting the system difference under a stated judge pool.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07771": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "The malignancy and breast density outputs of Agent Mammo are evaluated on five cohorts that differ in geography, acquisition equipment, disease prevalence, and reference standard; Agent X-Ray in a multi-reader observer study of COVID-19 pneumonia and against three radiologists on 200 CheXpert studies; and Agent Neuro in studies of volumetric concordance, scanner robustness, lesion segmentation, atrophy prevalence, and clinical decision impact.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07510": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07503": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "CORE-MAS forms task-capability-recoverable collective memory (TCRM), which evaluates memory placement by the survival of sufficient evidence paths under storage budgets and access permissions and examines how these gains depend on the storage setting and evidence representation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07500": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work identifies three fundamental types of cost-aware LLM routing according to how inference resources are valued, constrained, and allocated: marginal-cost routing (MCR), individual-cost routing (ICR), and aggregate-cost routing (ACR).",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07498": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Without game-specific training, JOYTWIN outperforms the current state-of-the-art game agent VISTA, winning 20 out of 28 matchups across 20 real-time 3D games under the same deliberative backbone.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07921": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "It is argued that decorrelated interventions and causal ablations are necessary tests for faithful internal-state verbalization, and results show that high verbalization accuracy alone is insufficient evidence of introspection.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07857": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests when nobody attacks the agent, and what this costs when nobody attacks the agent is measured.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07853": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "This work introduces Energy Minimization Search (EMS), a unified framework for reasoning and planning through a shared training objective and time-invariant energy minimization, which achieves competitive solution quality across reasoning and planning tasks.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07814": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Feynman-0 Flash is introduced, an agentic model for science trained with RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests and points to general research behaviors, such as checking outputs against the task's criteria and sustained long-horizon effort.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07712": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "ReActOPSD is proposed, which teaches agents both when to reconsider and how to generate an appropriate next action while retaining the existing reasoning, and which strengthens this behavior on autonomously collected trajectories.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07618": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Transition-Regularized Unit Attention (TRUA), an end-to-end framework that models intermediate selection as a goal-conditioned transition distribution over text-grounded units, regularized by ordered reasoning paths or unordered evidence sets under one objective, is proposed.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07602": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "RuleCast is proposed, which translates judgments (laws) of a frozen TSFM into the interface of a frozen TSFM, and is Consistent: wherever it translates, its forecasts obey the laws that the original TSFMs break, and its projections provably never increase the quantile loss when the law holds.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07594": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Stable Factor Alignment (SFA), which discovers recurring response factors through exploratory factor analysis and screens them for cross-validated predictability from profiles and dialogue histories, supports history-predictable response structure as an alignment target for one-to-many mental-health user simulation.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07943": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models, is introduced, an open-source Python library to evaluate the privacy of AI models.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.04139": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07941": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "DPC-WAM, the DPC-WAM World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07926": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.07980": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "Ass On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model, which improves success on RoboCasa data and raises future-prediction PSNR.",
-    "fetched_at": "2026-12-08T13:45:39.841632+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2509.23822": {
     "citation_count": 16,
@@ -465861,7 +465861,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08109": {
     "citation_count": 0,
@@ -466125,7 +466125,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08413": {
     "citation_count": 0,
@@ -466155,7 +466155,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08251": {
     "citation_count": 0,
@@ -466209,7 +466209,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08593": {
     "citation_count": 1,
@@ -466359,7 +466359,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08451": {
     "citation_count": 0,
@@ -466455,7 +466455,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08592": {
     "citation_count": 0,
@@ -466575,7 +466575,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.08883": {
     "citation_count": 0,
@@ -466827,7 +466827,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.09146": {
     "citation_count": 0,
@@ -467337,7 +467337,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2611.37309": {
     "citation_count": 0,
@@ -467451,7 +467451,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.11742": {
     "citation_count": 0,
@@ -467487,7 +467487,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.01540": {
     "citation_count": 0,
@@ -467553,7 +467553,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.11762": {
     "citation_count": 0,
@@ -467739,7 +467739,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.11871": {
     "citation_count": 0,
@@ -467793,7 +467793,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.11933": {
     "citation_count": 0,
@@ -468033,7 +468033,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12334": {
     "citation_count": 0,
@@ -468159,7 +468159,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12449": {
     "citation_count": 0,
@@ -468303,7 +468303,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12392": {
     "citation_count": 0,
@@ -468399,7 +468399,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12477": {
     "citation_count": 0,
@@ -468417,7 +468417,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12902": {
     "citation_count": 0,
@@ -468477,13 +468477,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12810": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12745": {
     "citation_count": 0,
@@ -468507,7 +468507,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12681": {
     "citation_count": 0,
@@ -468573,7 +468573,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12684": {
     "citation_count": 0,
@@ -468591,7 +468591,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.12639": {
     "citation_count": 0,
@@ -468711,7 +468711,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.13219": {
     "citation_count": 0,
@@ -468927,7 +468927,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.13085": {
     "citation_count": 0,
@@ -468975,7 +468975,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.13002": {
     "citation_count": 0,
@@ -469245,7 +469245,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.15535": {
     "citation_count": 0,
@@ -469323,7 +469323,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16044": {
     "citation_count": 0,
@@ -469431,13 +469431,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.15905": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.15677": {
     "citation_count": 0,
@@ -469719,7 +469719,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16279": {
     "citation_count": 0,
@@ -469749,7 +469749,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16090": {
     "citation_count": 0,
@@ -469827,7 +469827,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16328": {
     "citation_count": 0,
@@ -470007,7 +470007,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16678": {
     "citation_count": 0,
@@ -470031,7 +470031,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16603": {
     "citation_count": 0,
@@ -470055,13 +470055,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16559": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16546": {
     "citation_count": 0,
@@ -470115,7 +470115,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16641": {
     "citation_count": 0,
@@ -470307,7 +470307,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16892": {
     "citation_count": 0,
@@ -470415,7 +470415,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16796": {
     "citation_count": 0,
@@ -470433,7 +470433,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.16726": {
     "citation_count": 0,
@@ -470487,7 +470487,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17023": {
     "citation_count": 0,
@@ -470667,7 +470667,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17128": {
     "citation_count": 0,
@@ -470847,7 +470847,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17405": {
     "citation_count": 0,
@@ -470877,7 +470877,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17399": {
     "citation_count": 0,
@@ -470949,7 +470949,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.14010": {
     "citation_count": 0,
@@ -471069,7 +471069,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17472": {
     "citation_count": 0,
@@ -471189,7 +471189,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17500": {
     "citation_count": 0,
@@ -471285,7 +471285,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17751": {
     "citation_count": 0,
@@ -471375,7 +471375,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17861": {
     "citation_count": 0,
@@ -471477,7 +471477,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18067": {
     "citation_count": 0,
@@ -471489,7 +471489,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.17898": {
     "citation_count": 0,
@@ -471657,13 +471657,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18316": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18309": {
     "citation_count": 0,
@@ -471704,8 +471704,8 @@
   "2612.18140": {
     "citation_count": 0,
     "influential_citation_count": 0,
-    "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "tldr": "Physical motion is established as a complementary control mechanism for target speaker extraction, providing a solid foundation for active listening in embodied acoustic systems.",
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18134": {
     "citation_count": 0,
@@ -471753,7 +471753,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18357": {
     "citation_count": 0,
@@ -471885,7 +471885,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18167": {
     "citation_count": 0,
@@ -472095,7 +472095,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18631": {
     "citation_count": 0,
@@ -472191,13 +472191,13 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18571": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18408": {
     "citation_count": 0,
@@ -472287,19 +472287,19 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18692": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.19017": {
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18956": {
     "citation_count": 0,
@@ -472311,7 +472311,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18757": {
     "citation_count": 0,
@@ -472431,7 +472431,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18871": {
     "citation_count": 0,
@@ -472461,7 +472461,7 @@
     "citation_count": 0,
     "influential_citation_count": 0,
     "tldr": "",
-    "fetched_at": "2026-12-14T20:22:56.899324+00:00"
+    "fetched_at": "2026-12-15T22:19:04.609188+00:00"
   },
   "2612.18880": {
     "citation_count": 0,
