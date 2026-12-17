@@ -182,7 +182,7 @@
   .arm-sp-logo span { color:#f59e0b; }
   .arm-sp-rule { width:1px; height:40px; background:#334155; flex-shrink:0; }
   .arm-sp-copy { display:flex; flex-direction:column; gap:4px; flex:1; min-width:0; }
-  .arm-sp-head { margin:0; font-size:18px; font-weight:600; color:#ffffff; line-height:1.3; }
+  .arm-sp-head { margin:0; font-size:18px; font-weight:600; color:#ffffff; line-height:1.3; transition:opacity 0.4s; }
   .arm-sp-sub  { margin:0; font-size:14px; color:#94a3b8; line-height:1.3; }
   .arm-sp-cta {
     flex-shrink:0; background:#f59e0b; color:#0f172a; text-decoration:none;
@@ -204,7 +204,7 @@
     .arm-sp-logo { font-size:18px; }
     .arm-sp-cta { font-size:13px; padding:10px 14px; margin-left:auto; }
     .arm-sp-copy { order:3; flex-basis:100%; }
-    .arm-sp-head { font-size:14px; }
+    .arm-sp-head { font-size:14px; min-height:2.6em; }
     .arm-sp-close { top:10px; transform:none; }
   }
 </style>
@@ -505,7 +505,7 @@
   </div>
   <div class="arm-footer">
     <div class="arm-status-dot"></div>
-    <span class="arm-status-text">Last updated <strong>December 16, 2026 UTC</strong></span>
+    <span class="arm-status-text">Last updated <strong>December 17, 2026 UTC</strong></span>
   </div>
 </div>
 
@@ -544,7 +544,7 @@
   </div>
   <div class="arm-footer">
     <div class="arm-status-dot"></div>
-    <span class="arm-status-text">Last updated <strong>December 16, 2026 UTC</strong></span>
+    <span class="arm-status-text">Last updated <strong>December 17, 2026 UTC</strong></span>
   </div>
 </div>
 
@@ -558,7 +558,7 @@
   </div>
   <div class="arm-sp-rule" aria-hidden="true"></div>
   <div class="arm-sp-copy">
-    <p class="arm-sp-head">Everyone here gets three applications a day. So yours gets read.</p>
+    <p id="arm-sp-head" class="arm-sp-head" aria-live="polite">The job market needs friction.</p>
     <p class="arm-sp-sub">Engineering and product roles in NY &middot; NJ &middot; CT</p>
   </div>
   <a id="arm-sponsor-cta" class="arm-sp-cta" href="https://limitjobs.com/?utm_source=airesearchatlas&amp;utm_medium=sponsor&amp;utm_campaign=footer_a" target="_blank" rel="noopener">See open roles &#x2192;</a>
@@ -576,7 +576,18 @@
     if (at && (Date.now() - at) < HIDE_DAYS * 86400000) { bar.remove(); return; }
   } catch (e) {}
   bar.hidden = false;
+  var LINES = ['The job market needs friction.', 'No spray-and-pray means every application gets read.'];
+  var head = document.getElementById('arm-sp-head');
+  var idx = 0;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var timer = setInterval(function() {
+    idx = (idx + 1) % LINES.length;
+    if (reduce) { head.textContent = LINES[idx]; return; }
+    head.style.opacity = '0';
+    setTimeout(function() { head.textContent = LINES[idx]; head.style.opacity = '1'; }, 400);
+  }, 5000);
   document.getElementById('arm-sponsor-close').addEventListener('click', function() {
+    clearInterval(timer);
     bar.remove();
     try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
     if (window.gtag) gtag('event', 'sponsor_dismiss', { sponsor: 'limit_jobs', placement: 'footer_a' });
