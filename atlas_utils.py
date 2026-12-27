@@ -2297,8 +2297,8 @@ def build_panel_html(run_date: str) -> tuple[str, str]:
   </div>
   <div class="arm-sp-rule" aria-hidden="true"></div>
   <div class="arm-sp-copy">
-    <p id="arm-sp-head" class="arm-sp-head" aria-live="polite">The job market needs friction.</p>
-    <p class="arm-sp-sub">Engineering and product roles in NY &middot; NJ &middot; CT</p>
+    <p id="arm-sp-head" class="arm-sp-head" aria-live="polite">Most jobs less than seven days old.</p>
+    <p class="arm-sp-sub">Engineering and product roles in Tristate Metro NY and the SF Bay Area</p>
   </div>
   <a id="arm-sponsor-cta" class="arm-sp-cta" href="https://limitjobs.com/?utm_source=airesearchatlas&amp;utm_medium=sponsor&amp;utm_campaign=footer_a" target="_blank" rel="noopener">See open roles &#x2192;</a>
   <button id="arm-sponsor-close" class="arm-sp-close" type="button" aria-label="Hide sponsor message">&#x2715;</button>
@@ -2315,7 +2315,7 @@ def build_panel_html(run_date: str) -> tuple[str, str]:
     if (at && (Date.now() - at) < HIDE_DAYS * 86400000) { bar.remove(); return; }
   } catch (e) {}
   bar.hidden = false;
-  var LINES = ['The job market needs friction.', 'No spray-and-pray means every application gets read.'];
+  var LINES = ['Most jobs less than seven days old.', 'No third-party recruiters.', 'Less competition.'];
   var head = document.getElementById('arm-sp-head');
   var idx = 0;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
