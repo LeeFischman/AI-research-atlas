@@ -9,373 +9,366 @@
         },
         "embeddingViewLabels": [
             {
-                "x": 1.3755519305785995,
-                "y": -0.16008477376022195,
+                "x": 0.9782576616843147,
+                "y": -0.17953343493378615,
                 "text": "Language Models & Pretraining",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 3.0205153647467013,
-                "y": 1.1601366282836139,
+                "x": 3.7553638570104098,
+                "y": -0.5804691571704764,
                 "text": "Computer Vision",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 2.630664206148439,
-                "y": -0.3057725366110395,
+                "x": 0.9739386489450679,
+                "y": -1.155106532158436,
                 "text": "Multimodal Learning",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.0025205545883888293,
-                "y": 1.2598953727421351,
+                "x": -1.3723911238130253,
+                "y": -1.0379649933107358,
                 "text": "Reinforcement Learning",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.6671527107334324,
-                "y": 1.5415784977284483,
+                "x": -2.0877190707078985,
+                "y": -1.1737479637276576,
                 "text": "Robotics & Embodied AI",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.8830704776799408,
-                "y": -1.5503948485996053,
+                "x": 1.2517441181028512,
+                "y": 1.607079023137687,
                 "text": "Safety, Alignment & Ethics",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 1.2241706207456016,
-                "y": 1.7230878915455752,
+                "x": 3.0667203641077054,
+                "y": -0.8150555917887787,
                 "text": "Theory, Optimization & Efficient ML",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.6457691620321716,
-                "y": -1.6255510347323476,
+                "x": 3.6817211682262063,
+                "y": 0.7614453743893256,
                 "text": "Domain Applications",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 1.7075728650549356,
-                "y": 1.326427868971669,
+                "x": 3.259670926577488,
+                "y": -0.298598908431388,
                 "text": "Generative Models & Synthesis",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 4.411537781299804,
-                "y": -0.014748224405131394,
+                "x": 3.3347578893231034,
+                "y": -1.3048566128644499,
                 "text": "Speech & Audio Processing",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 3.6252913726929235,
-                "y": -0.6583592626354784,
+                "x": 0.8271618273143506,
+                "y": -1.7221365089340235,
                 "text": "Graph Learning & Networks",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.3356046119054539,
-                "y": -1.1503918335723033,
+                "x": 0.8568663036913634,
+                "y": 1.117874653361163,
                 "text": "Data, Benchmarks & Evaluation",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -3.2022756824166483,
-                "y": -1.0826317841171638,
+                "x": -3.514773073154682,
+                "y": 0.7412245336575006,
                 "text": "Human-AI Interaction",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -3.7569132240700696,
-                "y": -0.5200935238235888,
+                "x": -3.527758943441894,
+                "y": -0.5730185320645308,
                 "text": "Planning & Search",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.9706344416076025,
-                "y": -0.48186990701022303,
+                "x": -2.7638181931606036,
+                "y": 0.3270248914737062,
                 "text": "LLM Agent Frameworks & Architectures",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.02754889985766093,
-                "y": -0.2755653264991537,
+                "x": -1.0478482014567991,
+                "y": -0.019078166698813775,
                 "text": "LLM Agent Skill Management & Safety",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -4.227785517427673,
-                "y": 0.9282670019491442,
+                "x": -1.243721549045481,
+                "y": 1.8956372857473565,
                 "text": "Social Choice & Mechanism Design",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 2.093411283103804,
-                "y": -1.403424790833992,
+                "x": 3.279207784504504,
+                "y": 0.31815739296511353,
                 "text": "LLM Uncertainty Quantification & Calibration",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.19030155819525785,
-                "y": 0.3594799171922054,
-                "text": "Multimodal Reinforcement Learning",
-                "level": 0,
-                "priority": 10
-            },
-            {
-                "x": -0.030616823059740544,
-                "y": -0.636727911272869,
+                "x": 0.8767715888962858,
+                "y": 0.1459520224693319,
                 "text": "LLM Reasoning & Generalization Analysis",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -2.345151157922337,
-                "y": -0.6862452879319367,
+                "x": -1.114079382935689,
+                "y": 1.018880824315337,
                 "text": "AI Agent Evaluation & Reliability",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -2.450524752429266,
-                "y": 0.20896141451221534,
+                "x": -3.487391825457372,
+                "y": -0.09819326284520752,
                 "text": "Scientific Discovery Agents",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.9027022708813583,
-                "y": 0.4626991019433577,
+                "x": 0.36377141386923156,
+                "y": -0.6225008472638913,
                 "text": "LLM Knowledge Distillation & Self-Improvement",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.6035396450068833,
-                "y": -0.2019892966046852,
+                "x": -2.110419127373917,
+                "y": -0.0005733107972097258,
                 "text": "LLM Memory & Context Management",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 2.342652159752965,
-                "y": -0.9954322726743738,
+                "x": 2.4487467739839155,
+                "y": 0.04634239327892619,
                 "text": "LLM Interpretability & Mechanistic Analysis",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -3.066925580284302,
-                "y": -0.026678105273458465,
+                "x": -2.542307257900496,
+                "y": -0.40054966800113123,
                 "text": "Multi-Agent Systems & Coordination",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.9658601448639743,
-                "y": -1.0045581157819956,
+                "x": 2.7167291107601272,
+                "y": 0.9969900323027929,
                 "text": "LLM Safety, Security & Privacy",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.242378370837699,
-                "y": -1.3771314768381093,
+                "x": 2.0799643248814115,
+                "y": 1.295038564396757,
                 "text": "Domain-Specific LLM Applications",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -2.163330915386692,
-                "y": 0.8931598596762393,
+                "x": -0.29874941332683524,
+                "y": 1.0065518779740934,
                 "text": "LLM Code Generation & Verification",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.672502743387031,
-                "y": -1.0471220491418696,
+                "x": 0.6166779001774696,
+                "y": 1.543562129665501,
                 "text": "LLM Evaluation Benchmarks & Methodology",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.8632960951021151,
-                "y": -0.4573053488433102,
+                "x": 0.2100989644724723,
+                "y": 0.4633515400166286,
                 "text": "Agentic Tool Use & Retrieval",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -4.1498183732159335,
-                "y": -0.14633315327692673,
+                "x": -2.913647582834672,
+                "y": 1.1877659596634784,
                 "text": "Trustworthy & Human-AI Decision Making",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 2.18208837075571,
-                "y": 1.2045020106924027,
+                "x": 2.0647312579845667,
+                "y": -0.4330086567394485,
                 "text": "LLM Training Efficiency & Systems",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 3.2306801380652335,
-                "y": 0.45533405864286375,
+                "x": 0.016370100043680964,
+                "y": -1.9056499795321986,
                 "text": "Time Series & Spatiotemporal Modeling",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.6040590689713061,
-                "y": 1.0723695323961715,
+                "x": -1.3202585452347655,
+                "y": -0.7787032822954628,
                 "text": "Reinforcement Learning for Agents & Policies",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 3.502419013736448,
-                "y": 0.733421462104677,
+                "x": -0.1630022422652853,
+                "y": -1.403966528121439,
                 "text": "Multimodal Perception & Reasoning",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 2.2685969018084653,
-                "y": -0.7695773507996457,
+                "x": 1.6674767534915953,
+                "y": -1.512059450629159,
                 "text": "Neural Systems Modeling & Miscellaneous ML",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.1108204660904457,
-                "y": 0.3312339548815385,
+                "x": -0.6032047724902031,
+                "y": 1.4539706510805195,
+                "text": "Verifiable Agent Governance & Provenance",
+                "level": 0,
+                "priority": 10
+            },
+            {
+                "x": -0.8850448984389768,
+                "y": 0.3030885458309179,
                 "text": "Decision Model Harness & Self-Improvement",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.0415897875253377,
-                "y": 0.8530012204374231,
+                "x": -3.427579422036577,
+                "y": -0.9186661686198883,
                 "text": "Robot Harness & Embodied Trajectory Diagnosis",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.5271240909314998,
-                "y": 0.24665893903437944,
-                "text": "Agent Harness Evaluation & Optimization",
-                "level": 0,
-                "priority": 10
-            },
-            {
-                "x": 0.2919117841499069,
-                "y": -0.05478400708701696,
+                "x": -0.11827741802222129,
+                "y": -0.5958976556412591,
                 "text": "Agent Memory & Continual Personalization",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.9583402218546864,
-                "y": -0.19313528398210023,
+                "x": -2.165037078492828,
+                "y": 0.8930512013421106,
                 "text": "Tool-Use Agent Safety & Authorization",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -3.032046181515852,
-                "y": 0.36049462039044244,
+                "x": -1.5195950972766685,
+                "y": 0.42869598605902093,
                 "text": "Autonomous Scientific & Engineering Agents",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 0.01984969875192884,
-                "y": 0.8955540218922131,
+                "x": -0.9569790486676555,
+                "y": -1.4189136310776713,
                 "text": "Synthetic Data & Simulation Benchmarks",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -1.6280905882895664,
-                "y": 1.2549768150965992,
+                "x": 2.542691662022881,
+                "y": 0.3667747847695684,
                 "text": "Efficient Agent Inference & Serving",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -2.923292678941777,
-                "y": -1.9220900723360652,
+                "x": 0.7271119100773991,
+                "y": 0.767065791116247,
+                "text": "Decision-Model Calibration & Auditing",
+                "level": 0,
+                "priority": 10
+            },
+            {
+                "x": -4.568685108901796,
+                "y": 0.3406082656897898,
                 "text": "Mathematical & Formal Proof Automation",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -0.9003944477534807,
-                "y": 1.2748601422877477,
+                "x": -0.744415998959489,
+                "y": -0.4586404659180122,
                 "text": "Video & Visual Agent Reasoning",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 3.288445828454441,
-                "y": -0.058996053621160956,
-                "text": "Security, Backdoors & Robustness",
-                "level": 0,
-                "priority": 10
-            },
-            {
-                "x": 2.3028262750821273,
-                "y": 0.6810359559328811,
+                "x": 1.7696258315378859,
+                "y": -0.9244220695840237,
                 "text": "Sequence Modeling Architectures",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 1.507737382145256,
-                "y": -1.6621736381759433,
+                "x": 1.8149931478154588,
+                "y": 0.9541886316636585,
                 "text": "Retrieval-Grounded Domain Knowledge Systems",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": -2.4830626622277814,
-                "y": 0.6037507176300793,
+                "x": -2.2768467100509673,
+                "y": 1.3944245950910443,
                 "text": "Optimization Modeling & Decision Systems",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 1.560699468440916,
-                "y": 0.3532913157752317,
-                "text": "Test-Time Reasoning Efficiency",
+                "x": 2.2489139737237838,
+                "y": -0.8486686337417048,
+                "text": "Sparse Attention & Long-Context Efficiency",
                 "level": 0,
                 "priority": 10
             },
             {
-                "x": 2.5209999343628278,
-                "y": 0.2735053325158333,
-                "text": "Sparse Attention & Long-Context Efficiency",
+                "x": -0.28920063196566315,
+                "y": -0.19710242642922576,
+                "text": "Multi-Step Text Reasoning",
                 "level": 0,
                 "priority": 10
             }
