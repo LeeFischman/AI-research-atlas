@@ -4,140 +4,140 @@
     "226": {
       "name": "LLM Agent Frameworks & Architectures",
       "created": "2026-10-06",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.769,
         0.846,
         1.0,
         0.8,
-        0.786
+        0.786,
+        0.909
       ],
       "paper_count_history": [
         13,
-        13,
         5,
         15,
-        14
+        14,
+        11
       ]
     },
     "227": {
       "name": "LLM Agent Skill Management & Safety",
       "created": "2026-10-06",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
         1.0,
         1.0,
-        1.0
+        0.857
       ],
       "paper_count_history": [
-        4,
         3,
         1,
         2,
-        10
+        10,
+        7
       ]
     },
     "230": {
       "name": "LLM Uncertainty Quantification & Calibration",
       "created": "2026-10-20",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.923,
         1.0,
         0.778,
         0.846,
+        1.0,
         1.0
       ],
       "paper_count_history": [
-        13,
         3,
         9,
         13,
-        3
+        3,
+        5
       ]
     },
     "231": {
       "name": "Multimodal Reinforcement Learning",
       "created": "2026-10-22",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.0,
+        1.0,
         1.0,
         1.0,
         1.0
       ],
       "paper_count_history": [
-        3,
         1,
         2,
         1,
-        3
+        3,
+        6
       ]
     },
     "232": {
       "name": "LLM Reasoning & Generalization Analysis",
       "created": "2026-10-25",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.812,
         0.786,
         0.8,
-        0.846
+        0.846,
+        0.812
       ],
       "paper_count_history": [
-        9,
         16,
         14,
         20,
-        13
+        13,
+        16
       ]
     },
     "234": {
       "name": "Scientific Discovery Agents",
       "created": "2026-10-28",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
         1.0,
-        1.0,
-        0.857
+        0.857,
+        1.0
       ],
       "paper_count_history": [
-        6,
         8,
         4,
         6,
-        7
+        7,
+        8
       ]
     },
     "233": {
       "name": "AI Agent Evaluation & Reliability",
       "created": "2026-10-28",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.875,
         1.0,
         1.0,
-        0.857
+        0.857,
+        0.947
       ],
       "paper_count_history": [
-        9,
         16,
         14,
         19,
-        14
+        14,
+        19
       ]
     },
     "235": {
       "name": "LLM Knowledge Distillation & Self-Improvement",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -146,312 +146,312 @@
         1.0
       ],
       "paper_count_history": [
-        13,
         10,
         9,
         13,
-        10
+        10,
+        14
       ]
     },
     "248": {
       "name": "Multimodal Perception & Reasoning",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.769,
         0.778,
         0.75,
-        0.947
+        0.947,
+        1.0
       ],
       "paper_count_history": [
-        17,
         13,
         18,
         20,
-        19
+        19,
+        23
       ]
     },
     "249": {
       "name": "Neural Systems Modeling & Miscellaneous ML",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
-        1.0,
         0.0,
-        0.08
+        0.08,
+        1.0
       ],
       "paper_count_history": [
-        1,
         3,
         2,
         55,
-        25
+        25,
+        9
       ]
     },
     "241": {
       "name": "LLM Code Generation & Verification",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.889,
         0.762,
         0.875,
         0.75,
+        1.0,
         1.0
       ],
       "paper_count_history": [
-        18,
         21,
         16,
         8,
-        7
+        7,
+        5
       ]
     },
     "238": {
       "name": "Multi-Agent Systems & Coordination",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.933,
         0.882,
         1.0,
-        1.0
+        1.0,
+        0.909
       ],
       "paper_count_history": [
-        18,
         15,
         17,
         17,
+        11,
         11
       ]
     },
     "245": {
       "name": "LLM Training Efficiency & Systems",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.875,
         0.6,
         0.8,
         0.933,
-        0.867
+        0.867,
+        0.824
       ],
       "paper_count_history": [
-        8,
         10,
         10,
         15,
-        15
+        15,
+        17
       ]
     },
     "237": {
       "name": "LLM Interpretability & Mechanistic Analysis",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.867,
         1.0,
         0.65,
         0.923,
-        0.857
+        0.857,
+        0.786
       ],
       "paper_count_history": [
-        15,
         13,
         20,
         13,
+        14,
         14
       ]
     },
     "240": {
       "name": "Domain-Specific LLM Applications",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.925,
         0.913,
         0.9,
         0.75,
-        0.94
+        0.94,
+        0.923
       ],
       "paper_count_history": [
-        40,
         23,
         40,
         28,
-        50
+        50,
+        39
       ]
     },
     "247": {
       "name": "Reinforcement Learning for Agents & Policies",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         1.0,
         0.846,
         0.867,
-        0.87
+        0.87,
+        0.917
       ],
       "paper_count_history": [
-        9,
         8,
         13,
         15,
-        23
+        23,
+        12
       ]
     },
     "239": {
       "name": "LLM Safety, Security & Privacy",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.778,
         0.955,
         0.692,
-        0.857
+        0.857,
+        1.0
       ],
       "paper_count_history": [
-        13,
         18,
         22,
         13,
-        21
+        21,
+        16
       ]
     },
     "242": {
       "name": "LLM Evaluation Benchmarks & Methodology",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.909,
         1.0,
         0.778,
-        0.895
+        0.895,
+        0.667
       ],
       "paper_count_history": [
-        9,
         22,
         13,
         9,
-        19
+        19,
+        6
       ]
     },
     "243": {
       "name": "Agentic Tool Use & Retrieval",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
-        1.0,
         0.917,
-        1.0
+        1.0,
+        0.9
       ],
       "paper_count_history": [
         14,
-        14,
         13,
         12,
-        13
+        13,
+        10
       ]
     },
     "246": {
       "name": "Time Series & Spatiotemporal Modeling",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.833,
         1.0,
         0.857,
+        1.0,
         1.0
       ],
       "paper_count_history": [
-        10,
         12,
         4,
         7,
-        8
+        8,
+        5
       ]
     },
     "236": {
       "name": "LLM Memory & Context Management",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
         1.0,
-        1.0,
-        0.938
+        0.938,
+        0.909
       ],
       "paper_count_history": [
-        23,
         14,
         9,
         14,
-        16
+        16,
+        11
       ]
     },
     "244": {
       "name": "Trustworthy & Human-AI Decision Making",
       "created": "2026-10-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.9,
         0.789,
         0.667,
         0.455,
-        0.786
+        0.786,
+        0.875
       ],
       "paper_count_history": [
-        20,
         19,
         21,
         22,
-        14
+        14,
+        16
       ]
     },
     "250": {
       "name": "Verifiable Agent Governance & Provenance",
       "created": "2026-11-14",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
         1.0,
-        1.0,
-        0.833
+        0.833,
+        1.0
       ],
       "paper_count_history": [
-        1,
         3,
         5,
         6,
-        6
+        6,
+        3
       ]
     },
     "251": {
       "name": "Group 251",
       "created": "2026-11-14",
-      "last_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
+        0.0,
+        0.0,
         1.0,
-        0.0,
-        0.0,
         1.0
       ],
       "paper_count_history": [
-        1,
         5,
+        1,
         1,
         1,
         1
@@ -479,26 +479,26 @@
     "14": {
       "name": "Group 14",
       "created": "2026-11-18",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.643,
         0.8,
         0.667,
         1.0,
-        0.875
+        0.875,
+        1.0
       ],
       "paper_count_history": [
-        14,
         5,
         6,
         3,
-        8
+        8,
+        1
       ]
     },
     "256": {
       "name": "Decision Model Harness & Self-Improvement",
       "created": "2026-11-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -507,11 +507,11 @@
         1.0
       ],
       "paper_count_history": [
-        6,
         1,
         5,
         2,
-        3
+        3,
+        1
       ]
     },
     "29": {
@@ -536,26 +536,26 @@
     "257": {
       "name": "Robot Harness & Embodied Trajectory Diagnosis",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.875,
         1.0,
         0.867,
         0.5,
+        1.0,
         1.0
       ],
       "paper_count_history": [
-        8,
         12,
         15,
         2,
-        8
+        8,
+        15
       ]
     },
     "259": {
       "name": "Agent Memory & Continual Personalization",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -564,17 +564,17 @@
         1.0
       ],
       "paper_count_history": [
-        4,
         3,
         5,
         3,
-        1
+        1,
+        2
       ]
     },
     "263": {
       "name": "Visual Spatial Reasoning Benchmarks",
       "created": "2026-12-07",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -583,17 +583,17 @@
         1.0
       ],
       "paper_count_history": [
-        3,
         2,
         2,
         2,
+        1,
         1
       ]
     },
     "260": {
       "name": "Tool-Use Agent Safety & Authorization",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -602,17 +602,17 @@
         1.0
       ],
       "paper_count_history": [
-        9,
         6,
         2,
         2,
-        11
+        11,
+        10
       ]
     },
     "258": {
       "name": "Agent Harness Evaluation & Optimization",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -621,36 +621,36 @@
         1.0
       ],
       "paper_count_history": [
-        2,
         5,
         4,
         2,
-        1
+        1,
+        3
       ]
     },
     "262": {
       "name": "Synthetic Data & Simulation Benchmarks",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.5,
         1.0,
         0.75,
-        0.429
+        0.429,
+        0.375
       ],
       "paper_count_history": [
-        5,
         4,
         3,
         4,
-        7
+        7,
+        8
       ]
     },
     "265": {
       "name": "Decision-Model Calibration & Auditing",
       "created": "2026-12-07",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -659,20 +659,20 @@
         1.0
       ],
       "paper_count_history": [
-        1,
         2,
         2,
         5,
-        1
+        1,
+        2
       ]
     },
     "261": {
       "name": "Autonomous Scientific & Engineering Agents",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.833,
+        1.0,
         1.0,
         1.0,
         1.0
@@ -681,44 +681,44 @@
         6,
         6,
         6,
-        6,
-        8
+        8,
+        13
       ]
     },
     "264": {
       "name": "Efficient Agent Inference & Serving",
       "created": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.857,
         1.0,
         0.714,
+        1.0,
         1.0,
         1.0
       ],
       "paper_count_history": [
-        7,
         10,
         7,
         8,
-        9
+        9,
+        12
       ]
     },
     "277": {
       "name": "Group 277",
       "created": "2026-12-09",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.5,
         0.0,
         1.0,
-        0.0
+        0.0,
+        1.0
       ],
       "paper_count_history": [
-        1,
         2,
         6,
+        1,
         1,
         1
       ]
@@ -726,18 +726,18 @@
     "267": {
       "name": "Mathematical & Formal Proof Automation",
       "created": "2026-12-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
         1.0,
         1.0,
-        1.0
+        0.75
       ],
       "paper_count_history": [
-        5,
         4,
         3,
+        4,
         4,
         4
       ]
@@ -745,39 +745,39 @@
     "275": {
       "name": "Sequence Modeling Architectures",
       "created": "2026-12-09",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
+        0.75,
+        0.75,
         1.0,
-        0.75,
-        0.75,
         1.0
       ],
       "paper_count_history": [
-        2,
         4,
         4,
         4,
-        3
+        3,
+        4
       ]
     },
     "274": {
       "name": "Security, Backdoors & Robustness",
       "created": "2026-12-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         1.0,
         0.667,
         0.5,
-        1.0
+        1.0,
+        0.5
       ],
       "paper_count_history": [
-        5,
         3,
         6,
         6,
-        1
+        1,
+        2
       ]
     },
     "276": {
@@ -802,7 +802,7 @@
     "270": {
       "name": "Video & Visual Agent Reasoning",
       "created": "2026-12-09",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -812,29 +812,29 @@
       ],
       "paper_count_history": [
         1,
-        1,
         2,
         1,
-        2
+        2,
+        5
       ]
     },
     "278": {
       "name": "Retrieval-Grounded Domain Knowledge Systems",
       "created": "2026-12-12",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
         1.0,
         1.0,
-        1.0
+        0.909
       ],
       "paper_count_history": [
-        6,
         3,
         7,
         4,
-        4
+        4,
+        11
       ]
     },
     "229": {
@@ -878,64 +878,64 @@
     "279": {
       "name": "Optimization Modeling & Decision Systems",
       "created": "2026-12-13",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
-        1.0,
         0.8,
+        1.0,
         1.0,
         1.0
       ],
       "paper_count_history": [
-        4,
         1,
         5,
         2,
-        3
+        3,
+        4
       ]
     },
     "286": {
       "name": "Transformer Internal Mechanisms",
       "created": "2026-12-13",
-      "last_seen": "2026-12-28",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        0.667,
         0.5,
         0.667,
         0.5,
+        1.0,
         1.0
       ],
       "paper_count_history": [
-        3,
         2,
         3,
         2,
-        2
+        2,
+        1
       ]
     },
     "285": {
       "name": "Sparse Attention & Long-Context Efficiency",
       "created": "2026-12-13",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.75,
         0.75,
         0.8,
+        1.0,
         1.0
       ],
       "paper_count_history": [
-        1,
         4,
         4,
         5,
-        3
+        3,
+        2
       ]
     },
     "284": {
       "name": "Test-Time Reasoning Efficiency",
       "created": "2026-12-13",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "confidence_history": [
         1.0,
         1.0,
@@ -944,27 +944,27 @@
         1.0
       ],
       "paper_count_history": [
-        5,
         6,
         6,
         6,
-        3
+        3,
+        1
       ]
     },
     "300": {
       "name": "Multi-Step Text Reasoning",
       "created": "2026-12-13",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-02",
       "confidence_history": [
-        1.0,
         0.5,
         1.0,
         1.0,
-        1.0
+        1.0,
+        0.0
       ],
       "paper_count_history": [
-        1,
         4,
+        1,
         1,
         1,
         1
